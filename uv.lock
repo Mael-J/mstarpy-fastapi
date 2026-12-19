@@ -911,13 +911,17 @@ wheels = [
 [[package]]
 name = "mstarpy"
 version = "11.1.3"
-source = { git = "https://github.com/Mael-J/mstarpy.git#b312ed1f8e215bdb1d008116a6eb2cceaa1f544b" }
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "matplotlib" },
     { name = "pandas" },
     { name = "requests" },
     { name = "selenium" },
     { name = "statsmodels" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e2/89/63c2e8746dd19842d478d9afe4a5d5ee8af92b15a85dcdcf32fd654c937d/mstarpy-11.1.3.tar.gz", hash = "sha256:ae01b7144b51543651777b0ebb901d60b50e9777d65278636054cc4c7d553fe3", size = 28062, upload-time = "2026-12-19T17:48:25.38Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f5/bb/cda89738471c30cb8adcab18c8468be25f5c3e6f3d3358d0449a18cd5abc/mstarpy-11.1.3-py3-none-any.whl", hash = "sha256:9a18e371318acab1af951735f9f1dc2ef060311e0cc81b8ba5a98991fe260052", size = 28312, upload-time = "2026-12-19T17:48:24.598Z" },
 ]
 
 [[package]]
@@ -1233,7 +1237,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "fastapi", extras = ["standard"], specifier = ">=0.168.1" },
-    { name = "mstarpy", git = "https://github.com/Mael-J/mstarpy.git" },
+    { name = "mstarpy", specifier = ">=11.1.3" },
 ]
 
 [[package]]

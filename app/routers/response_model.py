@@ -2903,7 +2903,7 @@ class FundStarRatingAscResponse(ResponseBase):
     userType: str | None = None
 
 class FundStarRatingDescResponse(ResponseBase):
-    StarRatingFund: list[FundStarRatingStarAscFund] = Field(default_factory=list)
+    StarRatingFund: list[FundStarRatingAscFund] = Field(default_factory=list)
 
     footerFundFlowDate: datetime | None = None
     footerReturnDate: datetime | None = None
