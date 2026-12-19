@@ -113,10 +113,10 @@ class FundService:
 
         return fund.distribution("annual")
     
-    def get_fund_download_document(self, fund_name: str, lang: str, doc_type: str, doc_lang: str):
+    def get_fund_download_document(self, code: str, lang: str, doc_type: str, doc_lang: str):
         """Download a document related to the fund."""
         fund = ms.Funds(
-            fund_name,
+            code,
             session=self.session
         )
 

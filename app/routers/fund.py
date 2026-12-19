@@ -9,7 +9,24 @@ from app.routers.response_model import (
     FundNAV,
     FundAllocationMapResponse,
     FundAllocationWeightingResponse,
-    FundAnalystRatingResponse
+    FundAnalystRatingResponse,
+    FundAnalystRatingTopFundsResponse,
+    FundAnalystRatingUpDownResponse,
+    FundCreditQualityResponse,
+    FundCouponRangeResponse,
+    FundCostProjectionResponse,
+    FundCostIllustrationResponse,
+    FundCarbonMetricsResponse,
+    FundDistributionResponse,
+    FundEquityStyleResponse,
+    FundEquityStyleBoxHistoryResponse,
+    FundEsgDataResponse,
+    FundEsgRiskResponse,
+    FundFactorProfileResponse,
+    FundFeeLevelResponse,
+    FundFeeMifidResponse,
+    FundFinancialMetricsResponse,
+    FixedIncomeStyleResponse,
 )
 import datetime
 
@@ -22,7 +39,7 @@ response_405 ={
             "content": {
                 "application/json": {
                     "example": {
-                        "detail": "ConnectionError: Error 405 for the api https://www.morningstar.com/. Message : Not Allowed"
+                        "detail": r"Error 405\n            for the api https://www.morningstar.com/api/v2/search. Message : Not Allowed."
                     }
                 }
             }
@@ -31,7 +48,7 @@ response_405 ={
 
 
 class FundDownloadDocumentRequest(BaseModel):
-    fund_name: str
+    code: str
     lang: str = "fr"
     doc_type: str = "PRIIP KID"
     doc_lang: str = "en"
@@ -156,37 +173,41 @@ async def get_fund_analyst_rating(
     except Exception as e:
         raise HTTPException(status_code=405, detail=str(e))
 
-@router.get("/fund-analyst-rating-top-funds",
+@router.get("/fund-analyst-rating-top-funds/{code}",
             summary="Get top funds by analyst rating",
             description="Retrieve top funds by analyst rating from Morningstar.",
             tags=["Funds"],
             response_description="Top funds by analyst rating returned by Morningstar",
+            response_model=FundAnalystRatingTopFundsResponse,
             responses=response_405
             )
 async def get_fund_analyst_rating_top_funds(
+    code: str,
     session: MstarSession
 ):
     service = FundService(session)
 
     try:
-        return service.get_fund_analyst_rating_top_funds()
+        return service.get_fund_analyst_rating_top_funds(code)
     except Exception as e:
         raise HTTPException(status_code=405, detail=str(e))
 
-@router.get("/fund-analyst-rating-top-funds-up-down",
+@router.get("/fund-analyst-rating-top-funds-up-down/{code}",
             summary="Get top funds up and down by analyst rating",
             description="Retrieve top funds up and down by analyst rating from Morningstar.",
             tags=["Funds"],
             response_description="Top funds up and down by analyst rating returned by Morningstar",
+            response_model=FundAnalystRatingUpDownResponse,
             responses=response_405
             )
 async def get_fund_analyst_rating_top_funds_up_down(
+    code: str,
     session: MstarSession
 ):
     service = FundService(session)
 
     try:
-        return service.get_fund_analyst_rating_top_funds_up_down()
+        return service.get_fund_analyst_rating_top_funds_up_down(code)
     except Exception as e:
         raise HTTPException(status_code=405, detail=str(e))
 
@@ -195,6 +216,7 @@ async def get_fund_analyst_rating_top_funds_up_down(
             description="Retrieve fund carbon metrics from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund carbon metrics returned by Morningstar",
+            response_model=FundCarbonMetricsResponse,
             responses=response_405
             )
 async def get_fund_carbon_metrics(
@@ -213,6 +235,7 @@ async def get_fund_carbon_metrics(
             description="Retrieve fund cost illustration from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund cost illustration returned by Morningstar",
+            response_model=FundCostIllustrationResponse,
             responses=response_405
             )
 async def get_fund_cost_illustration(
@@ -231,6 +254,7 @@ async def get_fund_cost_illustration(
             description="Retrieve fund cost projection from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund cost projection returned by Morningstar",
+            response_model=FundCostProjectionResponse,
             responses=response_405
             )
 async def get_fund_cost_projection(
@@ -248,6 +272,7 @@ async def get_fund_cost_projection(
             summary="Get fund coupon range",
             description="Retrieve fund coupon range from Morningstar using the fund code.",
             tags=["Funds"],
+            response_model=FundCouponRangeResponse,
             response_description="Fund coupon range returned by Morningstar",
             responses=response_405
             )
@@ -267,6 +292,7 @@ async def get_fund_coupon_range(
             summary="Get fund credit quality",
             description="Retrieve fund credit quality from Morningstar using the fund code.",
             tags=["Funds"],
+            response_model=FundCreditQualityResponse,
             response_description="Fund credit quality returned by Morningstar",
             responses=response_405
             )
@@ -285,6 +311,7 @@ async def get_fund_credit_quality(
             description="Retrieve fund distribution from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund distribution returned by Morningstar",
+            response_model=FundDistributionResponse,
             responses=response_405
             )
 async def get_fund_distribution(
@@ -303,7 +330,30 @@ async def get_fund_distribution(
             description="Download a document related to the fund from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund document downloaded from Morningstar",
-            responses=response_405
+            response_class=Response,
+            responses={
+                        200: {
+                            "description": "PDF document successfully downloaded",
+                            "content": {
+                                "application/pdf": {
+                                    "schema": {
+                                        "type": "string",
+                                        "format": "binary"
+                                    }
+                                }
+                            }
+                        },
+                        400: {
+                            "description": "Bad Request - Document not found",
+                            "content": {
+                                "application/json": {
+                                    "example": {
+                                        "detail": r"The document type PRIIP KID does not exist for the fund."
+                                    }
+                                }
+                            }
+                        }
+    }
             )
 async def post_fund_download_document(
     doc : FundDownloadDocumentRequest,
@@ -311,9 +361,9 @@ async def post_fund_download_document(
 ):
     service = FundService(session)
     try:
-        result = service.get_fund_download_document(doc.fund_name, doc.lang, doc.doc_type, doc.doc_lang)
-    except:
-        raise HTTPException(status_code=405, detail="Unable to download document")
+        result = service.get_fund_download_document(doc.code, doc.lang, doc.doc_type, doc.doc_lang)
+    except Exception as e:
+        raise HTTPException(status_code=400, detail=str(e))
     if result["status"] == 200:
         content = result["content"]
         filename = result["filename"]
@@ -336,6 +386,7 @@ async def post_fund_download_document(
             description="Retrieve fund equity style from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund equity style returned by Morningstar",
+            response_model=FundEquityStyleResponse,
             responses=response_405
             )
 async def get_fund_equity_style(
@@ -354,6 +405,7 @@ async def get_fund_equity_style(
             description="Retrieve fund equity style box history from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund equity style box history returned by Morningstar",
+            response_model=FundEquityStyleBoxHistoryResponse,
             responses=response_405
             )
 async def get_fund_equity_style_box_history(
@@ -372,6 +424,7 @@ async def get_fund_equity_style_box_history(
             description="Retrieve fund ESG data from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund ESG data returned by Morningstar",
+            response_model=FundEsgDataResponse,
             responses=response_405
             )
 async def get_fund_esg_data(
@@ -390,6 +443,7 @@ async def get_fund_esg_data(
             description="Retrieve fund ESG risk from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund ESG risk returned by Morningstar",
+            response_model=FundEsgRiskResponse,
             responses=response_405
             )
 async def get_fund_esg_risk(
@@ -407,6 +461,7 @@ async def get_fund_esg_risk(
             description="Retrieve fund factor profile from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund factor profile returned by Morningstar",
+            response_model=FundFactorProfileResponse,
             responses=response_405
             )
 async def get_fund_factor_profile(
@@ -425,6 +480,7 @@ async def get_fund_factor_profile(
             description="Retrieve fund fee level from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund fee level returned by Morningstar",
+            response_model=FundFeeLevelResponse,
             responses=response_405
             )
 async def get_fund_fee_level(
@@ -444,6 +500,7 @@ async def get_fund_fee_level(
             description="Retrieve fund fee MIFID from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund fee MIFID returned by Morningstar",
+            response_model=FundFeeMifidResponse,
             responses=response_405
             )
 async def get_fund_fee_mifid(
@@ -462,6 +519,7 @@ async def get_fund_fee_mifid(
             description="Retrieve fund financial metrics from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund financial metrics returned by Morningstar",
+            response_model=FundFinancialMetricsResponse,
             responses=response_405
             )
 async def get_fund_financial_metrics(
@@ -480,6 +538,7 @@ async def get_fund_financial_metrics(
             description="Retrieve fund fixed income style from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund fixed income style returned by Morningstar",
+            response_model=FixedIncomeStyleResponse,
             responses=response_405
             )
 async def get_fund_fixed_income_style(

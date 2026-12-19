@@ -910,8 +910,8 @@ wheels = [
 
 [[package]]
 name = "mstarpy"
-version = "11.1.2"
-source = { git = "https://github.com/Mael-J/mstarpy.git#3921fe4fe97cca13a521434d0d1d06ea5a7e9623" }
+version = "11.1.3"
+source = { git = "https://github.com/Mael-J/mstarpy.git#192281b9644854389a9d18e679fe4c8803600afe" }
 dependencies = [
     { name = "matplotlib" },
     { name = "pandas" },
