@@ -1,27 +1,38 @@
 import mstarpy as ms
+from functools import lru_cache
 
 class FundService:
 
     def __init__(self, session: ms.MorningstarSession):
         self.session = session
+        self._fund_cache = {}
 
+    @staticmethod
+    @lru_cache(maxsize=128)
+    def _get_cached_fund(fund_name: str, session):
+        return ms.Funds(
+            fund_name,
+            session=session
+        )
+
+    def get_fund_instance(self, fund_name: str):
+        return self._get_cached_fund(
+            fund_name,
+            self.session
+        )
+
+
+    
     def get_fund_name(self, fund_name: str):
         """Get the name of the fund."""
-        fund = ms.Funds(
-            fund_name,
-            session=self.session
-        )
+        fund = self.get_fund_instance(fund_name)
 
         return {"fund_name": fund.name, "fund_code": fund.code, "fund_isin": fund.isin}
 
     def get_fund_allocation_map(self, fund_name: str):
         """Get the allocation map of the fund."""
-        fund = ms.Funds(
-            fund_name,
-            session=self.session
-        )
 
-        return fund.allocationMap()
+        return self.get_fund_instance(fund_name).allocationMap()
 
     def get_fund_allocation_weighting(self, fund_name: str):
         """Get the allocation weighting of the fund."""
@@ -30,7 +41,7 @@ class FundService:
             session=self.session
         )
 
-        return fund.allocationWeighting()   
+        return self.get_fund_instance(fund_name).allocationWeighting()   
 
     def get_fund_analyst_rating(self, fund_name: str):
         """Get the analyst rating of the fund."""

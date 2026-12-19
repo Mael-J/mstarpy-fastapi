@@ -33,8 +33,17 @@ from app.routers.response_model import (
     FundHistoricalDataResponse,
     FundHistoricalExpenseResponse,
     FundHistoricalRatingResponse,
-    FundInvestmentFeesResponse,
-    FundInvestmentLookupResponse
+    FundInvestmentFeeResponse,
+    FundInvestmentLookupResponse,
+    FundInvestmentStrategyResponse,
+    FundMarketCapitalizationResponse,
+    FundMaturityResponse,
+    FundDrawDownResponse,
+    FundCategoryMedalistResponse,
+    FundMetadataResponse,
+    FundMorningStarAnalystRatingResponse,
+    FundMorningStarOpinionResponse,
+    FundMultiLevelFixedIncomeResponse,
 
 )
 import datetime
@@ -566,6 +575,7 @@ async def get_fund_fixed_income_style(
             description="Retrieve fund fixed income style box history from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund fixed income style box history returned by Morningstar",
+            response_model=FixedIncomeStyleBoxHistoryResponse,
             responses=response_405
             )
 async def get_fund_fixed_income_style_box_history(
@@ -584,6 +594,7 @@ async def get_fund_fixed_income_style_box_history(
             description="Retrieve fund document information from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund document information returned by Morningstar",
+            response_model = FundDocumentInformationResponse,
             responses=response_405
             )
 async def get_fund_document_information(
@@ -603,6 +614,7 @@ async def get_fund_document_information(
             description="Retrieve fund graph data from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund graph data returned by Morningstar",
+            response_model = FundGraphDataResponse,
             responses=response_405
             )
 async def get_fund_graph_data(
@@ -621,6 +633,7 @@ async def get_fund_graph_data(
             description="Retrieve fund historical data from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund historical data returned by Morningstar",
+            response_model = FundHistoricalDataResponse,
             responses=response_405
             )
 async def get_fund_historical_data(
@@ -638,6 +651,7 @@ async def get_fund_historical_data(
             description="Retrieve fund historical expenses from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund historical expenses returned by Morningstar",
+            response_model = FundHistoricalExpenseResponse,
             responses=response_405
             )
 async def get_fund_historical_expenses(
@@ -656,6 +670,7 @@ async def get_fund_historical_expenses(
             description="Retrieve fund historical rating from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund historical rating returned by Morningstar",
+            response_model = FundHistoricalRatingResponse,
             responses=response_405
             )
 async def get_fund_historical_rating(
@@ -676,6 +691,7 @@ async def get_fund_historical_rating(
             description="Retrieve fund investment fee from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund investment fee returned by Morningstar",
+            response_model = FundInvestmentFeeResponse,
             responses=response_405
             )
 async def get_fund_investment_fee(
@@ -695,6 +711,7 @@ async def get_fund_investment_fee(
             description="Retrieve fund investment lookup from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund investment lookup returned by Morningstar",
+            response_model = FundInvestmentLookupResponse,
             responses=response_405
             )
 async def get_fund_investment_lookup(
@@ -713,6 +730,7 @@ async def get_fund_investment_lookup(
             description="Retrieve fund investment strategy from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund investment strategy returned by Morningstar",
+            response_model = FundInvestmentStrategyResponse,
             responses=response_405
             )
 async def get_fund_investment_strategy(
@@ -732,6 +750,7 @@ async def get_fund_investment_strategy(
             description="Retrieve fund market capitalization from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund market capitalization returned by Morningstar",
+            response_model = FundMarketCapitalizationResponse,
             responses=response_405
             )
 async def get_fund_market_capitalization(
@@ -750,6 +769,7 @@ async def get_fund_market_capitalization(
             description="Retrieve fund maturity schedule from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund maturity schedule returned by Morningstar",
+            response_model = FundMaturityResponse,
             responses=response_405
             )
 async def get_fund_maturity_schedule(
@@ -768,6 +788,7 @@ async def get_fund_maturity_schedule(
             description="Retrieve fund max draw down from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund max draw down returned by Morningstar",
+            response_model = FundDrawDownResponse,
             responses=response_405
             )
 async def get_fund_max_draw_down(
@@ -786,6 +807,7 @@ async def get_fund_max_draw_down(
             description="Retrieve fund medalist comparables from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund medalist comparables returned by Morningstar",
+            response_model = FundCategoryMedalistResponse,
             responses=response_405
             )
 async def get_fund_medalist_comparables(
@@ -804,6 +826,7 @@ async def get_fund_medalist_comparables(
             description="Retrieve fund meta data from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund meta data returned by Morningstar",
+            response_model = FundMetadataResponse,
             responses=response_405
             )
 async def get_fund_meta_data(
@@ -822,6 +845,7 @@ async def get_fund_meta_data(
             description="Retrieve fund Morningstar analyst from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund Morningstar analyst returned by Morningstar",
+            response_model = FundMorningStarAnalystRatingResponse,
             responses=response_405
             )
 async def get_fund_morningstar_analyst(
@@ -840,6 +864,7 @@ async def get_fund_morningstar_analyst(
             description="Retrieve fund Morningstar opinion from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund Morningstar opinion returned by Morningstar",
+            response_model = FundMorningStarOpinionResponse,
             responses=response_405
             )
 async def get_fund_morningstar_opinion(
@@ -858,6 +883,7 @@ async def get_fund_morningstar_opinion(
             description="Retrieve fund multi level fixed income data from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund multi level fixed income data returned by Morningstar",
+            response_model = FundMultiLevelFixedIncomeResponse,
             responses=response_405
             )
 async def get_fund_multi_level_fixed_income_data(

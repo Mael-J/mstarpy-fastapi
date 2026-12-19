@@ -1,5 +1,5 @@
 from pydantic import BaseModel, Field, ConfigDict
-from datetime import date, datetime
+from datetime import date, datetime, time
 from typing import Literal
 from typing import Any
 
@@ -42,9 +42,6 @@ class FundNAV(ResponseBase):
     nav: float
     totalReturn: float
     date: str
-
-
-
 
 
 class AllocationDetail(ResponseBase):
@@ -896,7 +893,7 @@ class FundHistoricalRatingResponse(BaseModel):
     years: dict[str, list[FundHistoricalRating]]
 
 
-class ActualInvestmentFees(ResponseBase):
+class ActualInvestmentFee(ResponseBase):
     kiidOngoingCharge: float
     kiidOngoingChargeDate: datetime
     ongoingCost: float
@@ -905,18 +902,18 @@ class ActualInvestmentFees(ResponseBase):
     transactionFee: float
     distributionFee: float
 
-class EstimatedInvestmentFees(ResponseBase):
+class EstimatedInvestmentFee(ResponseBase):
     ongoingCost: float
     performanceFee: float | None = None
     managementFee: float
     transactionFee: float
     distributionFee: float
 
-class FundInvestmentFeesResponse(ResponseBase):
+class FundInvestmentFeeResponse(ResponseBase):
     domicileCountryId: str
     priceTemplate: str
-    actualInvestmentFees: ActualInvestmentFees
-    estimatedInvestmentFees: EstimatedInvestmentFees
+    actualInvestmentFees: ActualInvestmentFee
+    estimatedInvestmentFees: EstimatedInvestmentFee
 
 
 
@@ -1097,12 +1094,12 @@ class ESG(ResponseBase):
     RawSustainabilityScore: float | None = None
     AUMCoverage: float | None = None
 
-    SustainabilityRating: SustainabilityRating | None = None
-    CarbonScore: CarbonScore | None = None
-    ProductInvolvement: ProductInvolvement | None = None
-    RatingAndScore: RatingAndScore | None = None
-    SustainableInvestment: SustainableInvestment | None = None
-    EmploysExclusions: EmploysExclusions | None = None
+    SustainabilityRating: SustainabilityRating
+    CarbonScore: CarbonScore
+    ProductInvolvement: ProductInvolvement
+    RatingAndScore: RatingAndScore 
+    SustainableInvestment: SustainableInvestment 
+    EmploysExclusions: EmploysExclusions
 
 
 # =========================
@@ -1126,7 +1123,7 @@ class LastPrice(ResponseBase):
     MarketTimeZone: str | None = None
 
     Value: float | None = None
-    Currency: Currency | None = None
+    Currency: Currency
 
 
 # =========================
@@ -1158,11 +1155,11 @@ class OverallRating(ResponseBase):
 
 
 class MedalistRating(ResponseBase):
-    OverallRating: OverallRating | None = None
+    OverallRating: OverallRating
 
 
 class Research(ResponseBase):
-    MedalistRating: MedalistRating | None = None
+    MedalistRating: MedalistRating
 
 
 # =========================
@@ -1185,21 +1182,21 @@ class FundInvestmentLookupResponse(ResponseBase):
 
     FundNetAssetValues: list[FundNetAssetValue] | None = None
 
-    ESG: ESG | None = None
+    ESG: ESG
 
     Domicile: str | None = None
     RealtimeId: str | None = None
 
-    Currency: Currency | None = None
+    Currency: Currency
 
     RiskAndRating: list[RiskAndRating] | None = None
 
-    LastPrice: LastPrice | None = None
+    LastPrice: LastPrice
 
     Benchmark: list[Benchmark] | None = None
     FundBenchmark: list[FundBenchmark] | None = None
 
-    Research: Research | None = None
+    Research: Research
 
 
 
@@ -1347,3 +1344,352 @@ class FundComponents(ResponseBase):
 class FundDocumentInformationResponse(ResponseBase):
     page: FundPage
     components: FundComponents
+
+
+    	
+class FundInvestmentStrategyResponse(ResponseBase):
+    investmentStrategy: str | None = None
+    languageId: str | None = None
+    isInvestmentStrategyEmpty: bool | None = None
+    template: str | None = None
+    domicileCountryId: str | None = None
+
+
+class MarketCapitalization(ResponseBase):
+    portfolioDate: date | None = None
+    name: str | None = None
+    avgMarketCap: float | None = None
+    giant: float | None = None
+    large: float | None = None
+    medium: float | None = None
+    small: float | None = None
+    micro: float | None = None
+
+class FundMarketCapitalizationResponse(ResponseBase):
+    portfolioDate: date | None = None
+    assetType: str | None = None
+    currencyId: str | None = None
+    fund: MarketCapitalization | None = None
+    category: MarketCapitalization | None = None
+    index: MarketCapitalization | None = None
+
+
+
+class MaturitySchedule(ResponseBase):
+
+    date: datetime | None = None
+    name: str | None = None
+    schedule: list[str] = Field(default_factory=list)
+
+
+class FundMaturityResponse(ResponseBase):
+
+    fund: MaturitySchedule | None = None
+    benchMark: MaturitySchedule | None = None
+    category: MaturitySchedule | None = None
+    proxy: MaturitySchedule | None = None
+
+    scheduleLabel: list[str] = Field(default_factory=list)
+
+
+
+class DrawDownMeasure(ResponseBase):
+    secId: str | None = None
+    asOfDate: datetime | None = None
+
+    upside: float | None = None
+    downside: float | None = None
+    maxDrawDown: float | None = None
+
+    peakDate: datetime | None = None
+    valleyDate: datetime | None = None
+    duration: int | None = None
+
+    isAddExtendedFlag: bool | None = None
+
+
+class FundDrawDownResponse(ResponseBase):
+    year: int | None = None
+
+    maxDrawDownAsOfDate: datetime | None = None
+
+    fundName: str | None = None
+    indexName: str | None = None
+    categoryName: str | None = None
+
+    peakDate: datetime | None = None
+    valleyDate: datetime | None = None
+    duration: int | None = None
+
+    inceptionDate: datetime | None = None
+
+    calculationBenchmark: str | None = None
+    cur: str | None = None
+
+    measureMap: dict[str, DrawDownMeasure] = Field(
+        default_factory=dict
+    )
+
+
+
+
+class CategoryMedalist(ResponseBase):
+    secId: str | None = None
+    endDate: datetime | None = None
+    tradingSymbol: str | None = None
+    legalName: str | None = None
+    name: str | None = None
+
+    medalistRating: str | None = None
+    medalistRatingDate: str | None = None
+
+    parentScoreType: str | None = None
+    peopleScoreType: str | None = None
+    processScoreType: str | None = None
+
+    parentScore: str | None = None
+    peopleScore: str | None = None
+    processScore: str | None = None
+    priceScore: str | None = None
+
+    parentScoreLabel: str | None = None
+    peopleScoreLabel: str | None = None
+    processScoreLabel: str | None = None
+    medalistRatingLabel: str | None = None
+
+    analystDriven: str | None = None
+    dataCoverage: str | None = None
+    analystRating: str | None = None
+
+    overallMorningstarRating: int | None = None
+    overallMorningstarRatingAsOfDate: datetime | None = None
+    ePUsedForOverallRating: bool | None = None
+
+    trailingYearToDateReturn: float | None = None
+    trailing1YearReturn: float | None = None
+    trailing3YearReturn: float | None = None
+    trailing5YearReturn: float | None = None
+
+    ePUsedFor1YearReturn: bool | None = None
+    ePUsedFor5YearReturn: bool | None = None
+    ePUsedFor3YearReturn: bool | None = None
+
+    expenseRatio: float | None = None
+    managementExpenseRatio: float | None = None
+    ongoingCharge: float | None = None
+
+    baseCurrencyId: str | None = None
+    tNAInShareClassCurrency: str | None = None
+    flow1Yr: float | None = None
+
+    fundShareClassTypeId: str | None = None
+    fundShareClassTypeName: str | None = None
+    lastShareClassNetAsset: float | None = None
+
+    SecurityType: str | None = None
+
+    morningstarRatingFor3Year: int | None = None
+    morningstarRatingFor5Year: int | None = None
+    morningstarRatingFor10Year: int | None = None
+
+    process: str | None = None
+    people: str | None = None
+    parent: str | None = None
+
+    sustainabilityFundQuintile: int | None = None
+
+    isLowCarbon: str | None = None
+    isDesignatedLowCarbon: str | None = None
+
+    domicileCountryId: str | None = None
+    disclosureCodes: str | None = None
+
+
+class FundCategoryMedalistResponse(ResponseBase):
+    userType: str | None = None
+    categoryName: str | None = None
+    secId: str | None = None
+    name: str | None = None
+    getCategoryId: str | None = None
+    ticker: str | None = None
+
+    categoryMedalist: list[CategoryMedalist] = []
+    primaryMedalist: CategoryMedalist | None = None
+    
+
+class FundMetadataResponse(ResponseBase):
+    secId: str | None = None
+    fundId: str | None = None
+    name: str | None = None
+    tradingSymbol: str | None = None
+    performanceId: str | None = None
+    masterPortfolioId: str | None = None
+    isin: str | None = None
+    securityType: str | None = None
+    shortCountryId: str | None = None
+    categoryId: str | None = None
+    domicileCountryId: str | None = None
+    fundShareClassId: str | None = None
+
+    assetType: str | None = None
+    quoteTemplate: str | None = None
+    quoteTemplateForEtf: str | None = None
+    securityTemplate: str | None = None
+    priceTemplate: str | None = None
+
+    caFundCode: str | None = None
+    alternativeFundCodes: str | None = None
+    selectedFundCode: str | None = None
+
+    baseCurrencyId: str | None = None
+    performanceTemplate: str | None = None
+    countryId: str | None = None
+    broadCategoryGroupId: str | None = None
+    template: str | None = None
+    userType: str | None = None
+    newAssetType: str | None = None
+
+    countryOfSales18: int | None = None
+    countryOfSales34: int | None = None
+    newStatus: int | None = None
+
+    legalStructure: str | None = None
+    fundSubType: str | None = None
+    taxClassDesignation: str | None = None
+
+    is_ltaf: str | None = None
+    is_eltif: str | None = None
+    is_reit: str | None = None
+    is_business_development_company: str | None = None
+
+    morningstarIndex: str | None = None
+    morningstarIndexId: str | None = None
+
+    primaryProspectusBenchmarkIndex: str | None = None
+    primaryProspectusBenchmarkIndexId: str | None = None
+
+    morningstarCategoryIndex: str | None = None
+    morningstarCategoryIndexId: str | None = None
+
+    hasParent: bool | None = None
+
+
+class FundMorningStarAnalystRatingResponse(ResponseBase):
+    morningstarRatingFor3Year: int | None = None
+    morningstarRatingFor5Year: int | None = None
+    morningstarRatingFor10Year: int | None = None
+    overallMorningstarRating: int | None = None
+
+    categoryMedalist: list[CategoryMedalist] = Field(default_factory=list)
+    primaryMedalist: CategoryMedalist | None = None
+
+    analystRating: str | None = None
+    analystRatingDate: datetime | None = None
+    morningstarRatingDate: datetime | None = None
+
+    history: list[dict[str, Any]] = Field(default_factory=list)
+
+    userType: str | None = None
+    categoryName: str | None = None
+
+    flagshipShareClassID: str | None = None
+    flagshipName: str | None = None
+    isAusFlagship: bool | None = None
+
+    quantHistory: list[dict[str, Any]] = Field(default_factory=list)
+    quantRating: str | None = None
+    quantRatingDate: datetime | None = None
+
+class FundAnalysisSection(ResponseBase):
+    authorId: int | None = None
+    title: str | None = None
+    publishDate: datetime | None = None
+    scorePublishDate: datetime | None = None
+    ratingScale: str | None = None
+    rating: str | None = None
+    ratingType: str | None = None
+    authorName: str | None = None
+    content: str | None = None
+    authorTitle: str | None = None
+
+
+class FundAnalysisECL(ResponseBase):
+    sustainabilityDistribution: dict | None = None
+    assetManager: dict | None = None
+
+
+class FundMorningStarOpinionResponse(ResponseBase):
+    morningstarMedalistRatingMethodologyVersion: str | None = None
+    priceScore: float | None = None
+
+    analysis: FundAnalysisSection | None = None
+    process: FundAnalysisSection | None = None
+    parent: FundAnalysisSection | None = None
+    people: FundAnalysisSection | None = None
+    price: FundAnalysisSection | None = None
+    performance: FundAnalysisSection | None = None
+
+    reasonMissing: str | None = None
+    notes: str | None = None
+    recentNotes: str | None = None
+
+    processText: list[str] = Field(default_factory=list)
+    portfolioText: list[str] | None = None
+
+    ecl: FundAnalysisECL | None = None
+
+    userType: str | None = None
+    id: int | None = None
+    rpsCovered: bool | None = None
+    isLocalized: bool | None = None
+    shareClassId: str | None = None
+    isRatingV2: bool | None = None
+
+    suitability: str | None = None
+    fundamental: str | None = None
+    fees: str | None = None
+    portfolioConstruction: str | None = None
+    alternatives: str | None = None
+
+    analystDrivenPortion: str | None = None
+    dataCoverage: str | None = None
+
+    translationautomated: bool | None = None
+    disclosureCodes: str | None = None
+    disclosureDescriptions: str | None = None
+
+
+class FixedIncomePrimaryData(ResponseBase):
+    Negative: float | None = None
+    zeroToOne: float | None = Field(default=None, alias="0 to 1%")
+    oneToThree: float | None = Field(default=None, alias="1 to 3%")
+    threeToFive: float | None = Field(default=None, alias="3 to 5%")
+    fiveToSeven: float | None = Field(default=None, alias="5 to 7%")
+    sevenToTen: float | None = Field(default=None, alias="7 to 10%")
+    tenToTwenty: float | None = Field(default=None, alias="10 to 20%")
+    greaterThanTwenty: float | None = Field(
+        default=None,
+        alias="Greater than 20%"
+    )
+    Unknown: float | None = None
+    NotApplicable: float | None = Field(
+        default=None,
+        alias="Not Applicable"
+    )
+    weight: float | None = None
+
+
+class FixedIncomeSecondaryData(ResponseBase):
+    secondaryAttributeName: str | None = None
+    weight: float | None = None
+    primaryData: FixedIncomePrimaryData | None = None
+
+
+class FundMultiLevelFixedIncomeResponse(ResponseBase):
+    fundName: str | None = None
+    assetType: str | None = None
+    asOfDate: datetime | None = None
+    primary: str | None = None
+    secondary: str | None = None
+
+    data: list[FixedIncomeSecondaryData] = Field(default_factory=list)
