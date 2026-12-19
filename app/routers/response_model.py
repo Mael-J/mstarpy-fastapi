@@ -1,7 +1,12 @@
 from pydantic import BaseModel, Field, ConfigDict
+from datetime import date, datetime
+from typing import Literal
+from typing import Any
 
+class ResponseBase(BaseModel):
+    model_config = ConfigDict(extra="allow")
 
-class FundValue(BaseModel):
+class FundValue(ResponseBase):
     """Represents the value of a fund returned by Morningstar."""
     performanceID: str
     securityID: str
@@ -19,20 +24,20 @@ class FundValue(BaseModel):
     baseCurrency: str | None = None
 
 
-class FundListItem(BaseModel):
+class FundListItem(ResponseBase):
     """Represents an item in the fund list returned by Morningstar."""
     type: str = Field(description="Type of result, e.g. security")
     score: float = Field(description="Morningstar relevance score")
     value: FundValue
 
 
-class FundName(BaseModel):
+class FundName(ResponseBase):
     """Represents the name and identifiers of a fund returned by Morningstar."""
     fund_name: str
     fund_code: str
     fund_isin: str
 
-class FundNAV(BaseModel):
+class FundNAV(ResponseBase):
     """Represents the NAV and total return of a fund on a specific date."""
     nav: float
     totalReturn: float
@@ -42,7 +47,7 @@ class FundNAV(BaseModel):
 
 
 
-class AllocationDetail(BaseModel):
+class AllocationDetail(ResponseBase):
     netAllocation: str | None = None
     shortAllocation: str | None = None
     longAllocation: str | None = None
@@ -51,13 +56,13 @@ class AllocationDetail(BaseModel):
     targetAllocation: str | None = None
 
 
-class DualViewTotal(BaseModel):
+class DualViewTotal(ResponseBase):
     longVal: float
     shortVal: float
     netVal: float
 
 
-class DualViewData(BaseModel):
+class DualViewData(ResponseBase):
     performanceId: str
 
     # Market values
@@ -112,8 +117,7 @@ class DualViewData(BaseModel):
     economicExposureTotal: DualViewTotal | None = None
 
 
-class FundAllocationMapResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundAllocationMapResponse(ResponseBase):
 
     # General information
     assetType: str | None = None
@@ -145,8 +149,6 @@ class FundAllocationMapResponse(BaseModel):
 
 class FundAllocationWeightingResponse(BaseModel):
 
-    model_config = ConfigDict(extra="allow")
-
     portfolioDate: str | None = None
     masterPortfolioId: str | None = None
     largeValue: str | None = None
@@ -159,9 +161,8 @@ class FundAllocationWeightingResponse(BaseModel):
     smallBlend: str | None = None
     smallGrowth: str | None = None
 
-class FundAnalystRatingResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
-
+class FundAnalystRatingResponse(ResponseBase):
+    
     rating: str | None = None
     medalistRating: str | None = None
     medalistRatingLabel: str | None = None
@@ -170,7 +171,8 @@ class FundAnalystRatingResponse(BaseModel):
     noPremiumChinaFund: bool | None = None
 
 
-class AnalystRatingFund(BaseModel):
+class AnalystRatingFund(ResponseBase):
+     
      rating: str | None = None
      medalistRating: str | None = None
      medalistRatingLabel: str | None = None
@@ -187,8 +189,7 @@ class AnalystRatingFund(BaseModel):
      secId: str | None = None
      securityType: str | None = None
 
-class FundAnalystRatingTopFundsResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundAnalystRatingTopFundsResponse(ResponseBase):
 
     userType: str | None = None
     analystRatingFundList: list[AnalystRatingFund] | None = None
@@ -198,8 +199,8 @@ class FundAnalystRatingTopFundsResponse(BaseModel):
     noPremiumChinaFund: bool | None = None
 
 
-class FundAnalystRatingUpDownResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundAnalystRatingUpDownResponse(ResponseBase):
+
     topAnalystRatingUpDownList: list | None = None
     userType: str | None = None
     currency: str | None = None
@@ -208,7 +209,7 @@ class FundAnalystRatingUpDownResponse(BaseModel):
     secId: str | None = None
     noPremiumChinaFund: bool | None = None
 
-class FundCarbonMetricsResponse(BaseModel):
+class FundCarbonMetricsResponse(ResponseBase):
     	
     topAnalystRatingUpDownList: list | None = None
     userType: str | None = None
@@ -238,8 +239,7 @@ class FundCarbonMetricsResponse(BaseModel):
     isDesignatedLowCarbon: bool | None = None
 
 
-class CostItem(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class CostItem(ResponseBase):
     year: int | None = None
     endNetAsset: float | None = None
     purchase: float | None = None
@@ -251,8 +251,7 @@ class CostItem(BaseModel):
     redemptionPer: float | None = None
     totalPer: float | None = None
 
-class FundCostIllustrationResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundCostIllustrationResponse(ResponseBase):
     prospectusDate: str | None = None
     expectedReturn: float | None = None
     initial: float | None = None
@@ -265,9 +264,7 @@ class FundCostIllustrationResponse(BaseModel):
     costItems: list[CostItem] | None = None
 
 
-class FundCostProjectionResponse(BaseModel):
-
-    model_config = ConfigDict(extra="allow")
+class FundCostProjectionResponse(ResponseBase):
     initialInvestment: float | None = None
     yearsToCalculate: int | None = None
     growthRatePercent: float | None = None
@@ -283,9 +280,7 @@ class FundCostProjectionResponse(BaseModel):
     priceTemplate: str | None = None
     fundSubType: str | None = None
 
-class CouponRange(BaseModel):
-
-    model_config = ConfigDict(extra="allow")
+class CouponRange(ResponseBase):
     portfolioDate: str | None = None
     name: str | None = None
     coupon0: float | None = None
@@ -297,16 +292,14 @@ class CouponRange(BaseModel):
     couponMoreThan10: float | None = None
 
 
-class FundCouponRangeResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundCouponRangeResponse(ResponseBase):
     fundCouponRange: CouponRange | None = None
     categoryCouponRange: CouponRange | None = None
     benchmarkCouponRange: CouponRange | None = None
     morningstarIndexCouponRange: CouponRange | None = None
 
 
-class CreditQuality(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class CreditQuality(ResponseBase):
     creditQualityDate: str | None = None
     creditQualityAAA: str | None = None
     creditQualityAA: str | None = None
@@ -317,8 +310,7 @@ class CreditQuality(BaseModel):
     creditQualityBelowB: str | None = None
     creditQualityNotRated: str | None = None
 
-class FundCreditQualityResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundCreditQualityResponse(ResponseBase):
     fundName: str | None = None
     categoryName: str | None = None
     indexName: str | None = None
@@ -327,9 +319,7 @@ class FundCreditQualityResponse(BaseModel):
     index: CreditQuality | None = None
 
 
-class FundDistribution(BaseModel):
-
-    model_config = ConfigDict(extra="allow")
+class FundDistribution(ResponseBase):
     distributionDate: str | None = None
     distributionNav: float | None = None
     income: float | None = None
@@ -343,15 +333,15 @@ class FundDistribution(BaseModel):
     canadianDividend: float | None = None
 
 
-class FundDistributionResponse(BaseModel):
+class FundDistributionResponse(ResponseBase):
 
-    model_config = ConfigDict(extra="allow")
+
     distribution: list[FundDistribution] | None = None
     baseCurrencyId: str | None = None
     template: str | None = None
 
-class EquityStyle(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class EquityStyle(ResponseBase):
+
     prospectiveEarningsYield: float | None = None
     prospectiveBookValueYield: float | None = None
     prospectiveRevenueYield: float | None = None
@@ -367,18 +357,18 @@ class EquityStyle(BaseModel):
     secId: str | None = None
     currencyId: str | None = None
 
-class FundEquityStyleResponse(BaseModel):
+class FundEquityStyleResponse(ResponseBase):
 
-    model_config = ConfigDict(extra="allow")
+
     portfolioDate: str | None = None
     assetType: str | None = None
     fund: EquityStyle | None = None
     categoryAverage: EquityStyle | None = None
     indexAverage: EquityStyle | None = None
 
-class EquityStyleBoxHistory(BaseModel):
+class EquityStyleBoxHistory(ResponseBase):
 
-    model_config = ConfigDict(extra="allow")
+
     year: int | None = None
     portfolioDate: str | None = None
     style: int | None = None
@@ -386,16 +376,16 @@ class EquityStyleBoxHistory(BaseModel):
     relativeVolatility: float | None = None
     categoryName: str | None = None
 
-class FundEquityStyleBoxHistoryResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundEquityStyleBoxHistoryResponse(ResponseBase):
+
     history: list[EquityStyleBoxHistory] | None = None
     secId: str | None = None
     masterPortfolioId: str | None = None
     asOfDate: str | None = None
 
 
-class EsgData(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class EsgData(ResponseBase):
+
     sociallyResponsibleFund : str | None = None
     ethicalIssueStrategyFocus: str | None = None
     portfolioDate: str | None = None
@@ -433,8 +423,8 @@ class EsgData(BaseModel):
     sustainabilityMandateSurveyed: str | None = None
 
 
-class EsgScoreCalculation(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class EsgScoreCalculation(ResponseBase):
+
     basedPercentAUM: float | None = None
     portfolioESGScore: float | None = None
     portfolioESGScoreCategory: float | None = None
@@ -468,8 +458,7 @@ class EsgScoreCalculation(BaseModel):
     HistoryAvgSustainabilityPercentCategoryRank: float | None = None
     numberofFundsAnalyzedinCategorySustainability: float | None = None
 
-class SustainabilityIntentionality(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class SustainabilityIntentionality(ResponseBase):
     investmentId: str | None = None
     eSGIncorporation: str | None = None
     eSGEngagement: str | None = None
@@ -506,8 +495,8 @@ class SustainabilityIntentionality(BaseModel):
     excludesOther: str | None = None
     employsExclusionsOverall: str | None = None
 
-class FundEsgDataResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundEsgDataResponse(ResponseBase):
+
     userType: str
     esgData: EsgData
     esgScoreCalculation: EsgScoreCalculation
@@ -517,8 +506,7 @@ class FundEsgDataResponse(BaseModel):
     sustainabilityIntentionality: SustainabilityIntentionality
 
 
-class Carbon(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class Carbon(ResponseBase):
     carbonPortfolioCoveragePct: str | None = None
     carbonRiskScore: str | None = None
     carbonRiskScoreCategoryAverage: str | None = None
@@ -539,8 +527,7 @@ class Carbon(BaseModel):
     carbonRiskPercentageOfPortfolioCovered: str | None = None
     isDesignatedLowCarbon: str | None = None
 
-class FundEsgRiskResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundEsgRiskResponse(ResponseBase):
     sustainabilityFundQuintile: int
     fundHistoryAvgSustainabilityScore: float
     fundSustainabilityScore: float
@@ -558,20 +545,19 @@ class FundEsgRiskResponse(BaseModel):
     carbon: Carbon
 
 
-class HistoricalRange(BaseModel):
+class HistoricalRange(ResponseBase):
     year: str
     min: float
     max: float
 
-class UniqueFactor(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class UniqueFactor(ResponseBase):
     categoryAvg: float
     indexAvg: float
     percentile: float
     historicRange: list[HistoricalRange]
 
-class Factor(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class Factor(ResponseBase):
+
     style: UniqueFactor
     yield_: UniqueFactor = Field(alias="yield")
     quality: UniqueFactor
@@ -582,8 +568,7 @@ class Factor(BaseModel):
     size: UniqueFactor
 
 
-class FundFactorProfileResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundFactorProfileResponse(ResponseBase):
     secId: str
     name: str
     categoryId: str
@@ -599,9 +584,7 @@ class FundFactorProfileResponse(BaseModel):
     factors: Factor
 
 
-class FundFeeLevelResponse(BaseModel):
-
-    model_config = ConfigDict(extra="allow")
+class FundFeeLevelResponse(ResponseBase):
     morningstarFeeLevelRankDate: str | None = None
     morningstarFeeLevelGroup: str | None = None
     name: str | None = None
@@ -632,9 +615,7 @@ class FundFeeLevelResponse(BaseModel):
     PRIIPSKIDOngoingCostsOtherCostsDate: str | None = None
 
 
-class Mifid(BaseModel):
-
-    model_config = ConfigDict(extra="allow")
+class Mifid(ResponseBase):
     SummaryRiskIndicator: int | None = None
     SummaryRiskIndicatorDate: str | None = None
     PerformanceFeeEstimated: float | None = None
@@ -687,17 +668,15 @@ class Mifid(BaseModel):
     EMTValueAssessmentReviewNextDateUK: str | None = None
     EMTValueAssessmentReviewNextDateUK: str | None = None
 
-class CollectedSRRI(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class CollectedSRRI(ResponseBase):
+
     Date: str | None = None
     Rank: int | None = None
 
-class KID(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class KID(ResponseBase):
     SRI: int | None = None
 
-class FundFeeMifidResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundFeeMifidResponse(ResponseBase):
     dbgtime: str | None = None
     Id: str | None = None
     Name: str | None = None
@@ -706,8 +685,7 @@ class FundFeeMifidResponse(BaseModel):
     Kid: KID = Field(alias="KID")
 
 
-class FinancialMetric(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FinancialMetric(ResponseBase):
     masterPortfolioId: str | None = None
     portfolioDate: str | None = None
     wideMoatPercentage: str | None = None
@@ -723,16 +701,14 @@ class FinancialMetric(BaseModel):
     securityName: str | None = None
 
 
-class FundFinancialMetricsResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FundFinancialMetricsResponse(ResponseBase):
     userType: str | None = None
     fund: FinancialMetric | None = None
     category: FinancialMetric | None = None
     index: FinancialMetric | None = None
 
 
-class FixedIncomeStyle(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FixedIncomeStyle(ResponseBase):
     secId: str | None = None
     secName: str | None = None
     portfolioDate: str | None = None
@@ -747,11 +723,627 @@ class FixedIncomeStyle(BaseModel):
     avgPrice: float | None = None
     yieldToMaturity: float | None = None
 
-class FixedIncomeStyleResponse(BaseModel):
-    model_config = ConfigDict(extra="allow")
+class FixedIncomeStyleResponse(ResponseBase):
     isCan: bool | None = None
     portfolioDate: str | None = None
     assetType: str | None = None
     fixedIncStyleBox: str | None = None
     fund: FixedIncomeStyle | None = None
     categoryAverage: FixedIncomeStyle | None = None
+
+class FixedIncomeStyleBoxHistory(ResponseBase):
+    year: int | None = None
+    portfolioDate: str | None = None
+    style: str | None = None
+    percentage: float | None = None
+    relativeVolatility: float | None = None
+    categoryName: str | None = None
+
+class FixedIncomeStyleBoxHistoryResponse(ResponseBase):
+    history: list[FixedIncomeStyleBoxHistory] | None = None
+    secId: str | None = None
+    masterPortfolioId: str | None = None
+    asOfDate: str | None = None
+
+
+class FundGraphData(ResponseBase):
+    yr: int | None = None
+    naQ1: float | None = None
+    naQ2: float | None = None
+    naQ3: float | None = None
+    naQ4: float | None = None
+    naYr: float | None = None
+    nfQ1: float | None = None
+    nfQ2: float | None = None
+    nfQ3: float | None = None
+    nfQ4: float | None = None
+    nfYr: float | None = None
+    numFund: int | None = None
+    industryMarketShare: float | None = None
+    growthRate: float | None = None
+    nfMagnitude: str | None = None
+    naMagnitude: str | None = None
+
+class FundGraphDataResponse(ResponseBase):
+    startYear: int | None = None
+    latestDate: str | None = None
+    endYear: int | None = None
+    secId: str | None = None
+    currency: str | None = None
+    data: list[FundGraphData] | None = None
+
+
+class DataPoint(ResponseBase):
+    date: datetime
+    value: float | None = None
+
+
+class GraphData(ResponseBase):
+    fund: list[DataPoint]
+    index: list[DataPoint]
+    category: list[DataPoint]
+
+
+class ManagerChange(ResponseBase):
+    date: datetime
+    value: str
+
+
+class Growth10KReturnData(ResponseBase):
+    label: str
+    endDate: datetime
+    datum: list[str | None]
+    epFlag: list[bool]
+
+
+class PerformanceTable(ResponseBase):
+    columnDefs: list[str]
+    growth10KReturnData: list[Growth10KReturnData]
+
+
+class CurrentValue(ResponseBase):
+    type: Literal["fund", "index", "category"]
+    name: str | None = None
+    baseCurrency: str
+    currentValue: float
+    currentSymbol: str
+
+
+class FundHistoricalDataResponse(ResponseBase):
+    userType: str
+    baseCurrency: str
+    asOfDate: datetime
+    startDate: datetime
+
+    categoryName: str
+    indexName: str
+
+    graphData: GraphData
+    fundFlowData: list[DataPoint]
+    managerChange: list[ManagerChange]
+
+    table: PerformanceTable
+    currentValues: list[CurrentValue]
+
+    instrumentId: str
+    fundFlowQuarterlyData: list[DataPoint]
+
+    isLimitAgeData: bool
+    cur: str
+    isUKCefAvailable: bool
+    template: str
+
+
+class FundExpenseHistoryList(ResponseBase):
+    annualReportDate: datetime
+    netExpenseRatio: float | None = None
+    managementExpenseRatio: float | None = None
+
+class FeeLevelMedianList(ResponseBase) :
+    date: str | None = None
+    median: float | None = None
+
+
+class CategoryExpenseAverageList(ResponseBase):
+      year: str | None = None
+      categoryExpenseRatio: float | None = None
+      categoryManagementExpenseRatio: float | None = None
+
+class FundHistoricalExpenseResponse(ResponseBase):
+    feeLevelComparisonGroup: str
+    currentYear: str
+    fundExpenseHistoryList: list[FundExpenseHistoryList]
+    feeLevelMedianList: list[FeeLevelMedianList]
+    categoryExpenseAverageList: list[CategoryExpenseAverageList]
+
+
+class FundHistoricalRating(ResponseBase):
+
+    date: date
+
+    overallRating: str | None = None
+    overallRatingType: str | None = None
+
+    peoplePillarScore: str | None = None
+    peoplePillarScoreType: str | None = None
+
+    processPillarScore: str | None = None
+    processPillarScoreType: str | None = None
+
+    parentPillarScore: str | None = None
+    parentPillarScoreType: str | None = None
+
+    pricePillarScore: str | None = None
+
+    disclosureCodes: str | None = None
+
+    overallDataAvailablityPercentage: str | None = None
+    overallRatingAnalystPercetage: str | None = None
+
+    notePublished: Literal["Y", "N"] | None = None
+    analysisPublished: Literal["Y", "N"] | None = None
+
+    analysisPublishedDate: datetime | None = None
+
+
+class FundHistoricalRatingResponse(BaseModel):
+    model_config = ConfigDict(extra="allow")
+
+    medalistStartDate: date | None = None
+    ticker: str | None = None
+    userType: str | None = None
+
+    years: dict[str, list[FundHistoricalRating]]
+
+
+class ActualInvestmentFees(ResponseBase):
+    kiidOngoingCharge: float
+    kiidOngoingChargeDate: datetime
+    ongoingCost: float
+    performanceFee: float | None = None
+    managementFee: float
+    transactionFee: float
+    distributionFee: float
+
+class EstimatedInvestmentFees(ResponseBase):
+    ongoingCost: float
+    performanceFee: float | None = None
+    managementFee: float
+    transactionFee: float
+    distributionFee: float
+
+class FundInvestmentFeesResponse(ResponseBase):
+    domicileCountryId: str
+    priceTemplate: str
+    actualInvestmentFees: ActualInvestmentFees
+    estimatedInvestmentFees: EstimatedInvestmentFees
+
+
+
+# =========================
+# Currency
+# =========================
+
+class Currency(ResponseBase):
+    Id: str | None = None
+
+
+# =========================
+# Fund Net Asset Values
+# =========================
+
+class FundNetAssetValue(ResponseBase):
+    CurrencyId: str | None = None
+    DayEndDate: datetime | None = None
+    DayEndValue: float | None = None
+    MonthEndDate: datetime | None = None
+    MonthEndValue: float | None = None
+
+
+# =========================
+# ESG - Sustainability
+# =========================
+
+class SustainabilityRating(ResponseBase):
+    Date: datetime | None = None
+    SustainabilityFundQuintile: int | None = None
+    SustainabilityFundQuintileDesc: str | None = None
+
+
+# =========================
+# ESG - Carbon Score
+# =========================
+
+class CarbonScore(ResponseBase):
+    Date: datetime | None = None
+    LowCarbonDesignation: str | None = None
+    CarbonRiskClassification: str | None = None
+
+    CarbonRiskScore: float | None = None
+    CarbonExposureScore: float | None = None
+    CarbonManagementScore: float | None = None
+    CarbonOperationsRisk: float | None = None
+    CarbonProductsAndServicesRisk: float | None = None
+    StrandedAssetsRisk: float | None = None
+
+    PercentOfAUMWithNegligibleCarbonRisk: float | None = None
+    PercentOfAUMWithLowCarbonRisk: float | None = None
+    PercentOfAUMWithMediumCarbonRisk: float | None = None
+    PercentOfAUMWithHighCarbonRisk: float | None = None
+    PercentOfAUMWithSevereCarbonRisk: float | None = None
+
+    OilSandsExtractionInvolvement: float | None = None
+    ArcticOilAndGasExplorationInvolvement: float | None = None
+    FossilFuelInvolvement: float | None = None
+    CarbonSolutionsInvolvement: float | None = None
+    ThermalCoalPowerGenerationInvolvement: float | None = None
+    ThermalCoalExtractionInvolvement: float | None = None
+    OilAndGasGenerationInvolvement: float | None = None
+    OilAndGasProductionInvolvement: float | None = None
+    OilAndGasProductsAndServiceInvolvement: float | None = None
+
+    HistoricCarbonRiskScore: float | None = None
+
+
+# =========================
+# ESG - Product Involvement
+# =========================
+
+class ProductInvolvement(ResponseBase):
+    Date: datetime | None = None
+
+    AbortiveContraceptivesStemCell: float | None = None
+    AdultEntertainment: float | None = None
+    Alcohol: float | None = None
+    AnimalTesting: float | None = None
+    ControversialWeapons: float | None = None
+    FurAndSpecialtyLeather: float | None = None
+    Gambling: float | None = None
+    GMO: float | None = None
+    MilitaryContracting: float | None = None
+    Nuclear: float | None = None
+    PalmOil: float | None = None
+    Pesticides: float | None = None
+    SmallArms: float | None = None
+    ThermalCoal: float | None = None
+    Tobacco: float | None = None
+
+
+# =========================
+# ESG - Rating and Score
+# =========================
+
+class RatingAndScore(ResponseBase):
+    Date: datetime | None = None
+    SustainabilityRatingDate: datetime | None = None
+
+    SustainabilityRating: int | None = None
+    SustainabilityScore: float | None = None
+    SustainabilityPercentRank: int | None = None
+    SustainabilityAbsoluteRank: int | None = None
+    HistoricalSustainabilityScore: float | None = None
+
+    EnvironmentalScore: float | None = None
+    SocialScore: float | None = None
+    GovernanceScore: float | None = None
+
+    PercentAUMCoveredESG: float | None = None
+    NumberOfSecuritiesScoredESG: int | None = None
+
+    PercentAUMCoveredControversy: float | None = None
+    NumberOfSecuritiesScoredControversy: int | None = None
+    NumberOfSecuritiesNotScoredControversy: int | None = None
+
+    PercentAUMWithLow: float | None = None
+    PercentAUMWithBelowAverage: float | None = None
+    PercentAUMWithAverage: float | None = None
+    PercentAUMWithAboveAverage: float | None = None
+    PercentAUMWithHigh: float | None = None
+
+
+# =========================
+# ESG - Sustainable Investment
+# =========================
+
+class SustainableInvestment(ResponseBase):
+    Overall: str | None = None
+    Date: date | None = None
+
+    GeneralESGInvestment: str | None = None
+    InvolvedInHealthyEcosystems: str | None = None
+    InvolvedInHumanDevelopment: str | None = None
+    InvolvedInResourceSecurity: str | None = None
+    InvolvedInBasicNeeds: str | None = None
+
+
+# =========================
+# ESG - Exclusions
+# =========================
+
+class EmploysExclusions(ResponseBase):
+    Overall: str | None = None
+    UsesNormsBasedScreening: str | None = None
+
+    ExcludesAbortionStemCells: str | None = None
+    ExcludesAdultEntertainment: str | None = None
+    ExcludesAlcohol: str | None = None
+    ExcludesAnimalTesting: str | None = None
+    ExcludesControversialWeapons: str | None = None
+    ExcludesFurSpecialtyLeather: str | None = None
+    ExcludesGambling: str | None = None
+    ExcludesGMOs: str | None = None
+    ExcludesMilitaryContracting: str | None = None
+    ExcludesNuclear: str | None = None
+    ExcludesPalmOil: str | None = None
+    ExcludesPesticides: str | None = None
+    ExcludesSmallArms: str | None = None
+    ExcludesThermalCoal: str | None = None
+    ExcludesTobacco: str | None = None
+    ExcludesOther: str | None = None
+    ExcludesFossilFuel: str | None = None
+
+
+# =========================
+# ESG
+# =========================
+
+class ESG(ResponseBase):
+    SustainabilityDate: datetime | None = None
+    SustainabilityRank: int | None = None
+
+    EnvironmentalScore: float | None = None
+    SocialScore: float | None = None
+    GovernanceScore: float | None = None
+    RawSustainabilityScore: float | None = None
+    AUMCoverage: float | None = None
+
+    SustainabilityRating: SustainabilityRating | None = None
+    CarbonScore: CarbonScore | None = None
+    ProductInvolvement: ProductInvolvement | None = None
+    RatingAndScore: RatingAndScore | None = None
+    SustainableInvestment: SustainableInvestment | None = None
+    EmploysExclusions: EmploysExclusions | None = None
+
+
+# =========================
+# Risk and Rating
+# =========================
+
+class RiskAndRating(ResponseBase):
+    Date: datetime | None = None
+    TimePeriod: str | None = None
+    RatingValue: int | None = None
+
+
+# =========================
+# Last Price
+# =========================
+
+class LastPrice(ResponseBase):
+    Date: datetime | None = None
+    MarketDate: date | None = None
+    MarketTime: time | None = None
+    MarketTimeZone: str | None = None
+
+    Value: float | None = None
+    Currency: Currency | None = None
+
+
+# =========================
+# Benchmark
+# =========================
+
+class Benchmark(ResponseBase):
+    Id: str | None = None
+    GlobalAssetClassId: str | None = None
+    Type: str | None = None
+    Name: str | None = None
+
+
+class FundBenchmark(ResponseBase):
+    Id: str | None = None
+    Name: str | None = None
+    Weighting: float | None = None
+
+
+# =========================
+# Research - Medalist Rating
+# =========================
+
+class OverallRating(ResponseBase):
+    Date: date | None = None
+    AnalystDrivenPercentage: float | None = None
+    RatingNumber: int | None = None
+    RatingText: str | None = None
+
+
+class MedalistRating(ResponseBase):
+    OverallRating: OverallRating | None = None
+
+
+class Research(ResponseBase):
+    MedalistRating: MedalistRating | None = None
+
+
+# =========================
+# Main Fund Response
+# =========================
+
+class FundInvestmentLookupResponse(ResponseBase):
+    dbgtime: str | None = None
+
+    Id: str | None = None
+    InceptionDate: datetime | None = None
+    Isin: str | None = None
+
+    InvestmentType: str | None = None
+    HoldingType: str | None = None
+    Type: str | None = None
+
+    Name: str | None = None
+    LegalName: str | None = None
+
+    FundNetAssetValues: list[FundNetAssetValue] | None = None
+
+    ESG: ESG | None = None
+
+    Domicile: str | None = None
+    RealtimeId: str | None = None
+
+    Currency: Currency | None = None
+
+    RiskAndRating: list[RiskAndRating] | None = None
+
+    LastPrice: LastPrice | None = None
+
+    Benchmark: list[Benchmark] | None = None
+    FundBenchmark: list[FundBenchmark] | None = None
+
+    Research: Research | None = None
+
+
+
+# =========================
+# Data Point Properties
+# =========================
+
+class PropertyValue(ResponseBase):
+    value: Any = None
+
+
+class DocumentDataPoint(ResponseBase):
+    field: str
+    name: str | None = None
+    label: str | None = None
+
+    variation: str | None = None
+    secondaryText: str | None = None
+
+    type: str | None = None
+    unit: str | None = None
+
+    defaultWidth: int | None = None
+    minWidth: int | None = None
+    displayWeight: int | None = None
+    defaultSort: str | None = None
+
+    isArray: bool | None = None
+
+    value: Any = None
+    values: list[PropertyValue] | None = None
+
+    displayAs: str | None = None
+    sortAs: str | None = None
+
+    properties: dict[str, PropertyValue] | None = None
+
+    locked: bool | None = None
+
+
+# =========================
+# Page Metadata
+# =========================
+
+class PageMeta(ResponseBase):
+    allowedMarketIDs: list[str] = Field(default_factory=list)
+    identifier: str | None = None
+    unlocked: bool | None = None
+
+
+# =========================
+# Fund Page
+# =========================
+
+class FundPage(ResponseBase):
+    securityID: str | None = None
+    performanceID: str | None = None
+    fundID: str | None = None
+    masterPortfolioID: str | None = None
+
+    universe: str | None = None
+
+    allowedMarketIDs: list[str] = Field(default_factory=list)
+    identifier: str | None = None
+    countriesOfSale: list[str] = Field(default_factory=list)
+
+    domicile: str | None = None
+    investmentType: str | None = None
+    isin: str | None = None
+
+    name: str | None = None
+    baseCurrency: str | None = None
+
+    isActive: bool | None = None
+    fundStarRating: int | None = None
+    medalistRating: str | None = None
+    isLocked: bool | None = None
+
+    dataPoints: dict[str, DocumentDataPoint] = Field(default_factory=dict)
+
+    fundStarRatingDate: date | None = None
+
+    meta: PageMeta | None = None
+
+
+# =========================
+# Advertisement
+# =========================
+
+class AdsPayload(ResponseBase):
+    fundcat: str | None = None
+    familyid: str | None = None
+    brandingNameID: str | None = None
+    sustainabilityRating: int | None = None
+    sector: str | None = None
+
+
+class AdsComponent(ResponseBase):
+    status: int | None = None
+    payload: AdsPayload | None = None
+
+
+# =========================
+# Documents
+# =========================
+
+class FundDocument(ResponseBase):
+    effectiveDate: date | None = None
+    postedDate: date | None = None
+
+    mimeType: str | None = None
+
+    languages: list[str] = Field(default_factory=list)
+    markets: list[str] = Field(default_factory=list)
+
+
+class DocumentCategory(ResponseBase):
+    id: str | None = None
+    name: str | None = None
+    categoryID: str | None = None
+
+    documents: list[FundDocument] = Field(default_factory=list)
+
+    mimeType: str | None = None
+
+
+class DocumentsComponent(ResponseBase):
+    status: int | None = None
+    payload: list[DocumentCategory] = Field(default_factory=list)
+
+
+# =========================
+# Components
+# =========================
+
+class FundComponents(ResponseBase):
+    ads: AdsComponent | None = None
+    documents: DocumentsComponent | None = None
+
+
+# =========================
+# Main Response
+# =========================
+
+class FundDocumentInformationResponse(ResponseBase):
+    page: FundPage
+    components: FundComponents

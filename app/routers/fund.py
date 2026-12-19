@@ -27,6 +27,15 @@ from app.routers.response_model import (
     FundFeeMifidResponse,
     FundFinancialMetricsResponse,
     FixedIncomeStyleResponse,
+    FundDocumentInformationResponse,
+    FixedIncomeStyleBoxHistoryResponse,
+    FundGraphDataResponse,
+    FundHistoricalDataResponse,
+    FundHistoricalExpenseResponse,
+    FundHistoricalRatingResponse,
+    FundInvestmentFeesResponse,
+    FundInvestmentLookupResponse
+
 )
 import datetime
 
