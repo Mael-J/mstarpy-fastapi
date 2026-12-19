@@ -44,6 +44,34 @@ from app.routers.response_model import (
     FundMorningStarAnalystRatingResponse,
     FundMorningStarOpinionResponse,
     FundMultiLevelFixedIncomeResponse,
+    FundOtherFeeResponse,
+    FundOwnershipResponse,
+    FundParentMedalResponse,
+    FundParentMstarRatingResponse,
+    FundTrailingReturnResponse,
+    FundTaxesResponse,
+    FundSustainabilityResponse,
+    FundStrategyPreviewResponse,
+    FundStarRatingDescResponse,
+    FundStarRatingAscFund,
+    FundSnapshotResponse,
+    FundSectorResponse,
+    FundSalesFeesResponse,
+    FundRiskScoreResponse,
+    FundRiskReturnSummaryResponse,
+    FundRiskReturnScatterPlotResponse,
+    FundRegionalSectorIncludeCountryResponse,
+    FundRegionalSectorResponse,
+    FundQuoteResponse,
+    FundProxyVotingShareHolderResponse,
+    FundProxyVotingManagementResponse,
+    FundProductInvolvmentResponse,
+    FundPositionResponse,
+    FundPerformanceTableResponse,
+    FundPeopleResponse,
+    FundParentSummaryResponse,
+    FundParentRatingRecentChangeResponse,
+    FundRiskVolatilityResponse,
 
 )
 import datetime
@@ -937,6 +965,7 @@ async def get_fund_nav(
             description="Retrieve fund other fee from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund other fee returned by Morningstar",
+            response_model=FundOtherFeeResponse,
             responses=response_405
             )
 async def get_fund_other_fee(
@@ -955,6 +984,7 @@ async def get_fund_other_fee(
             description="Retrieve fund ownership zone from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund ownership zone returned by Morningstar",
+            response_model=FundOwnershipResponse,
             responses=response_405
             )
 async def get_fund_ownership_zone(
@@ -973,6 +1003,7 @@ async def get_fund_ownership_zone(
             description="Retrieve fund parent medal from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund parent medal returned by Morningstar",
+            response_model=FundParentMedalResponse,
             responses=response_405
             )
 async def get_fund_parent_medal(
@@ -990,6 +1021,7 @@ async def get_fund_parent_medal(
             description="Retrieve fund parent Morningstar rating from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund parent Morningstar rating returned by Morningstar",
+            response_model=FundParentMstarRatingResponse,
             responses=response_405
             )
 async def get_fund_parent_mstar_rating(
@@ -1007,6 +1039,7 @@ async def get_fund_parent_mstar_rating(
             description="Retrieve fund parent rating recent change from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund parent rating recent change returned by Morningstar",
+            response_model=FundParentRatingRecentChangeResponse,
             responses=response_405
             )
 async def get_fund_parent_rating_recent_change(
@@ -1024,6 +1057,7 @@ async def get_fund_parent_rating_recent_change(
             description="Retrieve fund parent summary from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund parent summary returned by Morningstar",
+            response_model=FundParentSummaryResponse,
             responses=response_405
             )
 async def get_fund_parent_summary(
@@ -1041,6 +1075,7 @@ async def get_fund_parent_summary(
             description="Retrieve fund people from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund people returned by Morningstar",
+            response_model=FundPeopleResponse,
             responses=response_405
             )
 async def get_fund_people(
@@ -1059,6 +1094,7 @@ async def get_fund_people(
             description="Retrieve fund performance table from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund performance table returned by Morningstar",
+            response_model=FundPerformanceTableResponse,
             responses=response_405
             )
 async def get_fund_performance_table(
@@ -1076,6 +1112,7 @@ async def get_fund_performance_table(
             description="Retrieve fund position from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund position returned by Morningstar",
+            response_model=FundPositionResponse,
             responses=response_405
             )
 async def get_fund_position(
@@ -1094,6 +1131,7 @@ async def get_fund_position(
             description="Retrieve fund product involvement from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund product involvement returned by Morningstar",
+            response_model=FundProductInvolvmentResponse,
             responses=response_405
             )
 async def get_fund_product_involvement(
@@ -1112,6 +1150,7 @@ async def get_fund_product_involvement(
             description="Retrieve fund proxy voting management from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund proxy voting management returned by Morningstar",
+            response_model=FundProxyVotingManagementResponse,
             responses=response_405
             )
 async def get_fund_proxy_voting_management(
@@ -1130,6 +1169,7 @@ async def get_fund_proxy_voting_management(
             description="Retrieve fund proxy voting share holder from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund proxy voting share holder returned by Morningstar",
+            response_model=FundProxyVotingShareHolderResponse,
             responses=response_405
             )
 async def get_fund_proxy_voting_share_holder(
@@ -1147,6 +1187,7 @@ async def get_fund_proxy_voting_share_holder(
             description="Retrieve fund quote from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund quote returned by Morningstar",
+            response_model=FundQuoteResponse,
             responses=response_405
             )
 async def get_fund_quote(
@@ -1165,6 +1206,7 @@ async def get_fund_quote(
             description="Retrieve fund regional sector from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund regional sector returned by Morningstar",
+            response_model=FundRegionalSectorResponse,
             responses=response_405
             )
 async def get_fund_regional_sector(
@@ -1183,6 +1225,7 @@ async def get_fund_regional_sector(
             description="Retrieve fund regional sector including countries from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund regional sector including countries returned by Morningstar",
+            response_model=FundRegionalSectorIncludeCountryResponse,
             responses=response_405
             )
 async def get_fund_regional_sector_include_countries(
@@ -1201,6 +1244,7 @@ async def get_fund_regional_sector_include_countries(
             description="Retrieve fund risk return scatterplot from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund risk return scatterplot returned by Morningstar",
+            response_model=FundRiskReturnScatterPlotResponse,
             responses=response_405
             )
 async def get_fund_risk_return_scatterplot(
@@ -1219,6 +1263,7 @@ async def get_fund_risk_return_scatterplot(
             description="Retrieve fund risk return summary from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund risk return summary returned by Morningstar",
+            response_model=FundRiskReturnSummaryResponse,
             responses=response_405
             )
 async def get_fund_risk_return_summary(
@@ -1236,6 +1281,7 @@ async def get_fund_risk_return_summary(
             description="Retrieve fund risk score from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund risk score returned by Morningstar",
+            response_model=FundRiskScoreResponse,
             responses=response_405
             )
 async def get_fund_risk_score(
@@ -1254,6 +1300,7 @@ async def get_fund_risk_score(
             description="Retrieve fund risk volatility from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund risk volatility returned by Morningstar",
+            response_model=FundRiskVolatilityResponse,
             responses=response_405
             )
 async def get_fund_risk_volatility(
@@ -1272,6 +1319,7 @@ async def get_fund_risk_volatility(
             description="Retrieve fund sales fees from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund sales fees returned by Morningstar",
+            response_model=FundSalesFeesResponse,
             responses=response_405
             )
 async def get_fund_sales_fees(
@@ -1290,6 +1338,7 @@ async def get_fund_sales_fees(
             description="Retrieve fund sector from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund sector returned by Morningstar",
+            response_model=FundSectorResponse,
             responses=response_405
             )
 async def get_fund_sector(
@@ -1308,6 +1357,7 @@ async def get_fund_sector(
             description="Retrieve fund snapshot from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund snapshot returned by Morningstar",
+            response_model=FundSnapshotResponse,
             responses=response_405
             )
 async def get_fund_snapshot(
@@ -1326,6 +1376,7 @@ async def get_fund_snapshot(
             description="Retrieve fund star rating fund ascending from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund star rating fund ascending returned by Morningstar",
+            response_model=FundStarRatingAscFund,
             responses=response_405
             )
 async def get_fund_star_rating_fund_asc(
@@ -1344,6 +1395,7 @@ async def get_fund_star_rating_fund_asc(
             description="Retrieve fund star rating fund descending from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund star rating fund descending returned by Morningstar",
+            response_model=FundStarRatingDescResponse,
             responses=response_405
             )
 async def get_fund_star_rating_fund_desc(
@@ -1362,6 +1414,7 @@ async def get_fund_star_rating_fund_desc(
             description="Retrieve fund strategy preview from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund strategy preview returned by Morningstar",
+            response_model=FundStrategyPreviewResponse,
             responses=response_405
             )
 async def get_fund_strategy_preview(
@@ -1380,6 +1433,7 @@ async def get_fund_strategy_preview(
             description="Retrieve fund sustainability from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund sustainability returned by Morningstar",
+            response_model=FundSustainabilityResponse,
             responses=response_405
             )
 async def get_fund_sustainability(
@@ -1398,6 +1452,7 @@ async def get_fund_sustainability(
             description="Retrieve fund taxes from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund taxes returned by Morningstar",
+            response_model=FundTaxesResponse,
             responses=response_405
             )
 async def get_fund_taxes(
@@ -1416,6 +1471,7 @@ async def get_fund_taxes(
             description="Retrieve fund trailing return from Morningstar using the fund code.",
             tags=["Funds"],
             response_description="Fund trailing return returned by Morningstar",
+            response_model=FundTrailingReturnResponse,
             responses=response_405
             )
 async def get_fund_trailing_return(

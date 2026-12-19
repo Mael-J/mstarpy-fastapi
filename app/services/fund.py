@@ -5,7 +5,6 @@ class FundService:
 
     def __init__(self, session: ms.MorningstarSession):
         self.session = session
-        self._fund_cache = {}
 
     @staticmethod
     @lru_cache(maxsize=128)
@@ -20,7 +19,6 @@ class FundService:
             fund_name,
             self.session
         )
-
 
     
     def get_fund_name(self, fund_name: str):
