@@ -896,18 +896,18 @@ class FundHistoricalRatingResponse(BaseModel):
 class ActualInvestmentFee(ResponseBase):
     kiidOngoingCharge: float
     kiidOngoingChargeDate: datetime
-    ongoingCost: float
+    ongoingCost: float | None = None
     performanceFee: float | None = None
-    managementFee: float
-    transactionFee: float
-    distributionFee: float
+    managementFee: float | None = None
+    transactionFee: float | None = None
+    distributionFee: float | None = None
 
 class EstimatedInvestmentFee(ResponseBase):
     ongoingCost: float
     performanceFee: float | None = None
-    managementFee: float
-    transactionFee: float
-    distributionFee: float
+    managementFee: float | None = None
+    transactionFee: float | None = None
+    distributionFee: float | None = None
 
 class FundInvestmentFeeResponse(ResponseBase):
     domicileCountryId: str
@@ -3181,7 +3181,7 @@ class FundTrailingReturnResponse(ResponseBase):
     duration: str | None = None
 
     totalReturnNAV: list[str | None] = Field(default_factory=list)
-    netReturn: list[str | None] = Field(default_factory=list)
+    netReturn: list[float | None] = Field(default_factory=list)
     netOfFeesReturn: list[float | None] = Field(default_factory=list)
     totalReturnNavEPFlag: list[bool] = Field(default_factory=list)
     totalReturnPrice: list[str | None] = Field(default_factory=list)

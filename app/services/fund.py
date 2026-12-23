@@ -293,5 +293,5 @@ class FundService:
 
     def get_fund_trailing_return(self, fund_name: str):
         """Get the trailing return of the fund."""
-        return self.get_fund_instance(fund_name).trailingReturn()
+        return self.get_fund_instance(fund_name).trailingReturn(duration="quarterly")
    
