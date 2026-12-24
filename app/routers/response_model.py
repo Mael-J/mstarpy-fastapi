@@ -525,21 +525,21 @@ class Carbon(ResponseBase):
     isDesignatedLowCarbon: str | None = None
 
 class FundEsgRiskResponse(ResponseBase):
-    sustainabilityFundQuintile: int
-    fundHistoryAvgSustainabilityScore: float
-    fundSustainabilityScore: float
-    historicalSustainabilityScoreGlobalCategoryAverage: float
+    sustainabilityFundQuintile: int | None = None
+    fundHistoryAvgSustainabilityScore: float | None = None
+    fundSustainabilityScore: float | None = None
+    historicalSustainabilityScoreGlobalCategoryAverage: float | None = None
     historicalSovereignSustainabilityScore: float | None = None
     portfolioSovereignSustainabilityScore: float | None = None
-    historicalSovereignSustainabilityCategoryAverage: float
-    percentAUMCoveredESG: float
+    historicalSovereignSustainabilityCategoryAverage: float | None = None
+    percentAUMCoveredESG: float | None = None
     sovereignSustainabilityRatingPercentOfEligiblePortfolioCovered: float | None = None
-    globalCategoryName: str
-    categoryRankDate: str
-    portfolioDateSustainabilityRating: str
-    categoryId: str
-    portfolioDate: str
-    carbon: Carbon
+    globalCategoryName: str | None = None
+    categoryRankDate: str | None = None
+    portfolioDateSustainabilityRating: str | None = None
+    categoryId: str | None = None
+    portfolioDate: str | None = None
+    carbon: Carbon | None = None
 
 
 class HistoricalRange(ResponseBase):
