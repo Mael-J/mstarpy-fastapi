@@ -1975,7 +1975,7 @@ class FundHolding(ResponseBase):
     economicMoat: str | None = None
     sector: str | None = None
     sectorCode: str | None = None
-    holdingTrend: str | None = None
+    holdingTrend: str | dict | None = None
     holdingType: str | None = None
     isin: str | None = None
     cusip: str | None = None
@@ -1990,7 +1990,7 @@ class FundHolding(ResponseBase):
     localCurrencyCode: str | None = None
     prospectusNetExpenseRatio: float | None = None
     oneYearReturn: float | None = None
-    morningstarRating: float | None = None
+    morningstarRating: str |float | None  = None
     ePUsedForOverallRating: int | None = None
     analystRating: str | None = None
     medalistRating: str | None = None
