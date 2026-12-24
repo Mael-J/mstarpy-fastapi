@@ -278,8 +278,10 @@ class FactSheet:
 
     def generate_pdf(self):
 
-
-        logo = r"app/asset/logo_albertine.png"
+        if datetime.date.today() >= datetime.date(datetime.date.today().year, 12, 1) and datetime.date.today() <= datetime.date(datetime.date.today().year+1, 1, 6):
+            logo = r"app/asset/logo_albertine_noel.png"
+        else:
+            logo = r"app/asset/logo_albertine.png"
         logo = base64.b64encode(open(logo, "rb").read()).decode('utf-8')
         asset_type= sector["assetType"]
 
