@@ -1487,13 +1487,28 @@ async def get_fund_trailing_return(
     except Exception as e:
         raise HTTPException(status_code=405, detail=str(e))
 
-@router.get("/fund-fact-sheet",
-            summary="Get fund fact sheet",
-            description="Retrieve fund fact sheet from Morningstar using the fund code.",
-            tags=["Fund Fact Sheet"],
-            response_description="Fund fact sheet returned by Morningstar",
-            responses=response_405
-            )
+@router.get(
+    "/factsheet",
+    summary="Get fund fact sheet",
+    description="Retrieve fund fact sheet from Morningstar using the fund code.",
+    tags=["Fund Fact Sheet"],
+    response_class=Response,
+    response_description="Fund fact sheet returned by Morningstar (PDF)",
+    responses={
+        200: {
+            "description": "PDF fact sheet",
+            "content": {
+                "application/pdf": {
+                    "schema": {
+                        "type": "string",
+                        "format": "binary"
+                    }
+                }
+            }
+        },
+        **response_405
+    }
+)
 async def get_fund_fact_sheet(
 ):
 
