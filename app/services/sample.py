@@ -1,4 +1,19 @@
 
+fund_name = {
+  "fund_name": "IVO Funds - IVO Emerging Markets Corporate Debt EUR R Acc",
+  "fund_code": "F00000WS60",
+  "fund_isin": "LU1165644672"
+}
+
+investment_strategy = {
+  "investmentStrategy": "The investment objective of the Sub-fund is to outperform the following benchmark index over the recommended investment period of three years: the EURIBOR 3-month rate.",
+  "languageId": "0L00000122",
+  "isInvestmentStrategyEmpty": False,
+  "template": "EEA_OE",
+  "domicileCountryId": "LUX"
+}
+
+
 fee_level = {
 
   "morningstarFeeLevelRankDate": "2026-11-30T06:00:00.000",
