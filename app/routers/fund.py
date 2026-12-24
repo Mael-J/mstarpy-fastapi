@@ -1488,7 +1488,7 @@ async def get_fund_trailing_return(
         raise HTTPException(status_code=405, detail=str(e))
 
 @router.get(
-    "/factsheet",
+    "/factsheet/{code}",
     summary="Get fund fact sheet",
     description="Retrieve fund fact sheet from Morningstar using the fund code.",
     tags=["Fund Fact Sheet"],
@@ -1510,10 +1510,12 @@ async def get_fund_trailing_return(
     }
 )
 async def get_fund_fact_sheet(
+    code: str,
+    session: MstarSession
 ):
 
     try:
-        fact_sheet = FactSheet()
+        fact_sheet = FactSheet(code, session)
         pdf = fact_sheet.generate_pdf()
 
         return Response(
