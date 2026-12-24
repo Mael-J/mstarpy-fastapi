@@ -36,7 +36,7 @@ app = FastAPI(
             "description": "Production API"
         },
         {
-            "url": "http://localhost:8000",
+            "url": "http://localhost:8080",
             "description": "Local Testing"
         }
     ],
