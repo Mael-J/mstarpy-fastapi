@@ -2875,3 +2875,32222 @@ trailing_return = {
   "isUKCefTemplateAvailable": False,
   "restructureDate": None
 }
+
+
+mifid = {
+  "dbgtime": "89",
+  "Id": "F00000WS60",
+  "Name": "IVO Emerg Mrts Corp Debt EUR R Acc",
+  "Mifid": {
+    "SummaryRiskIndicator": 2,
+    "SummaryRiskIndicatorDate": "2025-12-31T00:00:00",
+    "PerformanceFeeEstimated": 0.25635,
+    "PerformanceFeeEstimatedDate": "2025-12-31T00:00:00",
+    "TransactionFeeActual": 0.41301,
+    "TransactionFeeActualDate": "2025-12-31T00:00:00",
+    "TransactionFeeEstimated": 0.41301,
+    "TransactionFeeEstimatedDate": "2025-12-31T00:00:00",
+    "PerformanceFeeActual": 0.25635,
+    "PerformanceFeeActualDate": "2025-12-31T00:00:00",
+    "OngoingCostEstimated": 1.67455,
+    "OngoingCostEstimatedDate": "2025-12-31T00:00:00",
+    "OngoingCostActual": 1.67455,
+    "OngoingCostActualDate": "2025-12-31T00:00:00",
+    "ManagementFeeExDistFeeActual": 1.5,
+    "ManagementFeeExDistFeeActualDate": "2025-12-31T00:00:00",
+    "ManagementFeeExDistFeeEstimate": 1.5,
+    "ManagementFeeExDistFeeEstimateDate": "2025-12-31T00:00:00",
+    "InvestorTypeRetail": "Y",
+    "InvestorTypeProfessional": "Y",
+    "InvestorTypeEligibleCounterparty": "Y",
+    "ExpertiseBasic": "Y",
+    "ExpertiseInformed": "Y",
+    "ExpertiseAdvanced": "Y",
+    "DistributionExecutionOnly": "Both (Retail and Professional)",
+    "DistributionInvestmentAdvice": "Both (Retail and Professional)",
+    "DistributionPortfolioManagement": "Both (Retail and Professional)",
+    "DistExecAppTestNonAdv": "Both (Retail and Professional)",
+    "CapitalLossNone": "N",
+    "CapitalLossLimited": "Neutral",
+    "CapitalLossNoGuarantee": "Y",
+    "CapitalLossBeyondInitial": "Y",
+    "ReturnProfilePreservation": "Neutral",
+    "ReturnProfileGrowth": "Y",
+    "ReturnProfileIncome": "N",
+    "ReturnProfileHedging": "N",
+    "ReturnProfileOptionOrLeveraged": "N",
+    "ReturnProfileOther": "Neutral",
+    "LeverageProduct": "N",
+    "ComplexProduct": None,
+    "MIFIDInstrumentType": "UCITS",
+    "ExpertiseExpertInvestorGermany": None,
+    "RecommendedHoldingPeriod": None,
+    "EMTValueAssessmentReviewDateUK": None,
+    "EMTFurtherInformationOnValueForMoneyUK": None,
+    "EMTEffectiveDate": None,
+    "EMTDataReportingValueForMoneyUK": None,
+    "EMTIsAssessmentOfValueRequiredUnderCOLLUK": None,
+    "EMTOtherReviewRelatedToValueAndOrChangesCodeUK": None,
+    "EMTValueAssessmentReviewNextDateUK": None,
+    "MaximumEntryCostAcquired": 0,
+    "MaximumEntryCostAcquiredDate": "2025-12-31T00:00:00",
+    "MaximumExitCostAcquired": 0,
+    "MaximumExitCostAcquiredDate": "2025-12-31T00:00:00",
+    "TypicalExitCost": 0,
+    "TypicalExitCostDate": "2025-12-31T00:00:00",
+    "DistributionFeePercOfNAVEstimated": 0,
+    "MaximumExitFees": [
+      {
+        "Date": "2025-12-31",
+        "Unit": "1",
+        "Value": 0,
+        "Currency": "EUR"
+      },
+      {
+        "Date": "2025-12-31",
+        "Unit": "2",
+        "Value": 0,
+        "Currency": "EUR"
+      }
+    ],
+    "MaximumExitFeesDate": "2025-12-31T00:00:00"
+  },
+  "CollectedSRRI": {
+    "Date": "2025-12-31T00:00:00",
+    "Rank": 4
+  },
+  "KID": {
+    "SRI": 2
+  } }
+
+
+
+holding = {
+  "masterPortfolioId": "158479",
+  "secId": "F0GBR04HG8",
+  "baseCurrencyId": "EUR",
+  "domicileCountryId": "FRA",
+  "numberOfHolding": 133,
+  "numberOfEquityHolding": 93,
+  "numberOfBondHolding": 16,
+  "numberOfOtherHolding": 24,
+  "numberOfHoldingShort": 5,
+  "numberOfEquityHoldingShort": 0,
+  "numberOfBondHoldingShort": 0,
+  "numberOfOtherHoldingShort": 5,
+  "topNCount": 10,
+  "portfolioSuppression": "1",
+  "assetType": "ALLOCATION",
+  "holdingSummary": {
+    "portfolioDate": "2025-03-31T05:00:00",
+    "topHoldingWeighting": 25.77528,
+    "equityNumberOfHolding": 93,
+    "fixedIncomeNumberOfHolding": 16,
+    "numberOfHolding": 138,
+    "numberOfOtherHolding": 29,
+    "lastTurnover": None,
+    "LastTurnoverDate": None,
+    "secId": "F0GBR04HG8",
+    "averageTurnoverRatio": None,
+    "womenDirectors": 40.4,
+    "womenExecutives": 21.24
+  },
+  "holdingActiveShare": {
+    "activeShareValue": None,
+    "activeShareDate": None,
+    "etfBenchmarkProxyName": None,
+    "primaryProspectusBenchmark": "FTSE Eurozone Govt Bond 3-5Y TR EUR [25.00%]; S&P 500 [15.00%]; STOXX Europe 600 NR EUR [60.00%]"
+  },
+  "equityHoldingPage": {
+    "pageSize": 10000,
+    "pageNumber": 1,
+    "totalPage": 1,
+    "numberOfCurPageHolding": 93,
+    "numberOfAllHolding": 93,
+    "holdingList": [
+      {
+        "securityName": "SAP SE",
+        "secId": "0P00009QRW",
+        "performanceId": "0P00009QRW",
+        "holdingTypeId": "E",
+        "weighting": 2.32342,
+        "numberOfShare": 2566,
+        "marketValue": 627130,
+        "shareChange": 66,
+        "country": "Germany",
+        "ticker": "SAP",
+        "totalReturn1Year": -7.4531,
+        "forwardPERatio": 20.9644,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            627130,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE0007164600",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 11.18,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 627130,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Banco Santander SA",
+        "secId": "0P0000A5JA",
+        "performanceId": "0P0000A5JA",
+        "holdingTypeId": "E",
+        "weighting": 2.14363,
+        "numberOfShare": 93383,
+        "marketValue": 578601,
+        "shareChange": 93383,
+        "country": "Spain",
+        "ticker": "SAN",
+        "totalReturn1Year": 8.8382,
+        "forwardPERatio": 8.2713,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            578601,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "ES0113900J37",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 9.88,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Negligible",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "ESP",
+        "currencyName": "Euro",
+        "originalMarketValue": 578601,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "ASML Holding NV",
+        "secId": "0P0000ALDL",
+        "performanceId": "0P0000ALDL",
+        "holdingTypeId": "E",
+        "weighting": 2.11941,
+        "numberOfShare": 944,
+        "marketValue": 572064,
+        "shareChange": 604,
+        "country": "Netherlands",
+        "ticker": "ASML",
+        "totalReturn1Year": 40.64,
+        "forwardPERatio": 20.7469,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "Wide",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            572064,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "NL0010273215",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2023-04-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 8.68,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Negligible",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "NLD",
+        "currencyName": "Euro",
+        "originalMarketValue": 572064,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Novartis AG Registered Shares",
+        "secId": "0P0000A5FH",
+        "performanceId": "0P0000A5FH",
+        "holdingTypeId": "E",
+        "weighting": 1.92363,
+        "numberOfShare": 5072,
+        "marketValue": 519220,
+        "shareChange": -3340,
+        "country": "Switzerland",
+        "ticker": "NOVN",
+        "totalReturn1Year": 22.1253,
+        "forwardPERatio": 14.9701,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "Wide",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            519220,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "CH0012005267",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "CHF",
+        "localCurrencyCode": "CHF",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 10.96,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "CHE",
+        "currencyName": "Swiss Franc",
+        "originalMarketValue": 519220,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "RELX PLC",
+        "secId": "0P00007OT5",
+        "performanceId": "0P00007OT5",
+        "holdingTypeId": "E",
+        "weighting": 1.85709,
+        "numberOfShare": 10831,
+        "marketValue": 501259,
+        "shareChange": 2269,
+        "country": "United Kingdom",
+        "ticker": "REL",
+        "totalReturn1Year": 12.6081,
+        "forwardPERatio": 20.0803,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            501259,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "GB00B2B0DG97",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "GBP",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 8.1,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Negligible",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "GBR",
+        "currencyName": "British Pound Sterling",
+        "originalMarketValue": 501259,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Air Liquide SA",
+        "secId": "0P00009WA4",
+        "performanceId": "0P00009WA4",
+        "holdingTypeId": "E",
+        "weighting": 1.81553,
+        "numberOfShare": 2798,
+        "marketValue": 490042,
+        "shareChange": -832,
+        "country": "France",
+        "ticker": "AI",
+        "totalReturn1Year": 29.5471,
+        "forwardPERatio": 25.2525,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "Wide",
+        "sector": "Basic Materials",
+        "sectorCode": "basicMaterials",
+        "holdingTrend": {
+          "trend": [
+            490042,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000120073",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 12.62,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 490042,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Leonardo SpA Az nom Post raggruppamento",
+        "secId": "0P00009DKB",
+        "performanceId": "0P00009DKB",
+        "holdingTypeId": "E",
+        "weighting": 1.74991,
+        "numberOfShare": 10536,
+        "marketValue": 472329,
+        "shareChange": 10536,
+        "country": "Italy",
+        "ticker": "LDO",
+        "totalReturn1Year": 25.2174,
+        "forwardPERatio": 18.7266,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            472329,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IT0003856405",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 20.27,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ITA",
+        "currencyName": "Euro",
+        "originalMarketValue": 472329,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Siemens AG",
+        "secId": "0P00009QS2",
+        "performanceId": "0P00009QS2",
+        "holdingTypeId": "E",
+        "weighting": 1.72634,
+        "numberOfShare": 2199,
+        "marketValue": 465968,
+        "shareChange": 594,
+        "country": "Germany",
+        "ticker": "SIE",
+        "totalReturn1Year": 13.0782,
+        "forwardPERatio": 20.202,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            465968,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE0007236101",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2018-04-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 22.95,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 465968,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "AstraZeneca PLC",
+        "secId": "0P00007NYP",
+        "performanceId": "0P00007NYP",
+        "holdingTypeId": "E",
+        "weighting": 1.70843,
+        "numberOfShare": 3429,
+        "marketValue": 461134,
+        "shareChange": 3429,
+        "country": "United Kingdom",
+        "ticker": "AZN",
+        "totalReturn1Year": 2.6281,
+        "forwardPERatio": 15.7233,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            461134,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "GB0009895292",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "GBP",
+        "localCurrencyCode": "GBP",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 16.98,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "GBR",
+        "currencyName": "British Pound Sterling",
+        "originalMarketValue": 461134,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Roche Holding AG",
+        "secId": "0P0000AZ48",
+        "performanceId": "0P0000AZ48",
+        "holdingTypeId": "E",
+        "weighting": 1.62495,
+        "numberOfShare": 1443,
+        "marketValue": 438600,
+        "shareChange": 343,
+        "country": "Switzerland",
+        "ticker": "ROP",
+        "totalReturn1Year": 27.4879,
+        "forwardPERatio": 17.6991,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            438600,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "CH0012032048",
+        "cusip": None,
+        "secondarySectorId": "304006",
+        "superSectorName": "corporate",
+        "primarySectorName": "Preferred",
+        "secondarySectorName": "Health-Care",
+        "firstBoughtDate": "2019-01-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "CHF",
+        "localCurrencyCode": "CHF",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 19.64,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "CHE",
+        "currencyName": "Swiss Franc",
+        "originalMarketValue": 438600,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Industria De Diseno Textil SA Share From Split",
+        "secId": "0P0000A5UW",
+        "performanceId": "0P0000A5UW",
+        "holdingTypeId": "E",
+        "weighting": 1.57093,
+        "numberOfShare": 9248,
+        "marketValue": 424021,
+        "shareChange": -6252,
+        "country": "Spain",
+        "ticker": "ITX",
+        "totalReturn1Year": 9.0342,
+        "forwardPERatio": 24.7525,
+        "stockRating": "1",
+        "assessment": "Overvalued",
+        "economicMoat": "Narrow",
+        "sector": "Consumer Cyclical",
+        "sectorCode": "consumerCyclical",
+        "holdingTrend": {
+          "trend": [
+            424021,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "ES0148396007",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2017-02-28T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 10.81,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "1",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "ESP",
+        "currencyName": "Euro",
+        "originalMarketValue": 424021,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Novo Nordisk AS Class B",
+        "secId": "0P0000A5BQ",
+        "performanceId": "0P0000A5BQ",
+        "holdingTypeId": "E",
+        "weighting": 1.54653,
+        "numberOfShare": 6629,
+        "marketValue": 417433,
+        "shareChange": 6629,
+        "country": "Denmark",
+        "ticker": "NOVO B",
+        "totalReturn1Year": -13.8441,
+        "forwardPERatio": 12.1359,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            417433,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DK0062498333",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "DKK",
+        "localCurrencyCode": "DKK",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 18.69,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DNK",
+        "currencyName": "Danish Krone",
+        "originalMarketValue": 417433,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Banco Bilbao Vizcaya Argentaria SA",
+        "secId": "0P0000A5RZ",
+        "performanceId": "0P0000A5RZ",
+        "holdingTypeId": "E",
+        "weighting": 1.43973,
+        "numberOfShare": 30977,
+        "marketValue": 388606,
+        "shareChange": 30977,
+        "country": "Spain",
+        "ticker": "BBVA",
+        "totalReturn1Year": 14.5675,
+        "forwardPERatio": 8.5543,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            388606,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "ES0113211835",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 9.56,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Negligible",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "ESP",
+        "currencyName": "Euro",
+        "originalMarketValue": 388606,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Technip Energies NV Ordinary Shares",
+        "secId": "0P0001LNWL",
+        "performanceId": "0P0001LNWL",
+        "holdingTypeId": "E",
+        "weighting": 1.42338,
+        "numberOfShare": 12747,
+        "marketValue": 384195,
+        "shareChange": -7187,
+        "country": "France",
+        "ticker": "TE",
+        "totalReturn1Year": 15.8122,
+        "forwardPERatio": 13.089,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Energy",
+        "sectorCode": "energy",
+        "holdingTrend": {
+          "trend": [
+            384195,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "NL0014559478",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 19.83,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "NLD",
+        "currencyName": "Euro",
+        "originalMarketValue": 384195,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "L'Oreal SA",
+        "secId": "0P00009WL0",
+        "performanceId": "0P00009WL0",
+        "holdingTypeId": "E",
+        "weighting": 1.42136,
+        "numberOfShare": 1119,
+        "marketValue": 383649,
+        "shareChange": 319,
+        "country": "France",
+        "ticker": "OR",
+        "totalReturn1Year": 27.1411,
+        "forwardPERatio": 29.6736,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "Wide",
+        "sector": "Consumer Defensive",
+        "sectorCode": "consumerDefensive",
+        "holdingTrend": {
+          "trend": [
+            383649,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000120321",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 16.91,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 383649,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Intesa Sanpaolo",
+        "secId": "0P00009DL7",
+        "performanceId": "0P00009DL7",
+        "holdingTypeId": "E",
+        "weighting": 1.41166,
+        "numberOfShare": 80488,
+        "marketValue": 381030,
+        "shareChange": -36020,
+        "country": "Italy",
+        "ticker": "ISP",
+        "totalReturn1Year": 5.5187,
+        "forwardPERatio": 8.6133,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            381030,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IT0000072618",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2018-06-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 11.36,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ITA",
+        "currencyName": "Euro",
+        "originalMarketValue": 381030,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Credit Agricole SA",
+        "secId": "0P00009WE1",
+        "performanceId": "0P00009WE1",
+        "holdingTypeId": "E",
+        "weighting": 1.33838,
+        "numberOfShare": 21535,
+        "marketValue": 361250,
+        "shareChange": -3794,
+        "country": "France",
+        "ticker": "ACA",
+        "totalReturn1Year": -1.2802,
+        "forwardPERatio": 6.3052,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            361250,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000045072",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 17.67,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 361250,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Nestle SA",
+        "secId": "0P0000A5EE",
+        "performanceId": "0P0000A5EE",
+        "holdingTypeId": "E",
+        "weighting": 1.32258,
+        "numberOfShare": 3819,
+        "marketValue": 356986,
+        "shareChange": -2681,
+        "country": "Switzerland",
+        "ticker": "NESN",
+        "totalReturn1Year": 15.521,
+        "forwardPERatio": 18.0832,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Consumer Defensive",
+        "sectorCode": "consumerDefensive",
+        "holdingTrend": {
+          "trend": [
+            356986,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "CH0038863350",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "CHF",
+        "localCurrencyCode": "CHF",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 16.97,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "CHE",
+        "currencyName": "Swiss Franc",
+        "originalMarketValue": 356986,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "ING Groep NV",
+        "secId": "0P0000A63I",
+        "performanceId": "0P0000A63I",
+        "holdingTypeId": "E",
+        "weighting": 1.30041,
+        "numberOfShare": 19511,
+        "marketValue": 351003,
+        "shareChange": 0,
+        "country": "Netherlands",
+        "ticker": "INGA",
+        "totalReturn1Year": 19.511,
+        "forwardPERatio": 8.8339,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            351003,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "NL0011821202",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2017-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 16.68,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "NLD",
+        "currencyName": "Euro",
+        "originalMarketValue": 351003,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "London Stock Exchange Group PLC",
+        "secId": "0P000090TO",
+        "performanceId": "0P000090TO",
+        "holdingTypeId": "E",
+        "weighting": 1.2907,
+        "numberOfShare": 2544,
+        "marketValue": 348381,
+        "shareChange": 2544,
+        "country": "United Kingdom",
+        "ticker": "LSEG",
+        "totalReturn1Year": 25.6552,
+        "forwardPERatio": 19.9203,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            348381,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "GB00B0SWJX34",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "GBP",
+        "localCurrencyCode": "GBp",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 13.85,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "GBR",
+        "currencyName": "British Pound Sterling",
+        "originalMarketValue": 348381,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Deutsche Telekom AG",
+        "secId": "0P00009QP1",
+        "performanceId": "0P00009QP1",
+        "holdingTypeId": "E",
+        "weighting": 1.27819,
+        "numberOfShare": 10082,
+        "marketValue": 345006,
+        "shareChange": -864,
+        "country": "Germany",
+        "ticker": "DTE",
+        "totalReturn1Year": 9.7889,
+        "forwardPERatio": 10.4822,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Communication Services",
+        "sectorCode": "communicationsServices",
+        "holdingTrend": {
+          "trend": [
+            345006,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE0005557508",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2017-08-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 16.31,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 345006,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Legrand SA",
+        "secId": "0P0000DL0J",
+        "performanceId": "0P0000DL0J",
+        "holdingTypeId": "E",
+        "weighting": 1.06781,
+        "numberOfShare": 2964,
+        "marketValue": 288219,
+        "shareChange": 2964,
+        "country": "France",
+        "ticker": "LR",
+        "totalReturn1Year": 9.9488,
+        "forwardPERatio": 17.5747,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            288219,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0010307819",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 13.9,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 288219,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Thales",
+        "secId": "0P00009WR9",
+        "performanceId": "0P00009WR9",
+        "holdingTypeId": "E",
+        "weighting": 1.03639,
+        "numberOfShare": 1139,
+        "marketValue": 279738,
+        "shareChange": -2061,
+        "country": "France",
+        "ticker": "HO",
+        "totalReturn1Year": 25.4149,
+        "forwardPERatio": 20.1207,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            279738,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000121329",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 26.65,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 279738,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Danone SA",
+        "secId": "0P00009WEL",
+        "performanceId": "0P00009WEL",
+        "holdingTypeId": "E",
+        "weighting": 1.02382,
+        "numberOfShare": 3901,
+        "marketValue": 276347,
+        "shareChange": 0,
+        "country": "France",
+        "ticker": "BN",
+        "totalReturn1Year": -10.0288,
+        "forwardPERatio": 15.9744,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Consumer Defensive",
+        "sectorCode": "consumerDefensive",
+        "holdingTrend": {
+          "trend": [
+            276347,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000120644",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-11-30T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 15.67,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 276347,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Enel SpA",
+        "secId": "0P00009DJR",
+        "performanceId": "0P00009DJR",
+        "holdingTypeId": "E",
+        "weighting": 0.99649,
+        "numberOfShare": 35877,
+        "marketValue": 268970,
+        "shareChange": 7321,
+        "country": "Italy",
+        "ticker": "ENEL",
+        "totalReturn1Year": 20.5155,
+        "forwardPERatio": 12.8866,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Utilities",
+        "sectorCode": "utilities",
+        "holdingTrend": {
+          "trend": [
+            268970,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IT0003128367",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2017-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 17.9,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ITA",
+        "currencyName": "Euro",
+        "originalMarketValue": 268970,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Koninklijke KPN NV",
+        "secId": "0P0000A63U",
+        "performanceId": "0P0000A63U",
+        "holdingTypeId": "E",
+        "weighting": 0.9743,
+        "numberOfShare": 67138,
+        "marketValue": 262980,
+        "shareChange": 20000,
+        "country": "Netherlands",
+        "ticker": "KPN",
+        "totalReturn1Year": 26.6447,
+        "forwardPERatio": 17.1527,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Communication Services",
+        "sectorCode": "communicationsServices",
+        "holdingTrend": {
+          "trend": [
+            262980,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "NL0000009082",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 18.27,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "NLD",
+        "currencyName": "Euro",
+        "originalMarketValue": 262980,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "AXA SA",
+        "secId": "0P00009WBE",
+        "performanceId": "0P00009WBE",
+        "holdingTypeId": "E",
+        "weighting": 0.96195,
+        "numberOfShare": 6590,
+        "marketValue": 259646,
+        "shareChange": -1910,
+        "country": "France",
+        "ticker": "CS",
+        "totalReturn1Year": 23.6196,
+        "forwardPERatio": 10.1729,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            259646,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000120628",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2018-01-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 17.01,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 259646,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Meta Platforms Inc Class A",
+        "secId": "0P0000W3KZ",
+        "performanceId": "0P0000W3KZ",
+        "holdingTypeId": "E",
+        "weighting": 0.90537,
+        "numberOfShare": 458,
+        "marketValue": 244374,
+        "shareChange": 458,
+        "country": "United States",
+        "ticker": "META",
+        "totalReturn1Year": 10.1333,
+        "forwardPERatio": 20.3666,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Wide",
+        "sector": "Communication Services",
+        "sectorCode": "communicationsServices",
+        "holdingTrend": {
+          "trend": [
+            244374,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US30303M1027",
+        "cusip": "30303M102",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 24.36,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 244374,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "BNP Paribas Act. Cat.A",
+        "secId": "0P00009WC0",
+        "performanceId": "0P00009WC0",
+        "holdingTypeId": "E",
+        "weighting": 0.90326,
+        "numberOfShare": 3170,
+        "marketValue": 243805,
+        "shareChange": -830,
+        "country": "France",
+        "ticker": "BNP",
+        "totalReturn1Year": 25.4187,
+        "forwardPERatio": 6.8399,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            243805,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000131104",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 12.27,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 243805,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Engie SA",
+        "secId": "0P00009WHF",
+        "performanceId": "0P00009WHF",
+        "holdingTypeId": "E",
+        "weighting": 0.89515,
+        "numberOfShare": 13397,
+        "marketValue": 241615,
+        "shareChange": -13204,
+        "country": "France",
+        "ticker": "ENGI",
+        "totalReturn1Year": 25.4047,
+        "forwardPERatio": 12.0048,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Utilities",
+        "sectorCode": "utilities",
+        "holdingTrend": {
+          "trend": [
+            241615,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0010208488",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 23.57,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 241615,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "EDP-Energias De Portugal SA",
+        "secId": "0P0000A66T",
+        "performanceId": "0P0000A66T",
+        "holdingTypeId": "E",
+        "weighting": 0.88491,
+        "numberOfShare": 76752,
+        "marketValue": 238852,
+        "shareChange": 53752,
+        "country": "Portugal",
+        "ticker": "EDP",
+        "totalReturn1Year": 34.9612,
+        "forwardPERatio": 14.0252,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Utilities",
+        "sectorCode": "utilities",
+        "holdingTrend": {
+          "trend": [
+            238852,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "PTEDP0AM0009",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 17.01,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "PRT",
+        "currencyName": "Euro",
+        "originalMarketValue": 238852,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Aurubis AG",
+        "secId": "0P00009QRB",
+        "performanceId": "0P00009QRB",
+        "holdingTypeId": "E",
+        "weighting": 0.88335,
+        "numberOfShare": 2739,
+        "marketValue": 238430,
+        "shareChange": 2739,
+        "country": "Germany",
+        "ticker": "NDA",
+        "totalReturn1Year": 1.4003,
+        "forwardPERatio": None,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            238430,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE0006766504",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 22.95,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 238430,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Lvmh Moet Hennessy Louis Vuitton SE",
+        "secId": "0P00009WL3",
+        "performanceId": "0P00009WL3",
+        "holdingTypeId": "E",
+        "weighting": 0.88323,
+        "numberOfShare": 417,
+        "marketValue": 238399,
+        "shareChange": 417,
+        "country": "France",
+        "ticker": "MC",
+        "totalReturn1Year": -38.578,
+        "forwardPERatio": 15.456,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Consumer Cyclical",
+        "sectorCode": "consumerCyclical",
+        "holdingTrend": {
+          "trend": [
+            238399,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000121014",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 13.55,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 238399,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Amdocs Ltd",
+        "secId": "0P000000BH",
+        "performanceId": "0P000000BH",
+        "holdingTypeId": "E",
+        "weighting": 0.86396,
+        "numberOfShare": 2753,
+        "marketValue": 233197,
+        "shareChange": 1133,
+        "country": "United States",
+        "ticker": "DOX",
+        "totalReturn1Year": -39.1607,
+        "forwardPERatio": 5.4259,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            233197,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "GB0022569080",
+        "cusip": "G02602103",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 12.56,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "GBR",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 233197,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Allianz SE",
+        "secId": "0P00009QNO",
+        "performanceId": "0P00009QNO",
+        "holdingTypeId": "E",
+        "weighting": 0.83487,
+        "numberOfShare": 640,
+        "marketValue": 225344,
+        "shareChange": 640,
+        "country": "Germany",
+        "ticker": "ALV",
+        "totalReturn1Year": 27.8005,
+        "forwardPERatio": 13.4228,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            225344,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE0008404005",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 13.16,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 225344,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Linde PLC",
+        "secId": "0P000004FA",
+        "performanceId": "0P000004FA",
+        "holdingTypeId": "E",
+        "weighting": 0.81449,
+        "numberOfShare": 510,
+        "marketValue": 219845,
+        "shareChange": 510,
+        "country": "United States",
+        "ticker": "LIN",
+        "totalReturn1Year": 20.2305,
+        "forwardPERatio": 25.1256,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Wide",
+        "sector": "Basic Materials",
+        "sectorCode": "basicMaterials",
+        "holdingTrend": {
+          "trend": [
+            219845,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IE000S9YS762",
+        "cusip": "G54950103",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 10.16,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "IRL",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 219845,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Organon & Co Ordinary Shares",
+        "secId": "0P0001MFUY",
+        "performanceId": "0P0001MFUY",
+        "holdingTypeId": "E",
+        "weighting": 0.81205,
+        "numberOfShare": 15901,
+        "marketValue": 219187,
+        "shareChange": 15901,
+        "country": "United States",
+        "ticker": "OGN",
+        "totalReturn1Year": 95.2646,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": None,
+        "holdingType": "Equity",
+        "isin": "US68622V1061",
+        "cusip": "68622V106",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 25.27,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 219187,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Sanofi SA",
+        "secId": "0P00009WOZ",
+        "performanceId": "0P00009WOZ",
+        "holdingTypeId": "E",
+        "weighting": 0.79409,
+        "numberOfShare": 2103,
+        "marketValue": 214338,
+        "shareChange": -2097,
+        "country": "France",
+        "ticker": "SAN",
+        "totalReturn1Year": 27.4386,
+        "forwardPERatio": 10.5597,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            214338,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000120578",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 13.5,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 214338,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Compagnie Financiere Richemont SA Class A",
+        "secId": "0P0000JQIF",
+        "performanceId": "0P0000JQIF",
+        "holdingTypeId": "E",
+        "weighting": 0.7927,
+        "numberOfShare": 1337,
+        "marketValue": 213962,
+        "shareChange": 1337,
+        "country": "Switzerland",
+        "ticker": "CFR",
+        "totalReturn1Year": 0.7351,
+        "forwardPERatio": 20.2429,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Consumer Cyclical",
+        "sectorCode": "consumerCyclical",
+        "holdingTrend": {
+          "trend": [
+            213962,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "CH0210483332",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "CHF",
+        "localCurrencyCode": "CHF",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 15,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "CHE",
+        "currencyName": "Swiss Franc",
+        "originalMarketValue": 213962,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Vinci SA",
+        "secId": "0P00009WSC",
+        "performanceId": "0P00009WSC",
+        "holdingTypeId": "E",
+        "weighting": 0.70534,
+        "numberOfShare": 1637,
+        "marketValue": 190383,
+        "shareChange": -823,
+        "country": "France",
+        "ticker": "DG",
+        "totalReturn1Year": 1.1686,
+        "forwardPERatio": 12.0192,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            190383,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000125486",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 25.76,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 190383,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Whitbread PLC",
+        "secId": "0P000080E9",
+        "performanceId": "0P000080E9",
+        "holdingTypeId": "E",
+        "weighting": 0.68891,
+        "numberOfShare": 6354,
+        "marketValue": 185947,
+        "shareChange": 6354,
+        "country": "United Kingdom",
+        "ticker": "WTB",
+        "totalReturn1Year": 11.0372,
+        "forwardPERatio": 13.4228,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Consumer Cyclical",
+        "sectorCode": "consumerCyclical",
+        "holdingTrend": {
+          "trend": [
+            185947,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "GB00B1KJJ408",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "GBP",
+        "localCurrencyCode": "GBp",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 17.91,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "GBR",
+        "currencyName": "British Pound Sterling",
+        "originalMarketValue": 185947,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "DSM Firmenich AG",
+        "secId": "0P0001QU3R",
+        "performanceId": "0P0001QU3R",
+        "holdingTypeId": "E",
+        "weighting": 0.65326,
+        "numberOfShare": 1930,
+        "marketValue": 176325,
+        "shareChange": 1930,
+        "country": "Switzerland",
+        "ticker": "DSFIR",
+        "totalReturn1Year": 74.133,
+        "forwardPERatio": 27.933,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Basic Materials",
+        "sectorCode": "basicMaterials",
+        "holdingTrend": {
+          "trend": [
+            176325,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "CH1216478797",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 13.7,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "CHE",
+        "currencyName": "Euro",
+        "originalMarketValue": 176325,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Deutsche Post AG",
+        "secId": "0P00009QOZ",
+        "performanceId": "0P00009QOZ",
+        "holdingTypeId": "E",
+        "weighting": 0.62895,
+        "numberOfShare": 4300,
+        "marketValue": 169764,
+        "shareChange": 0,
+        "country": "Germany",
+        "ticker": "DHL",
+        "totalReturn1Year": 29.7703,
+        "forwardPERatio": 14.6199,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "Narrow",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            169764,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE0005552004",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 15.2,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 169764,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Charles Schwab Corp",
+        "secId": "0P00000175",
+        "performanceId": "0P00000175",
+        "holdingTypeId": "E",
+        "weighting": 0.60945,
+        "numberOfShare": 2270,
+        "marketValue": 164502,
+        "shareChange": 2270,
+        "country": "United States",
+        "ticker": "SCHW",
+        "totalReturn1Year": -4.5167,
+        "forwardPERatio": 11.6144,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Wide",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            164502,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US8085131055",
+        "cusip": "808513105",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 23.8,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 164502,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "NVIDIA Corp",
+        "secId": "0P000003RE",
+        "performanceId": "0P000003RE",
+        "holdingTypeId": "E",
+        "weighting": 0.60033,
+        "numberOfShare": 1615,
+        "marketValue": 162038,
+        "shareChange": 1615,
+        "country": "United States",
+        "ticker": "NVDA",
+        "totalReturn1Year": -25.1784,
+        "forwardPERatio": 8.15,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Wide",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            162038,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US67066G1040",
+        "cusip": "67066G104",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 14.01,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 162038,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Tomra Systems ASA",
+        "secId": "0P0000C3IY",
+        "performanceId": "0P0000C3IY",
+        "holdingTypeId": "E",
+        "weighting": 0.58436,
+        "numberOfShare": 12038,
+        "marketValue": 157728,
+        "shareChange": 12038,
+        "country": "Norway",
+        "ticker": "TOM",
+        "totalReturn1Year": -34.8268,
+        "forwardPERatio": 18.1818,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            157728,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "NO0012470089",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "NOK",
+        "localCurrencyCode": "NOK",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 27.28,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "NOR",
+        "currencyName": "Norwegian Krone",
+        "originalMarketValue": 157728,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Xylem Inc",
+        "secId": "0P0000UDG9",
+        "performanceId": "0P0000UDG9",
+        "holdingTypeId": "E",
+        "weighting": 0.57894,
+        "numberOfShare": 1413,
+        "marketValue": 156265,
+        "shareChange": 1413,
+        "country": "United States",
+        "ticker": "XYL",
+        "totalReturn1Year": -28.5312,
+        "forwardPERatio": 16.1812,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            156265,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US98419M1009",
+        "cusip": "98419M100",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 20.57,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 156265,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Michelin",
+        "secId": "0P00009WLR",
+        "performanceId": "0P00009WLR",
+        "holdingTypeId": "E",
+        "weighting": 0.56291,
+        "numberOfShare": 4688,
+        "marketValue": 151938,
+        "shareChange": -5312,
+        "country": "France",
+        "ticker": "ML",
+        "totalReturn1Year": 23.0549,
+        "forwardPERatio": None,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Consumer Cyclical",
+        "sectorCode": "consumerCyclical",
+        "holdingTrend": {
+          "trend": [
+            151938,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR001400AJ45",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 14.43,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 151938,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "General Dynamics Corp",
+        "secId": "0P000002DN",
+        "performanceId": "0P000002DN",
+        "holdingTypeId": "E",
+        "weighting": 0.54785,
+        "numberOfShare": 586,
+        "marketValue": 147873,
+        "shareChange": 586,
+        "country": "United States",
+        "ticker": "GD",
+        "totalReturn1Year": 12.0987,
+        "forwardPERatio": 18.9036,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Wide",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            147873,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US3695501086",
+        "cusip": "369550108",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 35.27,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "High",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 147873,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Orange SA",
+        "secId": "0P00009WH8",
+        "performanceId": "0P00009WH8",
+        "holdingTypeId": "E",
+        "weighting": 0.52256,
+        "numberOfShare": 11759,
+        "marketValue": 141049,
+        "shareChange": -25279,
+        "country": "France",
+        "ticker": "ORA",
+        "totalReturn1Year": 28.0783,
+        "forwardPERatio": 20.7039,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Communication Services",
+        "sectorCode": "communicationsServices",
+        "holdingTrend": {
+          "trend": [
+            141049,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000133308",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 17.26,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 141049,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Colgate-Palmolive Co",
+        "secId": "0P000001CL",
+        "performanceId": "0P000001CL",
+        "holdingTypeId": "E",
+        "weighting": 0.51291,
+        "numberOfShare": 1596,
+        "marketValue": 138442,
+        "shareChange": 1596,
+        "country": "United States",
+        "ticker": "CL",
+        "totalReturn1Year": 22.5072,
+        "forwardPERatio": 22.9358,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "Wide",
+        "sector": "Consumer Defensive",
+        "sectorCode": "consumerDefensive",
+        "holdingTrend": {
+          "trend": [
+            138442,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US1941621039",
+        "cusip": "194162103",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 21.59,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 138442,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Wendel SE",
+        "secId": "0P0000RQQ4",
+        "performanceId": "0P0000RQQ4",
+        "holdingTypeId": "E",
+        "weighting": 0.51075,
+        "numberOfShare": 1549,
+        "marketValue": 137861,
+        "shareChange": 1549,
+        "country": "France",
+        "ticker": "MF",
+        "totalReturn1Year": 14.6477,
+        "forwardPERatio": None,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            137861,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000121204",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 10.18,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 137861,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Strauss Group Ltd",
+        "secId": "0P0000C494",
+        "performanceId": "0P0000C494",
+        "holdingTypeId": "E",
+        "weighting": 0.49414,
+        "numberOfShare": 6884,
+        "marketValue": 133376,
+        "shareChange": -1616,
+        "country": "Israel",
+        "ticker": "STRS",
+        "totalReturn1Year": 8.622,
+        "forwardPERatio": None,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Consumer Defensive",
+        "sectorCode": "consumerDefensive",
+        "holdingTrend": {
+          "trend": [
+            133376,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IL0007460160",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "ILS",
+        "localCurrencyCode": "ILs",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 30.36,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "High",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ISR",
+        "currencyName": "New Israeli Shekel",
+        "originalMarketValue": 133376,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Reply SpA",
+        "secId": "0P00009DNF",
+        "performanceId": "0P00009DNF",
+        "holdingTypeId": "E",
+        "weighting": 0.4883,
+        "numberOfShare": 874,
+        "marketValue": 131799,
+        "shareChange": 874,
+        "country": "Italy",
+        "ticker": "REY",
+        "totalReturn1Year": 25.3686,
+        "forwardPERatio": 16.2866,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            131799,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IT0005282865",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 18.91,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ITA",
+        "currencyName": "Euro",
+        "originalMarketValue": 131799,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Bayer AG",
+        "secId": "0P00009QO3",
+        "performanceId": "0P00009QO3",
+        "holdingTypeId": "E",
+        "weighting": 0.47907,
+        "numberOfShare": 5859,
+        "marketValue": 129308,
+        "shareChange": -1920,
+        "country": "Germany",
+        "ticker": "BAYN",
+        "totalReturn1Year": 55.6761,
+        "forwardPERatio": 11.3766,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            129308,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE000BAY0017",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 18.23,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 129308,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Zurich Insurance Group AG",
+        "secId": "0P0000A5GW",
+        "performanceId": "0P0000A5GW",
+        "holdingTypeId": "E",
+        "weighting": 0.4458,
+        "numberOfShare": 187,
+        "marketValue": 120330,
+        "shareChange": 187,
+        "country": "Switzerland",
+        "ticker": "ZURN",
+        "totalReturn1Year": 20.5256,
+        "forwardPERatio": 16.5837,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "Narrow",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            120330,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "CH0011075394",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "CHF",
+        "localCurrencyCode": "CHF",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 18.15,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "CHE",
+        "currencyName": "Swiss Franc",
+        "originalMarketValue": 120330,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Apple Inc",
+        "secId": "0P000000GY",
+        "performanceId": "0P000000GY",
+        "holdingTypeId": "E",
+        "weighting": 0.44569,
+        "numberOfShare": 585,
+        "marketValue": 120298,
+        "shareChange": 585,
+        "country": "United States",
+        "ticker": "AAPL",
+        "totalReturn1Year": 26.1198,
+        "forwardPERatio": 34.6021,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "Wide",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            120298,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US0378331005",
+        "cusip": "037833100",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 16.63,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 120298,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Bouygues",
+        "secId": "0P00009WC9",
+        "performanceId": "0P00009WC9",
+        "holdingTypeId": "E",
+        "weighting": 0.44434,
+        "numberOfShare": 3294,
+        "marketValue": 119935,
+        "shareChange": -3706,
+        "country": "France",
+        "ticker": "EN",
+        "totalReturn1Year": 13.5482,
+        "forwardPERatio": 12.6904,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            119935,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000120503",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 31.09,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "High",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 119935,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Groupe Bruxelles Lambert SA",
+        "secId": "0P0000A5MC",
+        "performanceId": "0P0000A5MC",
+        "holdingTypeId": "E",
+        "weighting": 0.44403,
+        "numberOfShare": 1742,
+        "marketValue": 119850,
+        "shareChange": -508,
+        "country": "Belgium",
+        "ticker": "GBLB",
+        "totalReturn1Year": 18.7417,
+        "forwardPERatio": None,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            119850,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "BE0003797140",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2016-09-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 8.72,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Negligible",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "BEL",
+        "currencyName": "Euro",
+        "originalMarketValue": 119850,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Compagnie de Saint-Gobain SA",
+        "secId": "0P00009WOU",
+        "performanceId": "0P00009WOU",
+        "holdingTypeId": "E",
+        "weighting": 0.43962,
+        "numberOfShare": 1294,
+        "marketValue": 118660,
+        "shareChange": -600,
+        "country": "France",
+        "ticker": "SGO",
+        "totalReturn1Year": -12.4188,
+        "forwardPERatio": 10.3093,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            118660,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000125007",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2023-04-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 18.82,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 118660,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Accor SA",
+        "secId": "0P00009W9N",
+        "performanceId": "0P00009W9N",
+        "holdingTypeId": "E",
+        "weighting": 0.43843,
+        "numberOfShare": 2825,
+        "marketValue": 118339,
+        "shareChange": -3457,
+        "country": "France",
+        "ticker": "AC",
+        "totalReturn1Year": 7.0517,
+        "forwardPERatio": 18.6916,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "Narrow",
+        "sector": "Consumer Cyclical",
+        "sectorCode": "consumerCyclical",
+        "holdingTrend": {
+          "trend": [
+            118339,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000120404",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2017-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 19.92,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 118339,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "KLA Corp",
+        "secId": "0P0000033M",
+        "performanceId": "0P0000033M",
+        "holdingTypeId": "E",
+        "weighting": 0.43834,
+        "numberOfShare": 188,
+        "marketValue": 118314,
+        "shareChange": -312,
+        "country": "United States",
+        "ticker": "KLAC",
+        "totalReturn1Year": 11.4877,
+        "forwardPERatio": 26.3158,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Wide",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            118314,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US4824801009",
+        "cusip": "482480100",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 12.83,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 118314,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Hera SpA",
+        "secId": "0P00009DKS",
+        "performanceId": "0P00009DKS",
+        "holdingTypeId": "E",
+        "weighting": 0.43809,
+        "numberOfShare": 29562,
+        "marketValue": 118248,
+        "shareChange": 29562,
+        "country": "Italy",
+        "ticker": "HER",
+        "totalReturn1Year": -1.503,
+        "forwardPERatio": None,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Utilities",
+        "sectorCode": "utilities",
+        "holdingTrend": {
+          "trend": [
+            118248,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IT0001250932",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 21.07,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ITA",
+        "currencyName": "Euro",
+        "originalMarketValue": 118248,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Adobe Inc",
+        "secId": "0P0000005M",
+        "performanceId": "0P0000005M",
+        "holdingTypeId": "E",
+        "weighting": 0.43672,
+        "numberOfShare": 332,
+        "marketValue": 117878,
+        "shareChange": 332,
+        "country": "United States",
+        "ticker": "ADBE",
+        "totalReturn1Year": -41.8137,
+        "forwardPERatio": 7.2046,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            117878,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US00724F1012",
+        "cusip": "00724F101",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 13.31,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 117878,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Cameco Corp",
+        "secId": "0P000067ZV",
+        "performanceId": "0P000067ZV",
+        "holdingTypeId": "E",
+        "weighting": 0.41603,
+        "numberOfShare": 2947,
+        "marketValue": 112293,
+        "shareChange": 2947,
+        "country": "Canada",
+        "ticker": "CCO",
+        "totalReturn1Year": -23.8412,
+        "forwardPERatio": 42.0168,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "Narrow",
+        "sector": "Energy",
+        "sectorCode": "energy",
+        "holdingTrend": {
+          "trend": [
+            112293,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "CA13321L1085",
+        "cusip": "13321L108",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "CAD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 24.6,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "CAN",
+        "currencyName": "Canadian Dollar",
+        "originalMarketValue": 112293,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Teva Pharmaceutical Industries Ltd",
+        "secId": "0P0000BOLY",
+        "performanceId": "0P0000BOLY",
+        "holdingTypeId": "E",
+        "weighting": 0.40906,
+        "numberOfShare": 7956,
+        "marketValue": 110412,
+        "shareChange": 7956,
+        "country": "Israel",
+        "ticker": "TEVA",
+        "totalReturn1Year": 36.0917,
+        "forwardPERatio": 12.5156,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            110412,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IL0006290147",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "ILS",
+        "localCurrencyCode": "ILs",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 15.34,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ISR",
+        "currencyName": "New Israeli Shekel",
+        "originalMarketValue": 110412,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Nemetschek SE",
+        "secId": "0P00009QWB",
+        "performanceId": "0P00009QWB",
+        "holdingTypeId": "E",
+        "weighting": 0.40873,
+        "numberOfShare": 1033,
+        "marketValue": 110324,
+        "shareChange": 1033,
+        "country": "Germany",
+        "ticker": "NEM",
+        "totalReturn1Year": -40.5927,
+        "forwardPERatio": 20.5339,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            110324,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE0006452907",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 16.6,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 110324,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "ASM International NV",
+        "secId": "0P0000A62O",
+        "performanceId": "0P0000A62O",
+        "holdingTypeId": "E",
+        "weighting": 0.34474,
+        "numberOfShare": 224,
+        "marketValue": 93050,
+        "shareChange": -663,
+        "country": "Netherlands",
+        "ticker": "ASM",
+        "totalReturn1Year": 20.3822,
+        "forwardPERatio": 17.5439,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "Wide",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            93050,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "NL0000334118",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 9.47,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Negligible",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "NLD",
+        "currencyName": "Euro",
+        "originalMarketValue": 93050,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Bank Hapoalim BM",
+        "secId": "0P0000BG93",
+        "performanceId": "0P0000BG93",
+        "holdingTypeId": "E",
+        "weighting": 0.33607,
+        "numberOfShare": 7292,
+        "marketValue": 90710,
+        "shareChange": 7292,
+        "country": "Israel",
+        "ticker": "POLI",
+        "totalReturn1Year": 1.3151,
+        "forwardPERatio": None,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            90710,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IL0006625771",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "ILS",
+        "localCurrencyCode": "ILs",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 11.88,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ISR",
+        "currencyName": "New Israeli Shekel",
+        "originalMarketValue": 90710,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "BWX Technologies Inc",
+        "secId": "0P0000P88A",
+        "performanceId": "0P0000P88A",
+        "holdingTypeId": "E",
+        "weighting": 0.31906,
+        "numberOfShare": 943,
+        "marketValue": 86120,
+        "shareChange": 943,
+        "country": "United States",
+        "ticker": "BWXT",
+        "totalReturn1Year": -19.8401,
+        "forwardPERatio": 24.6914,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            86120,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US05605H1005",
+        "cusip": "05605H100",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 33.96,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "High",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 86120,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "NICE Ltd",
+        "secId": "0P0000BMHD",
+        "performanceId": "0P0000BMHD",
+        "holdingTypeId": "E",
+        "weighting": 0.30784,
+        "numberOfShare": 591,
+        "marketValue": 83090,
+        "shareChange": 591,
+        "country": "Israel",
+        "ticker": "NICE",
+        "totalReturn1Year": -16.1281,
+        "forwardPERatio": 6.9541,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            83090,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IL0002730112",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "ILS",
+        "localCurrencyCode": "ILs",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 15.07,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ISR",
+        "currencyName": "New Israeli Shekel",
+        "originalMarketValue": 83090,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Perrigo Co PLC",
+        "secId": "0P000004BF",
+        "performanceId": "0P000004BF",
+        "holdingTypeId": "E",
+        "weighting": 0.30775,
+        "numberOfShare": 3200,
+        "marketValue": 83066,
+        "shareChange": 3200,
+        "country": "United States",
+        "ticker": "PRGO",
+        "totalReturn1Year": 29.4591,
+        "forwardPERatio": 6.7568,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            83066,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IE00BGH1M568",
+        "cusip": "G97822103",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 30.69,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "High",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "IRL",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 83066,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Getlink SE Act. Provenant Regroupement",
+        "secId": "0P00009WI3",
+        "performanceId": "0P00009WI3",
+        "holdingTypeId": "E",
+        "weighting": 0.30716,
+        "numberOfShare": 5198,
+        "marketValue": 82908,
+        "shareChange": -3624,
+        "country": "France",
+        "ticker": "GET",
+        "totalReturn1Year": 36.6961,
+        "forwardPERatio": 34.4828,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            82908,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0010533075",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 8.45,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Negligible",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 82908,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Vallourec SA",
+        "secId": "0P00009WS2",
+        "performanceId": "0P00009WS2",
+        "holdingTypeId": "E",
+        "weighting": 0.28317,
+        "numberOfShare": 4380,
+        "marketValue": 76431,
+        "shareChange": 4380,
+        "country": "France",
+        "ticker": "VK",
+        "totalReturn1Year": 20.0194,
+        "forwardPERatio": 9.2081,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Basic Materials",
+        "sectorCode": "basicMaterials",
+        "holdingTrend": {
+          "trend": [
+            76431,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0013506730",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 21.02,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 76431,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Mersen SA",
+        "secId": "0P00009WCO",
+        "performanceId": "0P00009WCO",
+        "holdingTypeId": "E",
+        "weighting": 0.26574,
+        "numberOfShare": 3911,
+        "marketValue": 71728,
+        "shareChange": -2603,
+        "country": "France",
+        "ticker": "MRN",
+        "totalReturn1Year": 80.3939,
+        "forwardPERatio": None,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            71728,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000039620",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2023-04-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 23.19,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 71728,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Sonova Holding AG",
+        "secId": "0P0000A5FB",
+        "performanceId": "0P0000A5FB",
+        "holdingTypeId": "E",
+        "weighting": 0.25553,
+        "numberOfShare": 257,
+        "marketValue": 68973,
+        "shareChange": 257,
+        "country": "Switzerland",
+        "ticker": "SOON",
+        "totalReturn1Year": 56.0253,
+        "forwardPERatio": 26.455,
+        "stockRating": "1",
+        "assessment": "Overvalued",
+        "economicMoat": "Narrow",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            68973,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "CH0012549785",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "CHF",
+        "localCurrencyCode": "CHF",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 14.47,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "CHE",
+        "currencyName": "Swiss Franc",
+        "originalMarketValue": 68973,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Hermes International SA",
+        "secId": "0P00009WIN",
+        "performanceId": "0P00009WIN",
+        "holdingTypeId": "E",
+        "weighting": 0.25011,
+        "numberOfShare": 28,
+        "marketValue": 67508,
+        "shareChange": 28,
+        "country": "France",
+        "ticker": "RMS",
+        "totalReturn1Year": -41.8108,
+        "forwardPERatio": 24.57,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Consumer Cyclical",
+        "sectorCode": "consumerCyclical",
+        "holdingTrend": {
+          "trend": [
+            67508,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000052292",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 11.46,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 67508,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Sandoz Group AG Registered Shares",
+        "secId": "0P0001RIG8",
+        "performanceId": "0P0001RIG8",
+        "holdingTypeId": "E",
+        "weighting": 0.24868,
+        "numberOfShare": 1732,
+        "marketValue": 67123,
+        "shareChange": 1732,
+        "country": "Switzerland",
+        "ticker": "SDZ",
+        "totalReturn1Year": 45.7864,
+        "forwardPERatio": 21.1416,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "None",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            67123,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "CH1243598427",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "CHF",
+        "localCurrencyCode": "CHF",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 22.08,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "1",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "CHE",
+        "currencyName": "Swiss Franc",
+        "originalMarketValue": 67123,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Adyen NV",
+        "secId": "0P0001DHJ2",
+        "performanceId": "0P0001DHJ2",
+        "holdingTypeId": "E",
+        "weighting": 0.24482,
+        "numberOfShare": 47,
+        "marketValue": 66082,
+        "shareChange": 47,
+        "country": "Netherlands",
+        "ticker": "ADYEN",
+        "totalReturn1Year": -38.0428,
+        "forwardPERatio": 17.1233,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            66082,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "NL0012969182",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 19.23,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "NLD",
+        "currencyName": "Euro",
+        "originalMarketValue": 66082,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Valeo SA",
+        "secId": "0P00009WS1",
+        "performanceId": "0P00009WS1",
+        "holdingTypeId": "E",
+        "weighting": 0.22999,
+        "numberOfShare": 7232,
+        "marketValue": 62079,
+        "shareChange": 1732,
+        "country": "France",
+        "ticker": "FR",
+        "totalReturn1Year": 8.9658,
+        "forwardPERatio": None,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Consumer Cyclical",
+        "sectorCode": "consumerCyclical",
+        "holdingTrend": {
+          "trend": [
+            62079,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0013176526",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2017-06-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 16.55,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 62079,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Quadient SA",
+        "secId": "0P00009WM4",
+        "performanceId": "0P00009WM4",
+        "holdingTypeId": "E",
+        "weighting": 0.22985,
+        "numberOfShare": 3977,
+        "marketValue": 62041,
+        "shareChange": -8623,
+        "country": "France",
+        "ticker": "QDT",
+        "totalReturn1Year": 16.993,
+        "forwardPERatio": None,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            62041,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000120560",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2017-05-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 10.77,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 62041,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Albemarle Corp",
+        "secId": "0P0000008C",
+        "performanceId": "0P0000008C",
+        "holdingTypeId": "E",
+        "weighting": 0.22454,
+        "numberOfShare": 909,
+        "marketValue": 60606,
+        "shareChange": -50,
+        "country": "United States",
+        "ticker": "ALB",
+        "totalReturn1Year": -42.6244,
+        "forwardPERatio": 11.6144,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "Narrow",
+        "sector": "Basic Materials",
+        "sectorCode": "basicMaterials",
+        "holdingTrend": {
+          "trend": [
+            60606,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US0126531013",
+        "cusip": "012653101",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2023-04-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 23.15,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 60606,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Bank Leumi Le-Israel BM",
+        "secId": "0P0000B9FD",
+        "performanceId": "0P0000B9FD",
+        "holdingTypeId": "E",
+        "weighting": 0.21879,
+        "numberOfShare": 4772,
+        "marketValue": 59054,
+        "shareChange": 4772,
+        "country": "Israel",
+        "ticker": "LUMI",
+        "totalReturn1Year": 8.12,
+        "forwardPERatio": None,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            59054,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IL0006046119",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "ILS",
+        "localCurrencyCode": "ILs",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 22.21,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ISR",
+        "currencyName": "New Israeli Shekel",
+        "originalMarketValue": 59054,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Verint Systems Inc",
+        "secId": "0P000005QT",
+        "performanceId": "0P000005QT",
+        "holdingTypeId": "E",
+        "weighting": 0.20423,
+        "numberOfShare": 3336,
+        "marketValue": 55126,
+        "shareChange": 3336,
+        "country": "United States",
+        "ticker": "VRNT",
+        "totalReturn1Year": -15.9082,
+        "forwardPERatio": 6.4309,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            55126,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US92343X1000",
+        "cusip": "92343X100",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 14.67,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 55126,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Deutsche Boerse AG",
+        "secId": "0P00009QOT",
+        "performanceId": "0P00009QOT",
+        "holdingTypeId": "E",
+        "weighting": 0.19456,
+        "numberOfShare": 193,
+        "marketValue": 52515,
+        "shareChange": 193,
+        "country": "Germany",
+        "ticker": "DB1",
+        "totalReturn1Year": 46.9616,
+        "forwardPERatio": 22.8833,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Financial Services",
+        "sectorCode": "financialService",
+        "holdingTrend": {
+          "trend": [
+            52515,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE0005810055",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 12.82,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 52515,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Antofagasta PLC",
+        "secId": "0P000090RC",
+        "performanceId": "0P000090RC",
+        "holdingTypeId": "E",
+        "weighting": 0.19073,
+        "numberOfShare": 2582,
+        "marketValue": 51480,
+        "shareChange": 2582,
+        "country": "United Kingdom",
+        "ticker": "ANTO",
+        "totalReturn1Year": -8.6912,
+        "forwardPERatio": 20.284,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Narrow",
+        "sector": "Basic Materials",
+        "sectorCode": "basicMaterials",
+        "holdingTrend": {
+          "trend": [
+            51480,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "GB0000456144",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "GBP",
+        "localCurrencyCode": "GBp",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 23.24,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "GBR",
+        "currencyName": "British Pound Sterling",
+        "originalMarketValue": 51480,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Volkswagen AG Participating Preferred",
+        "secId": "0P0000CM6M",
+        "performanceId": "0P0000CM6M",
+        "holdingTypeId": "E",
+        "weighting": 0.14905,
+        "numberOfShare": 430,
+        "marketValue": 40231,
+        "shareChange": -490,
+        "country": "Germany",
+        "ticker": "VOW3",
+        "totalReturn1Year": -28,
+        "forwardPERatio": 2.986,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Consumer Cyclical",
+        "sectorCode": "consumerCyclical",
+        "holdingTrend": {
+          "trend": [
+            40231,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "DE0007664039",
+        "cusip": None,
+        "secondarySectorId": "304002",
+        "superSectorName": "corporate",
+        "primarySectorName": "Preferred",
+        "secondarySectorName": "Consumer Cyclical",
+        "firstBoughtDate": "2019-01-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 23.71,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "DEU",
+        "currencyName": "Euro",
+        "originalMarketValue": 40231,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "ITM Power PLC",
+        "secId": "0P00007OI0",
+        "performanceId": "0P00007OI0",
+        "holdingTypeId": "E",
+        "weighting": 0.14047,
+        "numberOfShare": 117600,
+        "marketValue": 37914,
+        "shareChange": 42104,
+        "country": "United Kingdom",
+        "ticker": "ITM",
+        "totalReturn1Year": -5.9655,
+        "forwardPERatio": -21.692,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "None",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            37914,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "GB00B0130H42",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2023-04-30T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "GBP",
+        "localCurrencyCode": "GBp",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 26.52,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "GBR",
+        "currencyName": "British Pound Sterling",
+        "originalMarketValue": 37914,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "Essilorluxottica",
+        "secId": "0P00009WFV",
+        "performanceId": "0P00009WFV",
+        "holdingTypeId": "E",
+        "weighting": 0.13766,
+        "numberOfShare": 140,
+        "marketValue": 37156,
+        "shareChange": 140,
+        "country": "France",
+        "ticker": "EL",
+        "totalReturn1Year": -39.7631,
+        "forwardPERatio": 19.4175,
+        "stockRating": "3",
+        "assessment": "Fairly Valued",
+        "economicMoat": "Wide",
+        "sector": "Healthcare",
+        "sectorCode": "healthcare",
+        "holdingTrend": {
+          "trend": [
+            37156,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "FR0000121667",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 12.91,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Low",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "3",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 37156,
+        "isMomentumFilterFlag": True
+      },
+      {
+        "securityName": "Taboola.com Ltd",
+        "secId": "0P0001NF7P",
+        "performanceId": None,
+        "holdingTypeId": "E",
+        "weighting": 0.11642,
+        "numberOfShare": 11507,
+        "marketValue": 31425,
+        "shareChange": -3493,
+        "country": "United States",
+        "ticker": "TBLA",
+        "totalReturn1Year": -54.5673,
+        "forwardPERatio": None,
+        "stockRating": "5",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Communication Services",
+        "sectorCode": "communicationsServices",
+        "holdingTrend": {
+          "trend": [
+            31425,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "IL0011754137",
+        "cusip": "M8744T106",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 31.89,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "High",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "5",
+        "bestRatingType": "Quan",
+        "securityType": "ST",
+        "domicileCountryId": "ISR",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 31425,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "ACS Actividades de Construccion y Servicios SA",
+        "secId": "0P0000A5SO",
+        "performanceId": "0P0000A5SO",
+        "holdingTypeId": "E",
+        "weighting": 0.11355,
+        "numberOfShare": 581,
+        "marketValue": 30648,
+        "shareChange": 581,
+        "country": "Spain",
+        "ticker": "ACS",
+        "totalReturn1Year": 6.1738,
+        "forwardPERatio": 16.9492,
+        "stockRating": "4",
+        "assessment": "Undervalued",
+        "economicMoat": "None",
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": {
+          "trend": [
+            30648,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "ES0167050915",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 29.96,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "4",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "ESP",
+        "currencyName": "Euro",
+        "originalMarketValue": 30648,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "SentinelOne Inc Class A",
+        "secId": "0P0001MRB1",
+        "performanceId": "0P0001SLMG",
+        "holdingTypeId": "E",
+        "weighting": 0.08599,
+        "numberOfShare": 1379,
+        "marketValue": 23209,
+        "shareChange": -2621,
+        "country": "United States",
+        "ticker": "S",
+        "totalReturn1Year": 132.678,
+        "forwardPERatio": 64.1026,
+        "stockRating": "2",
+        "assessment": "Overvalued",
+        "economicMoat": "None",
+        "sector": "Technology",
+        "sectorCode": "technology",
+        "holdingTrend": {
+          "trend": [
+            23209,
+            None,
+            None,
+            None
+          ]
+        },
+        "holdingType": "Equity",
+        "isin": "US81730H1095",
+        "cusip": "81730H109",
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2021-12-31T06:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 26.13,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": "2",
+        "bestRatingType": "Qual",
+        "securityType": "ST",
+        "domicileCountryId": "USA",
+        "currencyName": "US Dollar",
+        "originalMarketValue": 23209,
+        "isMomentumFilterFlag": False
+      },
+      {
+        "securityName": "McPhy Energy SA",
+        "secId": "0P00012H2G",
+        "performanceId": "0P00012H2G",
+        "holdingTypeId": "E",
+        "weighting": 0.02796,
+        "numberOfShare": 8736,
+        "marketValue": 7548,
+        "shareChange": 8736,
+        "country": "France",
+        "ticker": "ALMCP",
+        "totalReturn1Year": -87.2881,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": "Industrials",
+        "sectorCode": "industrials",
+        "holdingTrend": None,
+        "holdingType": "Equity",
+        "isin": "FR0011742329",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": "2025-03-31T05:00:00",
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": 28.8,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": "2026-12-24T06:00:00",
+        "susEsgRiskCategory": "Medium",
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": "ST",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 7548,
+        "isMomentumFilterFlag": None
+      }
+    ],
+    "previousPeriodsDate": None
+  },
+  "boldHoldingPage": {
+    "pageSize": 10000,
+    "pageNumber": 1,
+    "totalPage": 1,
+    "numberOfCurPageHolding": 17,
+    "numberOfAllHolding": 17,
+    "holdingList": [
+      {
+        "securityName": "Germany (Federal Republic Of)",
+        "secId": "B1000591RL",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 4.86998,
+        "numberOfShare": 1288600,
+        "marketValue": 1314490,
+        "shareChange": 1288600,
+        "country": "Germany",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "DE000BU25026",
+        "cusip": "D2R8H4KE8",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2029-04-12T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 1314490,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Italy (Republic Of)",
+        "secId": "B00002DJN9",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 3.81564,
+        "numberOfShare": 870000,
+        "marketValue": 1029905,
+        "shareChange": 870000,
+        "country": "Italy",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "IT0001444378",
+        "cusip": "T6247ANR3",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2031-05-01T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 1029905,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Italy (Republic Of)",
+        "secId": "B10004P21Y",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 2.88373,
+        "numberOfShare": 736000,
+        "marketValue": 778368,
+        "shareChange": 736000,
+        "country": "Italy",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "IT0005566408",
+        "cusip": "T6052B5X2",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2029-02-01T06:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 778368,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Spain (Kingdom of)",
+        "secId": "B10001D0PE",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 1.92722,
+        "numberOfShare": 541000,
+        "marketValue": 520188,
+        "shareChange": 541000,
+        "country": "Spain",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "ES0000012J15",
+        "cusip": "E8922ALP3",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2027-01-31T06:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 520188,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Belgium (Kingdom Of)",
+        "secId": "B00036O1TH",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 1.91153,
+        "numberOfShare": 538000,
+        "marketValue": 515953,
+        "shareChange": 538000,
+        "country": "Belgium",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "BE0000345547",
+        "cusip": "B1121KEE1",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2028-06-22T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 515953,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Spain (Kingdom of)",
+        "secId": "B00033QD2H",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 1.68698,
+        "numberOfShare": 409000,
+        "marketValue": 455345,
+        "shareChange": 409000,
+        "country": "Spain",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "ES00000124C5",
+        "cusip": "E4R46CAV9",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2028-10-31T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 455345,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Netherlands (Kingdom Of)",
+        "secId": "B00036RH1M",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 1.59745,
+        "numberOfShare": 450000,
+        "marketValue": 431178,
+        "shareChange": 450000,
+        "country": "Netherlands",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "NL0012818504",
+        "cusip": "N2R466GQ1",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2028-07-15T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 431178,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Spain (Kingdom of)",
+        "secId": "B000027N1O",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 1.10462,
+        "numberOfShare": 262000,
+        "marketValue": 298155,
+        "shareChange": 262000,
+        "country": "Spain",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "ES0000011868",
+        "cusip": "E89228KF1",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2029-01-31T06:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 298155,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "3M Company",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "B",
+        "weighting": 1.09978,
+        "numberOfShare": 300000,
+        "marketValue": 296849,
+        "shareChange": 300000,
+        "country": "United States",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "XS1136406342",
+        "cusip": "88579YAK7",
+        "secondarySectorId": "303006",
+        "superSectorName": "corporate",
+        "primarySectorName": "Corporate Bond",
+        "secondarySectorName": "Health-Care",
+        "firstBoughtDate": None,
+        "maturityDate": "2026-11-09T06:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 296849,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Austria (Republic of)",
+        "secId": "B000351RDL",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 1.04483,
+        "numberOfShare": 282000,
+        "marketValue": 282016,
+        "shareChange": 282000,
+        "country": "Austria",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "AT0000A1FAP5",
+        "cusip": "A0654UAF8",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2025-10-20T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 282016,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Paris (Ville De)",
+        "secId": "B00035B621",
+        "performanceId": None,
+        "holdingTypeId": "DS",
+        "weighting": 1.03914,
+        "numberOfShare": 300000,
+        "marketValue": 280482,
+        "shareChange": 300000,
+        "country": "France",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "FR0013054897",
+        "cusip": "F7S25ABH9",
+        "secondarySectorId": "102010",
+        "superSectorName": "government",
+        "primarySectorName": "governmentRelated",
+        "secondarySectorName": "Agency/Quasi Agency",
+        "firstBoughtDate": None,
+        "maturityDate": "2031-05-25T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 280482,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "France (Republic Of)",
+        "secId": "B00035GOHA",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 0.51885,
+        "numberOfShare": 142000,
+        "marketValue": 140045,
+        "shareChange": 142000,
+        "country": "France",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "FR0013131877",
+        "cusip": "F43750EV0",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2026-05-25T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 140045,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Greece (Republic Of)",
+        "secId": "B10003LNTG",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 0.49812,
+        "numberOfShare": 125000,
+        "marketValue": 134452,
+        "shareChange": 125000,
+        "country": "Greece",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "GR0114033583",
+        "cusip": "X32332T36",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2028-06-15T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 134452,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Finland (Republic Of)",
+        "secId": "B10004FBXB",
+        "performanceId": None,
+        "holdingTypeId": "BT",
+        "weighting": 0.41755,
+        "numberOfShare": 108000,
+        "marketValue": 112705,
+        "shareChange": 108000,
+        "country": "Finland",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "FI4000557525",
+        "cusip": "X27717NA5",
+        "secondarySectorId": "101010",
+        "superSectorName": "government",
+        "primarySectorName": "government",
+        "secondarySectorName": "treasury",
+        "firstBoughtDate": None,
+        "maturityDate": "2029-04-15T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 112705,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Telefonica Emisiones S.A.U.",
+        "secId": "B00036O1NJ",
+        "performanceId": None,
+        "holdingTypeId": "B",
+        "weighting": 0.36484,
+        "numberOfShare": 100000,
+        "marketValue": 98476,
+        "shareChange": 100000,
+        "country": "Spain",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "XS1756296965",
+        "cusip": "E9067AAA1",
+        "secondarySectorId": "303003",
+        "superSectorName": "corporate",
+        "primarySectorName": "Corporate Bond",
+        "secondarySectorName": "Financial Services",
+        "firstBoughtDate": None,
+        "maturityDate": "2027-01-22T06:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 98476,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Generalitat Valenciana",
+        "secId": "B000110GAM",
+        "performanceId": None,
+        "holdingTypeId": "DS",
+        "weighting": 0.21497,
+        "numberOfShare": 50000,
+        "marketValue": 58025,
+        "shareChange": 50000,
+        "country": "Spain",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "XS0522079911",
+        "cusip": "E5647ALV0",
+        "secondarySectorId": "102010",
+        "superSectorName": "government",
+        "primarySectorName": "governmentRelated",
+        "secondarySectorName": "Agency/Quasi Agency",
+        "firstBoughtDate": None,
+        "maturityDate": "2032-11-30T06:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 58025,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Euro Bobl Future June 25",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "TF",
+        "weighting": 0,
+        "numberOfShare": 2,
+        "marketValue": 0,
+        "shareChange": 2,
+        "country": "Germany",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Bond",
+        "isin": "DE000F1B2NH5",
+        "cusip": None,
+        "secondarySectorId": "102040",
+        "superSectorName": "government",
+        "primarySectorName": "governmentRelated",
+        "secondarySectorName": "Treasury Future",
+        "firstBoughtDate": None,
+        "maturityDate": "2025-06-06T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": None,
+        "ePUsedForOverallRating": 0,
+        "analystRating": None,
+        "medalistRating": None,
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 0,
+        "isMomentumFilterFlag": None
+      }
+    ],
+    "previousPeriodsDate": None
+  },
+  "otherHoldingPage": {
+    "pageSize": 10000,
+    "pageNumber": 1,
+    "totalPage": 1,
+    "numberOfCurPageHolding": 25,
+    "numberOfAllHolding": 25,
+    "holdingList": [],
+    "oldHoldingList": [
+      {
+        "securityName": "Sirius - SELL 1,360,000.00 USD BUY 1,300,253.36 EUR Purchased",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CU",
+        "weighting": 10.54023,
+        "numberOfShare": None,
+        "marketValue": 2844984,
+        "shareChange": None,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "602030",
+        "superSectorName": "derivative",
+        "primarySectorName": "Future/Forward",
+        "secondarySectorName": "Currency Forward/Future",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 2844984,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "BNP Paribas Money 3M IC",
+        "secId": "F0GBR04F73",
+        "performanceId": None,
+        "holdingTypeId": "FO",
+        "weighting": 1.3805,
+        "numberOfShare": 15,
+        "marketValue": 372620,
+        "shareChange": 15,
+        "country": "France",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": "FR0000287716",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": 2.29537,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": 11.646436494,
+        "ttmYield": 0,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": "EAA Fund EUR Money Market",
+        "totalAssetsMagnitude": "Bil",
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": "FO",
+        "domicileCountryId": "FRA",
+        "currencyName": "Euro",
+        "originalMarketValue": 372620,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "AXA IM Global EM Eq QI A Acc",
+        "secId": "F00000TWYX",
+        "performanceId": None,
+        "holdingTypeId": "FO",
+        "weighting": 1.20465,
+        "numberOfShare": 18360,
+        "marketValue": 325156,
+        "shareChange": 18360,
+        "country": "Ireland",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": "IE00B54FKV65",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": 26.31836,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": "NEUTRAL",
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": "2026-10-31T05:00:00",
+        "totalAssets": 0.217939584,
+        "ttmYield": 0,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": "EAA Fund Global Emerging Markets Equity",
+        "totalAssetsMagnitude": "Bil",
+        "lastTurnoverRatio": 116.77,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": "FO",
+        "domicileCountryId": "IRL",
+        "currencyName": "Euro",
+        "originalMarketValue": 325156,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� R�glement diff�r� (Vente) CACEIS/EUR (�)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CD",
+        "weighting": 1.14496,
+        "numberOfShare": 309045,
+        "marketValue": 309045,
+        "shareChange": 309045,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501023",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "TD/CD",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 309045,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Pictet-Timber I EUR",
+        "secId": "F0000025EY",
+        "performanceId": None,
+        "holdingTypeId": "FO",
+        "weighting": 0.60433,
+        "numberOfShare": 676,
+        "marketValue": 163119,
+        "shareChange": -299,
+        "country": "Luxembourg",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": "LU0340558823",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": 3.53329,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": "NEGATIVE",
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": "2026-10-31T05:00:00",
+        "totalAssets": 0.292833551,
+        "ttmYield": 0,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": "EAA Fund Sector Equity Natural Resources",
+        "totalAssetsMagnitude": "Bil",
+        "lastTurnoverRatio": 69.98,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": "FO",
+        "domicileCountryId": "LUX",
+        "currencyName": "Euro",
+        "originalMarketValue": 163119,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� R�glement diff�r� (Vente) CACEIS/ILS (?)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CD",
+        "weighting": 0.44803,
+        "numberOfShare": 486853,
+        "marketValue": 120932,
+        "shareChange": 486853,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501023",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "TD/CD",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "ILS",
+        "localCurrencyCode": "ILS",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "New Israeli Shekel",
+        "originalMarketValue": 120932,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Finaltis Funds – Gold EUR",
+        "secId": "F000005F1U",
+        "performanceId": None,
+        "holdingTypeId": "FO",
+        "weighting": 0.34577,
+        "numberOfShare": 1830,
+        "marketValue": 93330,
+        "shareChange": 1830,
+        "country": "Luxembourg",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": "LU0323243989",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": -5.2494,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": 0.019844773,
+        "ttmYield": 0,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": "EAA Fund Other Equity",
+        "totalAssetsMagnitude": "Bil",
+        "lastTurnoverRatio": -28.24,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": "FO",
+        "domicileCountryId": "LUX",
+        "currencyName": "Euro",
+        "originalMarketValue": 93330,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Standard CACEIS/ILS (?)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "C",
+        "weighting": 0.22899,
+        "numberOfShare": 248826,
+        "marketValue": 61807,
+        "shareChange": 248826,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501011",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "Cash",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "ILS",
+        "localCurrencyCode": "ILS",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "New Israeli Shekel",
+        "originalMarketValue": 61807,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Standard CACEIS/CHF (?)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "C",
+        "weighting": 0.20518,
+        "numberOfShare": 52930,
+        "marketValue": 55381,
+        "shareChange": 52930,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501011",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "Cash",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "CHF",
+        "localCurrencyCode": "CHF",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Swiss Franc",
+        "originalMarketValue": 55381,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Standard CACEIS/GBP (�)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "C",
+        "weighting": 0.18137,
+        "numberOfShare": 40967,
+        "marketValue": 48954,
+        "shareChange": 40967,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501011",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "Cash",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "GBP",
+        "localCurrencyCode": "GBP",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "British Pound Sterling",
+        "originalMarketValue": 48954,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� D�p�t de garantie CACEIS/USD ($)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CD",
+        "weighting": 0.1183,
+        "numberOfShare": 34493,
+        "marketValue": 31932,
+        "shareChange": 34493,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501023",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "TD/CD",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "US Dollar",
+        "originalMarketValue": 31932,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� D�p�t de garantie CACEIS/EUR (�)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CD",
+        "weighting": 0.09867,
+        "numberOfShare": 26633,
+        "marketValue": 26633,
+        "shareChange": 26633,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501023",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "TD/CD",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 26633,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Coupons/Dividendes CACEIS/DKK",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CD",
+        "weighting": 0.01898,
+        "numberOfShare": 38229,
+        "marketValue": 5124,
+        "shareChange": 38229,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501023",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "TD/CD",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "DKK",
+        "localCurrencyCode": "DKK",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Danish Krone",
+        "originalMarketValue": 5124,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Standard CACEIS/SEK",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "C",
+        "weighting": 0.00884,
+        "numberOfShare": 25901,
+        "marketValue": 2387,
+        "shareChange": 25901,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501011",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "Cash",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "SEK",
+        "localCurrencyCode": "SEK",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Swedish Krona",
+        "originalMarketValue": 2387,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Appels de marge CACEIS/USD ($)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CD",
+        "weighting": 0.00544,
+        "numberOfShare": 1585,
+        "marketValue": 1467,
+        "shareChange": 1585,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501023",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "TD/CD",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "US Dollar",
+        "originalMarketValue": 1467,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Coupons/Dividendes CACEIS/USD ($)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CD",
+        "weighting": 0.00535,
+        "numberOfShare": 1560,
+        "marketValue": 1444,
+        "shareChange": 1560,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501023",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "TD/CD",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "US Dollar",
+        "originalMarketValue": 1444,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Standard CACEIS/DKK",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "C",
+        "weighting": 0.00029,
+        "numberOfShare": 591,
+        "marketValue": 79,
+        "shareChange": 591,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501011",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "Cash",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "DKK",
+        "localCurrencyCode": "DKK",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Danish Krone",
+        "originalMarketValue": 79,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Standard CACEIS/NOK",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "C",
+        "weighting": 0.00004,
+        "numberOfShare": 118,
+        "marketValue": 10,
+        "shareChange": 118,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501011",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "Cash",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "NOK",
+        "localCurrencyCode": "NOK",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Norwegian Krone",
+        "originalMarketValue": 10,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "E-mini S&P 500 Future June 25",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "EL",
+        "weighting": 0,
+        "numberOfShare": 2,
+        "marketValue": 0,
+        "shareChange": 2,
+        "country": "United States",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": None,
+        "maturityDate": "2025-06-20T05:00:00",
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "US Dollar",
+        "originalMarketValue": 0,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Euro Stoxx 50 Future June 25",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "EL",
+        "weighting": 0,
+        "numberOfShare": 7,
+        "marketValue": 0,
+        "shareChange": -7,
+        "country": "Germany",
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": "DE000C6ZNRT7",
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": None,
+        "maturityDate": "2025-06-20T05:00:00",
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": 0,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Appels de marge CACEIS/EUR (�)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CD",
+        "weighting": -0.01901,
+        "numberOfShare": 5130,
+        "marketValue": -5130,
+        "shareChange": -5130,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501023",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "TD/CD",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": -5130,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Frais de gestion CACEIS/EUR (�)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CD",
+        "weighting": -0.17963,
+        "numberOfShare": 48484,
+        "marketValue": -48484,
+        "shareChange": -48484,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501023",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "TD/CD",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": -48484,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Standard CACEIS/USD ($)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "C",
+        "weighting": -0.58453,
+        "numberOfShare": 170427,
+        "marketValue": -157774,
+        "shareChange": -170427,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501011",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "Cash",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "USD",
+        "localCurrencyCode": "USD",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "US Dollar",
+        "originalMarketValue": -157774,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Liquidit� Standard CACEIS/EUR (�)",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "C",
+        "weighting": -1.16773,
+        "numberOfShare": 315190,
+        "marketValue": -315190,
+        "shareChange": -315190,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": "501011",
+        "superSectorName": "cashAndEquivalents",
+        "primarySectorName": "cashAndEquivalents",
+        "secondarySectorName": "Cash",
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": "Euro",
+        "originalMarketValue": -315190,
+        "isMomentumFilterFlag": None
+      },
+      {
+        "securityName": "Cash Offset",
+        "secId": None,
+        "performanceId": None,
+        "holdingTypeId": "CQ",
+        "weighting": -10.35596,
+        "numberOfShare": 2795245,
+        "marketValue": -2795245,
+        "shareChange": None,
+        "country": None,
+        "ticker": None,
+        "totalReturn1Year": None,
+        "forwardPERatio": None,
+        "stockRating": None,
+        "assessment": None,
+        "economicMoat": None,
+        "sector": None,
+        "sectorCode": None,
+        "holdingTrend": None,
+        "holdingType": "Other",
+        "isin": None,
+        "cusip": None,
+        "secondarySectorId": None,
+        "superSectorName": None,
+        "primarySectorName": None,
+        "secondarySectorName": None,
+        "firstBoughtDate": None,
+        "maturityDate": None,
+        "coupon": None,
+        "currency": "EUR",
+        "localCurrencyCode": "EUR",
+        "prospectusNetExpenseRatio": None,
+        "oneYearReturn": None,
+        "morningstarRating": "_PO_",
+        "ePUsedForOverallRating": 0,
+        "analystRating": "_PO_",
+        "medalistRating": "_PO_",
+        "medalistRatingLabel": None,
+        "disclosureCodes": None,
+        "overallRatingPublishDateUtc": None,
+        "totalAssets": None,
+        "ttmYield": None,
+        "epUsedFor1YearReturn": 0,
+        "morningstarCategory": None,
+        "totalAssetsMagnitude": None,
+        "lastTurnoverRatio": None,
+        "susEsgRiskScore": None,
+        "susEsgRiskGlobes": None,
+        "esgAsOfDate": None,
+        "susEsgRiskCategory": None,
+        "managementExpenseRatio": None,
+        "qualRating": None,
+        "quantRating": None,
+        "bestRatingType": None,
+        "securityType": None,
+        "domicileCountryId": None,
+        "currencyName": None,
+        "originalMarketValue": -2795245,
+        "isMomentumFilterFlag": None
+      }
+    ],
+    "previousPeriodsDate": None
+  },
+  "userType": "Free",
+  "portfolioLastestDateFooter": "2025-03-31T05:00:00",
+  "noPremiumChinaFund": False,
+  "numberOfEquityHoldingPer": 69.925,
+  "numberOfBondHoldingPer": 12.030000000000001,
+  "numberOfOtherHoldingPer": 18.045
+}
+
+
+snapshot = {
+  "dbgtime": "320",
+  "Id": "F0GBR04HG8",
+  "HasPriceEntitlement": False,
+  "InceptionDate": "1993-06-17T00:00:00",
+  "Isin": "FR0000297632",
+  "InvestmentType": "FD",
+  "IncomeDistribution": "True",
+  "BrandingCompanyId": "BN00000ITK",
+  "BrandingCompanyName": "Cybèle Asset Management",
+  "Type": "Fund",
+  "Name": "Cybèle Dynamique P",
+  "LegalName": "Cybèle Dynamique P",
+  "FundAttributes": {
+    "UCITS": "True"
+  },
+  "NetAssetValues": [
+    {
+      "CurrencyId": "EUR",
+      "DayEndDate": "2026-12-22T00:00:00",
+      "DayEndValue": 15864979,
+      "MonthEndDate": "2026-11-30T00:00:00",
+      "MonthEndValue": 15826183
+    }
+  ],
+  "CompanyName": "Cybèle Dynamique P",
+  "Domicile": "FRA",
+  "RealtimeId": "52.8.FR0000297632",
+  "NetChange": 0.29,
+  "NetChangePercent": 0.36,
+  "OngoingCharge": "2.41",
+  "CollectedSRRI": {
+    "Date": "2025-06-30T00:00:00",
+    "Rank": 4
+  },
+  "CalculatedSRRI": {
+    "Date": "2026-12-18T00:00:00",
+    "Rank": 4
+  },
+  "DividendDistributionFrequency": "A$",
+  "PreviousClose": 80.2,
+  "Rolling52WeekHigh": 81.49,
+  "Rolling52WeekHighDate": "2026-08-11T00:00:00",
+  "Rolling52WeekLow": 71.82,
+  "Rolling52WeekLowDate": "2026-03-27T00:00:00",
+  "YieldHistory": {
+    "Type": "52",
+    "Value": 0,
+    "EndDate": "2026-11-30T00:00:00"
+  },
+  "TradingCurrency": {
+    "Id": "EUR"
+  },
+  "Currency": {
+    "Id": "EUR"
+  },
+  "CategoryBroadAssetClass": {
+    "Id": "$BCG$ALLOC",
+    "Name": "Allocation"
+  },
+  "RiskAndRating": [
+    {
+      "Date": "2026-11-30T00:00:00",
+      "TimePeriod": "M36",
+      "RatingValue": 4,
+      "RiskAdjustedReturn": 5.62,
+      "RiskRatingValue": 3,
+      "RiskScore": 0.6,
+      "CategoryRank": 28.88,
+      "PerformanceRatingValue": 4
+    },
+    {
+      "Date": "2026-11-30T00:00:00",
+      "TimePeriod": "M60",
+      "RatingValue": 5,
+      "RiskAdjustedReturn": 3.5,
+      "RiskRatingValue": 3,
+      "RiskScore": 0.79,
+      "CategoryRank": 7.61,
+      "PerformanceRatingValue": 5
+    },
+    {
+      "Date": "2026-11-30T00:00:00",
+      "TimePeriod": "M120",
+      "RatingValue": 3,
+      "RiskAdjustedReturn": 2.47,
+      "RiskRatingValue": 4,
+      "RiskScore": 1.21,
+      "CategoryRank": 45.5,
+      "PerformanceRatingValue": 3
+    },
+    {
+      "Date": "2026-11-30T00:00:00",
+      "TimePeriod": "M255",
+      "RatingValue": 4,
+      "RiskAdjustedReturn": 3.41,
+      "RiskRatingValue": 4,
+      "RiskScore": 0.96,
+      "CategoryRank": None,
+      "PerformanceRatingValue": 4
+    }
+  ],
+  "PurchaseDetails": [
+    {
+      "Currency": {
+        "Id": "EUR"
+      },
+      "InitialInvestment": {
+        "Unit": 1,
+        "Value": 0
+      },
+      "SubsequentInvestment": {
+        "Unit": 1,
+        "Value": 0
+      },
+      "FrontLoad": {
+        "Unit": 2,
+        "Value": 0
+      },
+      "RedemptionFee": {
+        "Unit": 2,
+        "Value": 0
+      },
+      "DeferLoad": {
+        "Unit": 2,
+        "Value": 0
+      }
+    }
+  ],
+  "LastPrice": {
+    "Date": "2026-12-22T00:00:00",
+    "MarketDate": "2026-12-22",
+    "MarketTime": "00:00:00",
+    "MarketTimeZone": "GMT",
+    "Value": 80.2,
+    "Currency": {
+      "Id": "EUR"
+    }
+  },
+  "LegalStructure": "FCP",
+  "FiscalYearEndMonth": 9,
+  "ManagementFee": 2,
+  "ActualManagementFee": 2,
+  "PerformanceFee": 10,
+  "AdvisorCompanies": [
+    {
+      "Name": "Cybèle Asset Management",
+      "AddressLine1": "37, Avenue des Champs Elysées",
+      "Phone": "+33 1 56436250",
+      "City": "Paris",
+      "Country": "France",
+      "PostalCode": "75008",
+      "Homepage": "www.cybele-am.fr"
+    }
+  ],
+  "ProviderCompany": {
+    "Name": "Cybèle Asset Management",
+    "AddressLine1": "37, Avenue des Champs Elysées",
+    "Phone": "+33 1 56436250",
+    "City": "Paris",
+    "Country": "France",
+    "PostalCode": "75008",
+    "Homepage": "http://www.cybele-am.fr"
+  },
+  "AdministratorCompany": {
+    "Name": "Cybèle Asset Management",
+    "AddressLine1": "37, Avenue des Champs Elysées",
+    "Phone": "+33 1 56436250",
+    "City": "Paris",
+    "Country": "France",
+    "PostalCode": "75008",
+    "Homepage": "http://www.cybele-am.fr"
+  },
+  "ManagerList": [
+    {
+      "ManagerId": 129064,
+      "DisplayPreference": 2,
+      "GivenName": "Sandrine",
+      "FamilyName": "Hallopeau",
+      "StartDate": "2023-12-01T00:00:00",
+      "ManagerProvidedBiography": "Diplômée de l’ESLSCA (option Finance de marché), certifiée Chartered Financial Analyst (CFA) et CESGA Analyst (par l’EFFAS, l’European Federation of Financial Analysts Societies), Sandrine HALLOPEAU débute sa carrière dans la gestion de taux. Elle rejoint Vega (groupe Natixis) en 2001 en tant qu’analyste-gérante d’OPCVM actions small, mid et larges caps puis devient responsable de la recherche actions européennes en 2014. En 2019, elle rejoint Tailor AM (groupe DLPK) où elle cogère un fonds labellisé ISR. Sandrine HALLOPEAU rejoint Cybèle Asset Management en novembre 2023. Elle y gère Sofragi et co-gère Betelgeuse, Bellatrix et Sirius, avec une gestion de conviction fondée sur l’analyse fondamentale."
+    },
+    {
+      "ManagerId": 206880,
+      "DisplayPreference": 1,
+      "GivenName": "Marie",
+      "FamilyName": "Marco",
+      "StartDate": "2021-07-19T00:00:00",
+      "ManagerProvidedBiography": "Diplômée de l’Ecole des Ponts Paristech (option Finance) et certifiée Chartered Financial Analyst (CFA) par le CFA Institute (USA), Marie MARCO débute sa carrière en 1995 à l’ingénierie financière de LCL, puis devient analyste financier. En 2001, elle rejoint l’équipe de gestion de LCL Gestion de fortune où elle gère des comptes sous mandat et gestion conseillée. A partir de 2012, elle développe la gestion Investissement Socialement Responsable (ISR) pour la Banque Privée de LCL et prend la responsabilité des mandats ISR. Marie MARCO rejoint Cybèle Asset Management en juillet 2021. Elle a mis en place un processus de gestion top down, avec une expertise reconnue sur l’analyse macro-économique, et repris l’approche historique GARP (growth at reasonable price) de Cybèle. Convaincue que l’ESG améliore le couple rendement /risque, elle a transformé l’ensemble de la gamme en article 8, avec pour thématiques principales la mixité des entreprises et les 17 objectifs de développement durable de l’ONU. Marie a obtenu la certification AMF Finance durable en octobre 2025."
+    }
+  ],
+  "Documents": [],
+  "TrailingPerformance": [
+    {
+      "CurrencyId": "EUR",
+      "Date": "2026-12-22T00:00:00",
+      "StartDate": None,
+      "Type": "DayEnd",
+      "Frequency": None,
+      "TimePeriod": None,
+      "ReturnType": "ItPostTax",
+      "Return": [
+        {
+          "Value": 80.2,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "ClosePrice"
+        },
+        {
+          "Value": 0.98212,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "D0"
+        },
+        {
+          "Value": 0.36291,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "D1"
+        },
+        {
+          "Value": 7.75225,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M0"
+        },
+        {
+          "Value": 2.04861,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "W1"
+        },
+        {
+          "Value": 3.51058,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M1"
+        },
+        {
+          "Value": 1.16044,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.36502,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M6"
+        },
+        {
+          "Value": 8.37838,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 8.37838,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 28.135486,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M36"
+        },
+        {
+          "Value": 8.615,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M36"
+        },
+        {
+          "Value": 35.030987,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M60"
+        },
+        {
+          "Value": 6.19075,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M60"
+        },
+        {
+          "Value": 50.139858,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M120"
+        },
+        {
+          "Value": 4.14768,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M120"
+        }
+      ]
+    },
+    {
+      "CurrencyId": "EUR",
+      "Date": "2026-11-30T00:00:00",
+      "StartDate": None,
+      "Type": "MonthEnd",
+      "Frequency": None,
+      "TimePeriod": None,
+      "ReturnType": "ItPostTax",
+      "Return": [
+        {
+          "Value": 79.42,
+          "Annualized": None,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "ClosePrice"
+        },
+        {
+          "Value": 6.70429,
+          "Annualized": True,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M0"
+        },
+        {
+          "Value": -0.08806,
+          "Annualized": None,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M1"
+        },
+        {
+          "Value": -1.15744,
+          "Annualized": None,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 0.97902,
+          "Annualized": None,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M6"
+        },
+        {
+          "Value": 8.67542,
+          "Annualized": None,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 8.67542,
+          "Annualized": True,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 29.771227,
+          "Annualized": None,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M36"
+        },
+        {
+          "Value": 9.07523,
+          "Annualized": True,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M36"
+        },
+        {
+          "Value": 37.240838,
+          "Annualized": None,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M60"
+        },
+        {
+          "Value": 6.53607,
+          "Annualized": True,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M60"
+        },
+        {
+          "Value": 55.631042,
+          "Annualized": None,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M120"
+        },
+        {
+          "Value": 4.52246,
+          "Annualized": True,
+          "Date": "2026-11-30T00:00:00",
+          "TimePeriod": "M120"
+        }
+      ]
+    },
+    {
+      "CurrencyId": "EUR",
+      "Date": "2026-09-30T00:00:00",
+      "StartDate": None,
+      "Type": "QuarterEnd",
+      "Frequency": None,
+      "TimePeriod": None,
+      "ReturnType": "ItPostTax",
+      "Return": [
+        {
+          "Value": 78.62,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "ClosePrice"
+        },
+        {
+          "Value": 5.62945,
+          "Annualized": True,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M0"
+        },
+        {
+          "Value": -2.15308,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M1"
+        },
+        {
+          "Value": -1.30555,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 8.1877,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M6"
+        },
+        {
+          "Value": 8.66621,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 8.66621,
+          "Annualized": True,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 29.309206,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M36"
+        },
+        {
+          "Value": 8.94563,
+          "Annualized": True,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M36"
+        },
+        {
+          "Value": 33.648994,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M60"
+        },
+        {
+          "Value": 5.97249,
+          "Annualized": True,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M60"
+        },
+        {
+          "Value": 57.532862,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M120"
+        },
+        {
+          "Value": 4.64949,
+          "Annualized": True,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M120"
+        }
+      ]
+    },
+    {
+      "CurrencyId": "EUR",
+      "Date": "2026-12-22T00:00:00",
+      "StartDate": None,
+      "Type": "DayEnd",
+      "Frequency": None,
+      "TimePeriod": None,
+      "ReturnType": "GbPostTax",
+      "Return": [
+        {
+          "Value": 7.75225,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M0"
+        },
+        {
+          "Value": 3.51058,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M1"
+        },
+        {
+          "Value": 3.51058,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M1"
+        },
+        {
+          "Value": 1.16044,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.16044,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.36502,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M6"
+        },
+        {
+          "Value": 1.36502,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M6"
+        },
+        {
+          "Value": 8.37838,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 8.37838,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 8.615,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M36"
+        },
+        {
+          "Value": 28.135486,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M36"
+        },
+        {
+          "Value": 6.19075,
+          "Annualized": True,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M60"
+        },
+        {
+          "Value": 35.030987,
+          "Annualized": None,
+          "Date": "2026-12-22T00:00:00",
+          "TimePeriod": "M60"
+        }
+      ]
+    }
+  ],
+  "RiskStatistics": [
+    {
+      "CurrencyId": "GBP",
+      "CurrencyOption": "DISPLAYCURRENCY",
+      "Date": "2026-11-30T00:00:00",
+      "Type": "MonthEnd",
+      "ReturnType": "ItPostTax",
+      "benchmarkType": "CategoryPrimaryIndexId",
+      "Alphas": [
+        {
+          "Value": 1.91991,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": -0.34903,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 1.93255,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "Betas": [
+        {
+          "Value": 1.39521,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 1.02565,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.91792,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "RSquareds": [
+        {
+          "Value": 89.395,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 62.826,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 59.451,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "InformationRatios": [
+        {
+          "Value": 0.26706,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": -0.08303,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.36972,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "TrackingErrors": [
+        {
+          "Value": 4.54244,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 4.85101,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 5.06279,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "ArithmeticMeans": [
+        {
+          "Value": 0.33859,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 0.66303,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.5231,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "StandardDeviations": [
+        {
+          "Value": 10.76834,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 7.94609,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 7.91734,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "SharpeRatios": [
+        {
+          "Value": 0.03383,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 0.45598,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.32692,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "MaximumReturns": [
+        {
+          "Value": 3.88293,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": "2026-02-28T00:00:00"
+        },
+        {
+          "Value": 5.80847,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": "2025-01-31T00:00:00"
+        },
+        {
+          "Value": 5.80847,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": "2025-01-31T00:00:00"
+        }
+      ],
+      "MinimumReturns": [
+        {
+          "Value": -7.30638,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": "2026-03-31T00:00:00"
+        },
+        {
+          "Value": -7.30638,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": "2026-03-31T00:00:00"
+        },
+        {
+          "Value": -7.30638,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": "2026-03-31T00:00:00"
+        }
+      ],
+      "NumberOfPositives": [
+        {
+          "Value": None,
+          "Count": 8,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 23,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 37,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "NumberOfNegatives": [
+        {
+          "Value": None,
+          "Count": 4,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 13,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 23,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ]
+    },
+    {
+      "CurrencyId": "EUR",
+      "CurrencyOption": "BENCHMARKCURRENCY",
+      "Date": "2026-11-30T00:00:00",
+      "Type": "MonthEnd",
+      "ReturnType": "ItPostTax",
+      "benchmarkType": "CategoryPrimaryIndexId",
+      "Alphas": [
+        {
+          "Value": -1.11404,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": -0.24052,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 2.06456,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "Betas": [
+        {
+          "Value": 1.49098,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 0.99686,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.92896,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "RSquareds": [
+        {
+          "Value": 89.995,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 58.478,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 66.371,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "InformationRatios": [
+        {
+          "Value": 0.27902,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": -0.08369,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.36975,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "TrackingErrors": [
+        {
+          "Value": 4.56165,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 4.86411,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 5.08164,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "ArithmeticMeans": [],
+      "StandardDeviations": [
+        {
+          "Value": 10.24587,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 7.5377,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 8.7377,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "SharpeRatios": [
+        {
+          "Value": 0.65967,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 0.83972,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.52733,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "MaximumReturns": [
+        {
+          "Value": 4.65116,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": "2026-04-30T00:00:00"
+        },
+        {
+          "Value": 4.65116,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": "2026-04-30T00:00:00"
+        },
+        {
+          "Value": 5.00178,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": "2023-01-31T00:00:00"
+        }
+      ],
+      "MinimumReturns": [
+        {
+          "Value": -6.83333,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": "2026-03-31T00:00:00"
+        },
+        {
+          "Value": -6.83333,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": "2026-03-31T00:00:00"
+        },
+        {
+          "Value": -6.86453,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": "2022-06-30T00:00:00"
+        }
+      ],
+      "NumberOfPositives": [
+        {
+          "Value": None,
+          "Count": 9,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 26,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 39,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "NumberOfNegatives": [
+        {
+          "Value": None,
+          "Count": 3,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 10,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 21,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ]
+    },
+    {
+      "CurrencyId": "EUR",
+      "CurrencyOption": "BASECURRENCY",
+      "Date": "2026-11-30T00:00:00",
+      "Type": "MonthEnd",
+      "ReturnType": "ItPostTax",
+      "benchmarkType": "CategoryPrimaryIndexId",
+      "Alphas": [
+        {
+          "Value": -1.11404,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": -0.24052,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 2.06456,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "Betas": [
+        {
+          "Value": 1.49098,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 0.99686,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.92896,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "RSquareds": [
+        {
+          "Value": 89.995,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 58.478,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 66.371,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "InformationRatios": [
+        {
+          "Value": 0.27902,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": -0.08369,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.36975,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "TrackingErrors": [
+        {
+          "Value": 4.56165,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 4.86411,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 5.08164,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "ArithmeticMeans": [],
+      "StandardDeviations": [
+        {
+          "Value": 10.24587,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 7.5377,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 8.7377,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "SharpeRatios": [
+        {
+          "Value": 0.65967,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": 0.83972,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": 0.52733,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "MaximumReturns": [
+        {
+          "Value": 4.65116,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": "2026-04-30T00:00:00"
+        },
+        {
+          "Value": 4.65116,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": "2026-04-30T00:00:00"
+        },
+        {
+          "Value": 5.00178,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": "2023-01-31T00:00:00"
+        }
+      ],
+      "MinimumReturns": [
+        {
+          "Value": -6.83333,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": "2026-03-31T00:00:00"
+        },
+        {
+          "Value": -6.83333,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": "2026-03-31T00:00:00"
+        },
+        {
+          "Value": -6.86453,
+          "Count": None,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": "2022-06-30T00:00:00"
+        }
+      ],
+      "NumberOfPositives": [
+        {
+          "Value": None,
+          "Count": 9,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 26,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 39,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ],
+      "NumberOfNegatives": [
+        {
+          "Value": None,
+          "Count": 3,
+          "Frequency": "M",
+          "TimePeriod": "M12",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 10,
+          "Frequency": "M",
+          "TimePeriod": "M36",
+          "Date": None
+        },
+        {
+          "Value": None,
+          "Count": 21,
+          "Frequency": "M",
+          "TimePeriod": "M60",
+          "Date": None
+        }
+      ]
+    }
+  ],
+  "HistoricalPerformanceSeries": [
+    {
+      "CurrencyId": "EUR",
+      "Date": None,
+      "StartDate": "2016-01-01T00:00:00",
+      "Type": None,
+      "Frequency": "Q",
+      "TimePeriod": "M12",
+      "ReturnType": "GbPostTax",
+      "Return": [
+        {
+          "Value": 8.66622,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 9.52166,
+          "Annualized": None,
+          "Date": "2025-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 8.65131,
+          "Annualized": None,
+          "Date": "2024-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 12.29727,
+          "Annualized": None,
+          "Date": "2023-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": -7.96206,
+          "Annualized": None,
+          "Date": "2022-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 20.78984,
+          "Annualized": None,
+          "Date": "2021-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": -13.16998,
+          "Annualized": None,
+          "Date": "2020-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 1.6248,
+          "Annualized": None,
+          "Date": "2019-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": -2.50897,
+          "Annualized": None,
+          "Date": "2018-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 13.43342,
+          "Annualized": None,
+          "Date": "2017-09-30T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 5.70056,
+          "Annualized": None,
+          "Date": "2016-09-30T00:00:00",
+          "TimePeriod": "M12"
+        }
+      ]
+    },
+    {
+      "CurrencyId": "EUR",
+      "Date": None,
+      "StartDate": "2008-01-01T00:00:00",
+      "Type": None,
+      "Frequency": "Q",
+      "TimePeriod": "M3",
+      "ReturnType": "GbPostTax",
+      "Return": [
+        {
+          "Value": -1.30555,
+          "Annualized": None,
+          "Date": "2026-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 9.61882,
+          "Annualized": None,
+          "Date": "2026-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -2.36463,
+          "Annualized": None,
+          "Date": "2026-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.87492,
+          "Annualized": None,
+          "Date": "2025-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.00198,
+          "Annualized": None,
+          "Date": "2025-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.57768,
+          "Annualized": None,
+          "Date": "2025-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 5.28906,
+          "Annualized": None,
+          "Date": "2025-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -1.54404,
+          "Annualized": None,
+          "Date": "2024-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.35513,
+          "Annualized": None,
+          "Date": "2024-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -0.37048,
+          "Annualized": None,
+          "Date": "2024-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.71437,
+          "Annualized": None,
+          "Date": "2024-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.73026,
+          "Annualized": None,
+          "Date": "2023-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -0.84801,
+          "Annualized": None,
+          "Date": "2023-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.54609,
+          "Annualized": None,
+          "Date": "2023-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 5.41117,
+          "Annualized": None,
+          "Date": "2023-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.76417,
+          "Annualized": None,
+          "Date": "2022-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -3.27577,
+          "Annualized": None,
+          "Date": "2022-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -4.87722,
+          "Annualized": None,
+          "Date": "2022-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -2.05673,
+          "Annualized": None,
+          "Date": "2022-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.13451,
+          "Annualized": None,
+          "Date": "2021-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -0.20287,
+          "Annualized": None,
+          "Date": "2021-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.03083,
+          "Annualized": None,
+          "Date": "2021-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 8.60764,
+          "Annualized": None,
+          "Date": "2021-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 8.16452,
+          "Annualized": None,
+          "Date": "2020-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -2.20131,
+          "Annualized": None,
+          "Date": "2020-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 9.34355,
+          "Annualized": None,
+          "Date": "2020-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -21.15252,
+          "Annualized": None,
+          "Date": "2020-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.9807,
+          "Annualized": None,
+          "Date": "2019-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.44079,
+          "Annualized": None,
+          "Date": "2019-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.2555,
+          "Annualized": None,
+          "Date": "2019-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 8.59266,
+          "Annualized": None,
+          "Date": "2019-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -10.66129,
+          "Annualized": None,
+          "Date": "2018-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 0.99278,
+          "Annualized": None,
+          "Date": "2018-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.02115,
+          "Annualized": None,
+          "Date": "2018-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -4.07557,
+          "Annualized": None,
+          "Date": "2018-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -0.38315,
+          "Annualized": None,
+          "Date": "2017-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 0.68386,
+          "Annualized": None,
+          "Date": "2017-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.60342,
+          "Annualized": None,
+          "Date": "2017-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.58,
+          "Annualized": None,
+          "Date": "2017-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 7.05254,
+          "Annualized": None,
+          "Date": "2016-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 4.43573,
+          "Annualized": None,
+          "Date": "2016-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 0.12394,
+          "Annualized": None,
+          "Date": "2016-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -2.81068,
+          "Annualized": None,
+          "Date": "2016-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 4.00918,
+          "Annualized": None,
+          "Date": "2015-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -4.71548,
+          "Annualized": None,
+          "Date": "2015-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -1.95084,
+          "Annualized": None,
+          "Date": "2015-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 9.90567,
+          "Annualized": None,
+          "Date": "2015-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.06047,
+          "Annualized": None,
+          "Date": "2014-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -0.25874,
+          "Annualized": None,
+          "Date": "2014-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.64246,
+          "Annualized": None,
+          "Date": "2014-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.01566,
+          "Annualized": None,
+          "Date": "2014-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.63471,
+          "Annualized": None,
+          "Date": "2013-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 7.26443,
+          "Annualized": None,
+          "Date": "2013-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 0.48494,
+          "Annualized": None,
+          "Date": "2013-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.00469,
+          "Annualized": None,
+          "Date": "2013-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.63689,
+          "Annualized": None,
+          "Date": "2012-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 2.71678,
+          "Annualized": None,
+          "Date": "2012-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -3.64886,
+          "Annualized": None,
+          "Date": "2012-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 6.23595,
+          "Annualized": None,
+          "Date": "2012-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.51487,
+          "Annualized": None,
+          "Date": "2011-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -14.59836,
+          "Annualized": None,
+          "Date": "2011-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 0.62923,
+          "Annualized": None,
+          "Date": "2011-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.24969,
+          "Annualized": None,
+          "Date": "2011-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 3.17247,
+          "Annualized": None,
+          "Date": "2010-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 4.11244,
+          "Annualized": None,
+          "Date": "2010-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -3.68514,
+          "Annualized": None,
+          "Date": "2010-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.81214,
+          "Annualized": None,
+          "Date": "2010-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 1.85601,
+          "Annualized": None,
+          "Date": "2009-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 13.17382,
+          "Annualized": None,
+          "Date": "2009-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": 12.12023,
+          "Annualized": None,
+          "Date": "2009-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -7.57009,
+          "Annualized": None,
+          "Date": "2009-03-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -10.12566,
+          "Annualized": None,
+          "Date": "2008-12-31T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -6.31478,
+          "Annualized": None,
+          "Date": "2008-09-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -1.84184,
+          "Annualized": None,
+          "Date": "2008-06-30T00:00:00",
+          "TimePeriod": "M3"
+        },
+        {
+          "Value": -6.19855,
+          "Annualized": None,
+          "Date": "2008-03-31T00:00:00",
+          "TimePeriod": "M3"
+        }
+      ]
+    },
+    {
+      "CurrencyId": "EUR",
+      "Date": None,
+      "StartDate": "2008-01-01T00:00:00",
+      "Type": None,
+      "Frequency": "Y",
+      "TimePeriod": "M12",
+      "ReturnType": "GbPostTax",
+      "Return": [
+        {
+          "Value": 14.43728,
+          "Annualized": None,
+          "Date": "2025-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 4.13065,
+          "Annualized": None,
+          "Date": "2024-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 11.17833,
+          "Annualized": None,
+          "Date": "2023-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": -6.4935,
+          "Annualized": None,
+          "Date": "2022-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 14.05598,
+          "Annualized": None,
+          "Date": "2021-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": -8.79916,
+          "Annualized": None,
+          "Date": "2020-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 17.14287,
+          "Annualized": None,
+          "Date": "2019-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": -12.56777,
+          "Annualized": None,
+          "Date": "2018-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 5.55453,
+          "Annualized": None,
+          "Date": "2017-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 8.7934,
+          "Annualized": None,
+          "Date": "2016-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 6.79675,
+          "Annualized": None,
+          "Date": "2015-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 7.62102,
+          "Annualized": None,
+          "Date": "2014-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 13.94152,
+          "Annualized": None,
+          "Date": "2013-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 8.96428,
+          "Annualized": None,
+          "Date": "2012-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": -11.66888,
+          "Annualized": None,
+          "Date": "2011-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 5.33176,
+          "Annualized": None,
+          "Date": "2010-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": 19.46183,
+          "Annualized": None,
+          "Date": "2009-12-31T00:00:00",
+          "TimePeriod": "M12"
+        },
+        {
+          "Value": -22.47482,
+          "Annualized": None,
+          "Date": "2008-12-31T00:00:00",
+          "TimePeriod": "M12"
+        }
+      ]
+    }
+  ],
+  "GrowthOf10K": [
+    {
+      "CurrencyId": "EUR",
+      "NumberOfYears": 10,
+      "StartValue": 1000,
+      "HistoryDetails": [
+        {
+          "EndDate": "2016-12-31T00:00:00",
+          "Value": 1000
+        },
+        {
+          "EndDate": "2017-01-31T00:00:00",
+          "Value": 988.0052
+        },
+        {
+          "EndDate": "2017-02-28T00:00:00",
+          "Value": 1008.304162
+        },
+        {
+          "EndDate": "2017-03-31T00:00:00",
+          "Value": 1035.800012
+        },
+        {
+          "EndDate": "2017-04-30T00:00:00",
+          "Value": 1049.271109
+        },
+        {
+          "EndDate": "2017-05-31T00:00:00",
+          "Value": 1067.540178
+        },
+        {
+          "EndDate": "2017-06-30T00:00:00",
+          "Value": 1052.408223
+        },
+        {
+          "EndDate": "2017-07-31T00:00:00",
+          "Value": 1043.181444
+        },
+        {
+          "EndDate": "2017-08-31T00:00:00",
+          "Value": 1031.740247
+        },
+        {
+          "EndDate": "2017-09-30T00:00:00",
+          "Value": 1059.605178
+        },
+        {
+          "EndDate": "2017-10-31T00:00:00",
+          "Value": 1076.766968
+        },
+        {
+          "EndDate": "2017-11-30T00:00:00",
+          "Value": 1054.253601
+        },
+        {
+          "EndDate": "2017-12-31T00:00:00",
+          "Value": 1055.545272
+        },
+        {
+          "EndDate": "2018-01-31T00:00:00",
+          "Value": 1063.484451
+        },
+        {
+          "EndDate": "2018-02-28T00:00:00",
+          "Value": 1037.08196
+        },
+        {
+          "EndDate": "2018-03-31T00:00:00",
+          "Value": 1012.52583
+        },
+        {
+          "EndDate": "2018-04-30T00:00:00",
+          "Value": 1047.606002
+        },
+        {
+          "EndDate": "2018-05-31T00:00:00",
+          "Value": 1037.635831
+        },
+        {
+          "EndDate": "2018-06-30T00:00:00",
+          "Value": 1022.865189
+        },
+        {
+          "EndDate": "2018-07-31T00:00:00",
+          "Value": 1043.174791
+        },
+        {
+          "EndDate": "2018-08-31T00:00:00",
+          "Value": 1023.234505
+        },
+        {
+          "EndDate": "2018-09-30T00:00:00",
+          "Value": 1033.020003
+        },
+        {
+          "EndDate": "2018-10-31T00:00:00",
+          "Value": 986.861777
+        },
+        {
+          "EndDate": "2018-11-30T00:00:00",
+          "Value": 981.50746
+        },
+        {
+          "EndDate": "2018-12-31T00:00:00",
+          "Value": 922.886731
+        },
+        {
+          "EndDate": "2019-01-31T00:00:00",
+          "Value": 959.387178
+        },
+        {
+          "EndDate": "2019-02-28T00:00:00",
+          "Value": 994.590643
+        },
+        {
+          "EndDate": "2019-03-31T00:00:00",
+          "Value": 1002.187227
+        },
+        {
+          "EndDate": "2019-04-30T00:00:00",
+          "Value": 1035.167304
+        },
+        {
+          "EndDate": "2019-05-31T00:00:00",
+          "Value": 986.808843
+        },
+        {
+          "EndDate": "2019-06-30T00:00:00",
+          "Value": 1024.79151
+        },
+        {
+          "EndDate": "2019-07-31T00:00:00",
+          "Value": 1031.646955
+        },
+        {
+          "EndDate": "2019-08-31T00:00:00",
+          "Value": 1020.715314
+        },
+        {
+          "EndDate": "2019-09-30T00:00:00",
+          "Value": 1049.804476
+        },
+        {
+          "EndDate": "2019-10-31T00:00:00",
+          "Value": 1050.360347
+        },
+        {
+          "EndDate": "2019-11-30T00:00:00",
+          "Value": 1071.29718
+        },
+        {
+          "EndDate": "2019-12-31T00:00:00",
+          "Value": 1081.096014
+        },
+        {
+          "EndDate": "2020-01-31T00:00:00",
+          "Value": 1060.01875
+        },
+        {
+          "EndDate": "2020-02-29T00:00:00",
+          "Value": 990.631619
+        },
+        {
+          "EndDate": "2020-03-31T00:00:00",
+          "Value": 852.417011
+        },
+        {
+          "EndDate": "2020-04-30T00:00:00",
+          "Value": 887.670166
+        },
+        {
+          "EndDate": "2020-05-31T00:00:00",
+          "Value": 904.830428
+        },
+        {
+          "EndDate": "2020-06-30T00:00:00",
+          "Value": 932.063019
+        },
+        {
+          "EndDate": "2020-07-31T00:00:00",
+          "Value": 915.835429
+        },
+        {
+          "EndDate": "2020-08-31T00:00:00",
+          "Value": 936.726184
+        },
+        {
+          "EndDate": "2020-09-30T00:00:00",
+          "Value": 911.545392
+        },
+        {
+          "EndDate": "2020-10-31T00:00:00",
+          "Value": 874.986588
+        },
+        {
+          "EndDate": "2020-11-30T00:00:00",
+          "Value": 981.86515
+        },
+        {
+          "EndDate": "2020-12-31T00:00:00",
+          "Value": 985.968659
+        },
+        {
+          "EndDate": "2021-01-31T00:00:00",
+          "Value": 982.611238
+        },
+        {
+          "EndDate": "2021-02-28T00:00:00",
+          "Value": 1013.760801
+        },
+        {
+          "EndDate": "2021-03-31T00:00:00",
+          "Value": 1070.837257
+        },
+        {
+          "EndDate": "2021-04-30T00:00:00",
+          "Value": 1078.484748
+        },
+        {
+          "EndDate": "2021-05-31T00:00:00",
+          "Value": 1100.308103
+        },
+        {
+          "EndDate": "2021-06-30T00:00:00",
+          "Value": 1103.292469
+        },
+        {
+          "EndDate": "2021-07-31T00:00:00",
+          "Value": 1094.712384
+        },
+        {
+          "EndDate": "2021-08-31T00:00:00",
+          "Value": 1111.31304
+        },
+        {
+          "EndDate": "2021-09-30T00:00:00",
+          "Value": 1101.054176
+        },
+        {
+          "EndDate": "2021-10-31T00:00:00",
+          "Value": 1123.810213
+        },
+        {
+          "EndDate": "2021-11-30T00:00:00",
+          "Value": 1083.147838
+        },
+        {
+          "EndDate": "2021-12-31T00:00:00",
+          "Value": 1124.556255
+        },
+        {
+          "EndDate": "2022-01-31T00:00:00",
+          "Value": 1121.944923
+        },
+        {
+          "EndDate": "2022-02-28T00:00:00",
+          "Value": 1094.339244
+        },
+        {
+          "EndDate": "2022-03-31T00:00:00",
+          "Value": 1101.427169
+        },
+        {
+          "EndDate": "2022-04-30T00:00:00",
+          "Value": 1113.924293
+        },
+        {
+          "EndDate": "2022-05-31T00:00:00",
+          "Value": 1124.929196
+        },
+        {
+          "EndDate": "2022-06-30T00:00:00",
+          "Value": 1047.708094
+        },
+        {
+          "EndDate": "2022-07-31T00:00:00",
+          "Value": 1087.810902
+        },
+        {
+          "EndDate": "2022-08-31T00:00:00",
+          "Value": 1061.697458
+        },
+        {
+          "EndDate": "2022-09-30T00:00:00",
+          "Value": 1013.387569
+        },
+        {
+          "EndDate": "2022-10-31T00:00:00",
+          "Value": 1061.510913
+        },
+        {
+          "EndDate": "2022-11-30T00:00:00",
+          "Value": 1087.064771
+        },
+        {
+          "EndDate": "2022-12-31T00:00:00",
+          "Value": 1051.533189
+        },
+        {
+          "EndDate": "2023-01-31T00:00:00",
+          "Value": 1104.128566
+        },
+        {
+          "EndDate": "2023-02-28T00:00:00",
+          "Value": 1116.294738
+        },
+        {
+          "EndDate": "2023-03-31T00:00:00",
+          "Value": 1108.433456
+        },
+        {
+          "EndDate": "2023-04-30T00:00:00",
+          "Value": 1127.899321
+        },
+        {
+          "EndDate": "2023-05-31T00:00:00",
+          "Value": 1121.348256
+        },
+        {
+          "EndDate": "2023-06-30T00:00:00",
+          "Value": 1147.739523
+        },
+        {
+          "EndDate": "2023-07-31T00:00:00",
+          "Value": 1165.333682
+        },
+        {
+          "EndDate": "2023-08-31T00:00:00",
+          "Value": 1155.600698
+        },
+        {
+          "EndDate": "2023-09-30T00:00:00",
+          "Value": 1138.006562
+        },
+        {
+          "EndDate": "2023-10-31T00:00:00",
+          "Value": 1109.7436
+        },
+        {
+          "EndDate": "2023-11-30T00:00:00",
+          "Value": 1145.493435
+        },
+        {
+          "EndDate": "2023-12-31T00:00:00",
+          "Value": 1169.077083
+        },
+        {
+          "EndDate": "2024-01-31T00:00:00",
+          "Value": 1177.125477
+        },
+        {
+          "EndDate": "2024-02-29T00:00:00",
+          "Value": 1180.307365
+        },
+        {
+          "EndDate": "2024-03-31T00:00:00",
+          "Value": 1212.500957
+        },
+        {
+          "EndDate": "2024-04-30T00:00:00",
+          "Value": 1199.960423
+        },
+        {
+          "EndDate": "2024-05-31T00:00:00",
+          "Value": 1227.849063
+        },
+        {
+          "EndDate": "2024-06-30T00:00:00",
+          "Value": 1208.008864
+        },
+        {
+          "EndDate": "2024-07-31T00:00:00",
+          "Value": 1228.036322
+        },
+        {
+          "EndDate": "2024-08-31T00:00:00",
+          "Value": 1239.079439
+        },
+        {
+          "EndDate": "2024-09-30T00:00:00",
+          "Value": 1236.459034
+        },
+        {
+          "EndDate": "2024-10-31T00:00:00",
+          "Value": 1214.372784
+        },
+        {
+          "EndDate": "2024-11-30T00:00:00",
+          "Value": 1216.806023
+        },
+        {
+          "EndDate": "2024-12-31T00:00:00",
+          "Value": 1217.367579
+        },
+        {
+          "EndDate": "2025-01-31T00:00:00",
+          "Value": 1272.957696
+        },
+        {
+          "EndDate": "2025-02-28T00:00:00",
+          "Value": 1312.638206
+        },
+        {
+          "EndDate": "2025-03-31T00:00:00",
+          "Value": 1281.754848
+        },
+        {
+          "EndDate": "2025-04-30T00:00:00",
+          "Value": 1285.872613
+        },
+        {
+          "EndDate": "2025-05-31T00:00:00",
+          "Value": 1334.91168
+        },
+        {
+          "EndDate": "2025-06-30T00:00:00",
+          "Value": 1327.611983
+        },
+        {
+          "EndDate": "2025-07-31T00:00:00",
+          "Value": 1326.488956
+        },
+        {
+          "EndDate": "2025-08-31T00:00:00",
+          "Value": 1330.23244
+        },
+        {
+          "EndDate": "2025-09-30T00:00:00",
+          "Value": 1354.190458
+        },
+        {
+          "EndDate": "2025-10-31T00:00:00",
+          "Value": 1365.046462
+        },
+        {
+          "EndDate": "2025-11-30T00:00:00",
+          "Value": 1367.854089
+        },
+        {
+          "EndDate": "2025-12-31T00:00:00",
+          "Value": 1393.122321
+        },
+        {
+          "EndDate": "2026-01-31T00:00:00",
+          "Value": 1423.631421
+        },
+        {
+          "EndDate": "2026-02-28T00:00:00",
+          "Value": 1459.942849
+        },
+        {
+          "EndDate": "2026-03-31T00:00:00",
+          "Value": 1360.180136
+        },
+        {
+          "EndDate": "2026-04-30T00:00:00",
+          "Value": 1423.444291
+        },
+        {
+          "EndDate": "2026-05-31T00:00:00",
+          "Value": 1472.109004
+        },
+        {
+          "EndDate": "2026-06-30T00:00:00",
+          "Value": 1491.013386
+        },
+        {
+          "EndDate": "2026-07-31T00:00:00",
+          "Value": 1493.820965
+        },
+        {
+          "EndDate": "2026-08-31T00:00:00",
+          "Value": 1503.928307
+        },
+        {
+          "EndDate": "2026-09-30T00:00:00",
+          "Value": 1471.547527
+        },
+        {
+          "EndDate": "2026-10-31T00:00:00",
+          "Value": 1487.831525
+        },
+        {
+          "EndDate": "2026-11-30T00:00:00",
+          "Value": 1486.52134
+        }
+      ],
+      "PeriodCalculation": "Calendar"
+    },
+    {
+      "CurrencyId": "GBP",
+      "NumberOfYears": 10,
+      "StartValue": 1000,
+      "HistoryDetails": [
+        {
+          "EndDate": "2016-12-31T00:00:00",
+          "Value": 1000
+        },
+        {
+          "EndDate": "2017-01-31T00:00:00",
+          "Value": 994.24505
+        },
+        {
+          "EndDate": "2017-02-28T00:00:00",
+          "Value": 1008.662077
+        },
+        {
+          "EndDate": "2017-03-31T00:00:00",
+          "Value": 1037.901705
+        },
+        {
+          "EndDate": "2017-04-30T00:00:00",
+          "Value": 1034.643266
+        },
+        {
+          "EndDate": "2017-05-31T00:00:00",
+          "Value": 1089.381229
+        },
+        {
+          "EndDate": "2017-06-30T00:00:00",
+          "Value": 1082.555231
+        },
+        {
+          "EndDate": "2017-07-31T00:00:00",
+          "Value": 1092.909767
+        },
+        {
+          "EndDate": "2017-08-31T00:00:00",
+          "Value": 1115.2295
+        },
+        {
+          "EndDate": "2017-09-30T00:00:00",
+          "Value": 1093.807734
+        },
+        {
+          "EndDate": "2017-10-31T00:00:00",
+          "Value": 1106.600073
+        },
+        {
+          "EndDate": "2017-11-30T00:00:00",
+          "Value": 1087.893134
+        },
+        {
+          "EndDate": "2017-12-31T00:00:00",
+          "Value": 1097.669393
+        },
+        {
+          "EndDate": "2018-01-31T00:00:00",
+          "Value": 1091.420852
+        },
+        {
+          "EndDate": "2018-02-28T00:00:00",
+          "Value": 1075.45375
+        },
+        {
+          "EndDate": "2018-03-31T00:00:00",
+          "Value": 1039.936147
+        },
+        {
+          "EndDate": "2018-04-30T00:00:00",
+          "Value": 1076.55385
+        },
+        {
+          "EndDate": "2018-05-31T00:00:00",
+          "Value": 1066.366528
+        },
+        {
+          "EndDate": "2018-06-30T00:00:00",
+          "Value": 1059.703195
+        },
+        {
+          "EndDate": "2018-07-31T00:00:00",
+          "Value": 1090.07855
+        },
+        {
+          "EndDate": "2018-08-31T00:00:00",
+          "Value": 1073.064443
+        },
+        {
+          "EndDate": "2018-09-30T00:00:00",
+          "Value": 1077.893928
+        },
+        {
+          "EndDate": "2018-10-31T00:00:00",
+          "Value": 1025.202097
+        },
+        {
+          "EndDate": "2018-11-30T00:00:00",
+          "Value": 1020.38256
+        },
+        {
+          "EndDate": "2018-12-31T00:00:00",
+          "Value": 970.430101
+        },
+        {
+          "EndDate": "2019-01-31T00:00:00",
+          "Value": 980.392317
+        },
+        {
+          "EndDate": "2019-02-28T00:00:00",
+          "Value": 997.505903
+        },
+        {
+          "EndDate": "2019-03-31T00:00:00",
+          "Value": 1011.708945
+        },
+        {
+          "EndDate": "2019-04-30T00:00:00",
+          "Value": 1042.523589
+        },
+        {
+          "EndDate": "2019-05-31T00:00:00",
+          "Value": 1022.102056
+        },
+        {
+          "EndDate": "2019-06-30T00:00:00",
+          "Value": 1074.23866
+        },
+        {
+          "EndDate": "2019-07-31T00:00:00",
+          "Value": 1098.967478
+        },
+        {
+          "EndDate": "2019-08-31T00:00:00",
+          "Value": 1081.289794
+        },
+        {
+          "EndDate": "2019-09-30T00:00:00",
+          "Value": 1088.039447
+        },
+        {
+          "EndDate": "2019-10-31T00:00:00",
+          "Value": 1060.90948
+        },
+        {
+          "EndDate": "2019-11-30T00:00:00",
+          "Value": 1069.812475
+        },
+        {
+          "EndDate": "2019-12-31T00:00:00",
+          "Value": 1073.153707
+        },
+        {
+          "EndDate": "2020-01-31T00:00:00",
+          "Value": 1043.994287
+        },
+        {
+          "EndDate": "2020-02-29T00:00:00",
+          "Value": 998.035824
+        },
+        {
+          "EndDate": "2020-03-31T00:00:00",
+          "Value": 883.683619
+        },
+        {
+          "EndDate": "2020-04-30T00:00:00",
+          "Value": 903.015129
+        },
+        {
+          "EndDate": "2020-05-31T00:00:00",
+          "Value": 953.743848
+        },
+        {
+          "EndDate": "2020-06-30T00:00:00",
+          "Value": 992.545566
+        },
+        {
+          "EndDate": "2020-07-31T00:00:00",
+          "Value": 966.629104
+        },
+        {
+          "EndDate": "2020-08-31T00:00:00",
+          "Value": 980.17158
+        },
+        {
+          "EndDate": "2020-09-30T00:00:00",
+          "Value": 968.630175
+        },
+        {
+          "EndDate": "2020-10-31T00:00:00",
+          "Value": 923.466544
+        },
+        {
+          "EndDate": "2020-11-30T00:00:00",
+          "Value": 1030.638634
+        },
+        {
+          "EndDate": "2020-12-31T00:00:00",
+          "Value": 1033.909883
+        },
+        {
+          "EndDate": "2021-01-31T00:00:00",
+          "Value": 1018.446158
+        },
+        {
+          "EndDate": "2021-02-28T00:00:00",
+          "Value": 1031.077631
+        },
+        {
+          "EndDate": "2021-03-31T00:00:00",
+          "Value": 1068.646908
+        },
+        {
+          "EndDate": "2021-04-30T00:00:00",
+          "Value": 1098.521873
+        },
+        {
+          "EndDate": "2021-05-31T00:00:00",
+          "Value": 1108.693183
+        },
+        {
+          "EndDate": "2021-06-30T00:00:00",
+          "Value": 1109.562468
+        },
+        {
+          "EndDate": "2021-07-31T00:00:00",
+          "Value": 1093.785161
+        },
+        {
+          "EndDate": "2021-08-31T00:00:00",
+          "Value": 1116.691243
+        },
+        {
+          "EndDate": "2021-09-30T00:00:00",
+          "Value": 1108.709702
+        },
+        {
+          "EndDate": "2021-10-31T00:00:00",
+          "Value": 1111.49517
+        },
+        {
+          "EndDate": "2021-11-30T00:00:00",
+          "Value": 1079.583449
+        },
+        {
+          "EndDate": "2021-12-31T00:00:00",
+          "Value": 1106.124124
+        },
+        {
+          "EndDate": "2022-01-31T00:00:00",
+          "Value": 1098.2048
+        },
+        {
+          "EndDate": "2022-02-28T00:00:00",
+          "Value": 1073.216548
+        },
+        {
+          "EndDate": "2022-03-31T00:00:00",
+          "Value": 1090.398704
+        },
+        {
+          "EndDate": "2022-04-30T00:00:00",
+          "Value": 1096.529013
+        },
+        {
+          "EndDate": "2022-05-31T00:00:00",
+          "Value": 1120.175659
+        },
+        {
+          "EndDate": "2022-06-30T00:00:00",
+          "Value": 1056.595693
+        },
+        {
+          "EndDate": "2022-07-31T00:00:00",
+          "Value": 1067.81078
+        },
+        {
+          "EndDate": "2022-08-31T00:00:00",
+          "Value": 1074.844297
+        },
+        {
+          "EndDate": "2022-09-30T00:00:00",
+          "Value": 1041.870693
+        },
+        {
+          "EndDate": "2022-10-31T00:00:00",
+          "Value": 1067.51611
+        },
+        {
+          "EndDate": "2022-11-30T00:00:00",
+          "Value": 1101.073338
+        },
+        {
+          "EndDate": "2022-12-31T00:00:00",
+          "Value": 1092.953939
+        },
+        {
+          "EndDate": "2023-01-31T00:00:00",
+          "Value": 1141.090227
+        },
+        {
+          "EndDate": "2023-02-28T00:00:00",
+          "Value": 1145.554319
+        },
+        {
+          "EndDate": "2023-03-31T00:00:00",
+          "Value": 1141.00992
+        },
+        {
+          "EndDate": "2023-04-30T00:00:00",
+          "Value": 1160.603908
+        },
+        {
+          "EndDate": "2023-05-31T00:00:00",
+          "Value": 1129.980378
+        },
+        {
+          "EndDate": "2023-06-30T00:00:00",
+          "Value": 1153.854705
+        },
+        {
+          "EndDate": "2023-07-31T00:00:00",
+          "Value": 1169.853855
+        },
+        {
+          "EndDate": "2023-08-31T00:00:00",
+          "Value": 1159.563261
+        },
+        {
+          "EndDate": "2023-09-30T00:00:00",
+          "Value": 1156.449841
+        },
+        {
+          "EndDate": "2023-10-31T00:00:00",
+          "Value": 1132.465002
+        },
+        {
+          "EndDate": "2023-11-30T00:00:00",
+          "Value": 1156.602145
+        },
+        {
+          "EndDate": "2023-12-31T00:00:00",
+          "Value": 1186.794025
+        },
+        {
+          "EndDate": "2024-01-31T00:00:00",
+          "Value": 1176.295312
+        },
+        {
+          "EndDate": "2024-02-29T00:00:00",
+          "Value": 1182.920745
+        },
+        {
+          "EndDate": "2024-03-31T00:00:00",
+          "Value": 1214.397265
+        },
+        {
+          "EndDate": "2024-04-30T00:00:00",
+          "Value": 1200.438383
+        },
+        {
+          "EndDate": "2024-05-31T00:00:00",
+          "Value": 1226.485426
+        },
+        {
+          "EndDate": "2024-06-30T00:00:00",
+          "Value": 1199.861597
+        },
+        {
+          "EndDate": "2024-07-31T00:00:00",
+          "Value": 1212.005384
+        },
+        {
+          "EndDate": "2024-08-31T00:00:00",
+          "Value": 1222.579186
+        },
+        {
+          "EndDate": "2024-09-30T00:00:00",
+          "Value": 1205.22164
+        },
+        {
+          "EndDate": "2024-10-31T00:00:00",
+          "Value": 1201.338479
+        },
+        {
+          "EndDate": "2024-11-30T00:00:00",
+          "Value": 1184.541277
+        },
+        {
+          "EndDate": "2024-12-31T00:00:00",
+          "Value": 1179.165113
+        },
+        {
+          "EndDate": "2025-01-31T00:00:00",
+          "Value": 1247.656618
+        },
+        {
+          "EndDate": "2025-02-28T00:00:00",
+          "Value": 1270.128165
+        },
+        {
+          "EndDate": "2025-03-31T00:00:00",
+          "Value": 1256.645306
+        },
+        {
+          "EndDate": "2025-04-30T00:00:00",
+          "Value": 1282.032771
+        },
+        {
+          "EndDate": "2025-05-31T00:00:00",
+          "Value": 1316.51442
+        },
+        {
+          "EndDate": "2025-06-30T00:00:00",
+          "Value": 1332.282576
+        },
+        {
+          "EndDate": "2025-07-31T00:00:00",
+          "Value": 1344.028882
+        },
+        {
+          "EndDate": "2025-08-31T00:00:00",
+          "Value": 1350.12515
+        },
+        {
+          "EndDate": "2025-09-30T00:00:00",
+          "Value": 1384.640706
+        },
+        {
+          "EndDate": "2025-10-31T00:00:00",
+          "Value": 1404.843259
+        },
+        {
+          "EndDate": "2025-11-30T00:00:00",
+          "Value": 1403.574375
+        },
+        {
+          "EndDate": "2025-12-31T00:00:00",
+          "Value": 1425.063273
+        },
+        {
+          "EndDate": "2026-01-31T00:00:00",
+          "Value": 1445.874828
+        },
+        {
+          "EndDate": "2026-02-28T00:00:00",
+          "Value": 1502.017116
+        },
+        {
+          "EndDate": "2026-03-31T00:00:00",
+          "Value": 1392.274077
+        },
+        {
+          "EndDate": "2026-04-30T00:00:00",
+          "Value": 1439.569767
+        },
+        {
+          "EndDate": "2026-05-31T00:00:00",
+          "Value": 1493.028266
+        },
+        {
+          "EndDate": "2026-06-30T00:00:00",
+          "Value": 1504.653644
+        },
+        {
+          "EndDate": "2026-07-31T00:00:00",
+          "Value": 1496.183498
+        },
+        {
+          "EndDate": "2026-08-31T00:00:00",
+          "Value": 1509.501087
+        },
+        {
+          "EndDate": "2026-09-30T00:00:00",
+          "Value": 1473.995509
+        },
+        {
+          "EndDate": "2026-10-31T00:00:00",
+          "Value": 1452.396175
+        },
+        {
+          "EndDate": "2026-11-30T00:00:00",
+          "Value": 1453.793839
+        }
+      ],
+      "PeriodCalculation": "Calendar"
+    },
+    {
+      "CurrencyId": "USD",
+      "NumberOfYears": 10,
+      "StartValue": 1000,
+      "HistoryDetails": [
+        {
+          "EndDate": "2016-12-31T00:00:00",
+          "Value": 1000
+        },
+        {
+          "EndDate": "2017-01-31T00:00:00",
+          "Value": 1012.306799
+        },
+        {
+          "EndDate": "2017-02-28T00:00:00",
+          "Value": 1015.804113
+        },
+        {
+          "EndDate": "2017-03-31T00:00:00",
+          "Value": 1050.334912
+        },
+        {
+          "EndDate": "2017-04-30T00:00:00",
+          "Value": 1083.286268
+        },
+        {
+          "EndDate": "2017-05-31T00:00:00",
+          "Value": 1138.138907
+        },
+        {
+          "EndDate": "2017-06-30T00:00:00",
+          "Value": 1138.015343
+        },
+        {
+          "EndDate": "2017-07-31T00:00:00",
+          "Value": 1166.061326
+        },
+        {
+          "EndDate": "2017-08-31T00:00:00",
+          "Value": 1162.966331
+        },
+        {
+          "EndDate": "2017-09-30T00:00:00",
+          "Value": 1187.640178
+        },
+        {
+          "EndDate": "2017-10-31T00:00:00",
+          "Value": 1189.259205
+        },
+        {
+          "EndDate": "2017-11-30T00:00:00",
+          "Value": 1191.786255
+        },
+        {
+          "EndDate": "2017-12-31T00:00:00",
+          "Value": 1201.70023
+        },
+        {
+          "EndDate": "2018-01-31T00:00:00",
+          "Value": 1256.062403
+        },
+        {
+          "EndDate": "2018-02-28T00:00:00",
+          "Value": 1199.213372
+        },
+        {
+          "EndDate": "2018-03-31T00:00:00",
+          "Value": 1180.609775
+        },
+        {
+          "EndDate": "2018-04-30T00:00:00",
+          "Value": 1200.010602
+        },
+        {
+          "EndDate": "2018-05-31T00:00:00",
+          "Value": 1148.354292
+        },
+        {
+          "EndDate": "2018-06-30T00:00:00",
+          "Value": 1132.258704
+        },
+        {
+          "EndDate": "2018-07-31T00:00:00",
+          "Value": 1157.212912
+        },
+        {
+          "EndDate": "2018-08-31T00:00:00",
+          "Value": 1128.727139
+        },
+        {
+          "EndDate": "2018-09-30T00:00:00",
+          "Value": 1137.562645
+        },
+        {
+          "EndDate": "2018-10-31T00:00:00",
+          "Value": 1060.124163
+        },
+        {
+          "EndDate": "2018-11-30T00:00:00",
+          "Value": 1053.620253
+        },
+        {
+          "EndDate": "2018-12-31T00:00:00",
+          "Value": 1000.228264
+        },
+        {
+          "EndDate": "2019-01-31T00:00:00",
+          "Value": 1043.700963
+        },
+        {
+          "EndDate": "2019-02-28T00:00:00",
+          "Value": 1073.755614
+        },
+        {
+          "EndDate": "2019-03-31T00:00:00",
+          "Value": 1066.892384
+        },
+        {
+          "EndDate": "2019-04-30T00:00:00",
+          "Value": 1099.889913
+        },
+        {
+          "EndDate": "2019-05-31T00:00:00",
+          "Value": 1042.572372
+        },
+        {
+          "EndDate": "2019-06-30T00:00:00",
+          "Value": 1106.448529
+        },
+        {
+          "EndDate": "2019-07-31T00:00:00",
+          "Value": 1089.009811
+        },
+        {
+          "EndDate": "2019-08-31T00:00:00",
+          "Value": 1065.711497
+        },
+        {
+          "EndDate": "2019-09-30T00:00:00",
+          "Value": 1085.089425
+        },
+        {
+          "EndDate": "2019-10-31T00:00:00",
+          "Value": 1111.002679
+        },
+        {
+          "EndDate": "2019-11-30T00:00:00",
+          "Value": 1119.892104
+        },
+        {
+          "EndDate": "2019-12-31T00:00:00",
+          "Value": 1150.534107
+        },
+        {
+          "EndDate": "2020-01-31T00:00:00",
+          "Value": 1113.738615
+        },
+        {
+          "EndDate": "2020-02-29T00:00:00",
+          "Value": 1031.677155
+        },
+        {
+          "EndDate": "2020-03-31T00:00:00",
+          "Value": 886.761737
+        },
+        {
+          "EndDate": "2020-04-30T00:00:00",
+          "Value": 921.796742
+        },
+        {
+          "EndDate": "2020-05-31T00:00:00",
+          "Value": 954.238799
+        },
+        {
+          "EndDate": "2020-06-30T00:00:00",
+          "Value": 992.508146
+        },
+        {
+          "EndDate": "2020-07-31T00:00:00",
+          "Value": 1026.753239
+        },
+        {
+          "EndDate": "2020-08-31T00:00:00",
+          "Value": 1062.118169
+        },
+        {
+          "EndDate": "2020-09-30T00:00:00",
+          "Value": 1013.435124
+        },
+        {
+          "EndDate": "2020-10-31T00:00:00",
+          "Value": 966.319581
+        },
+        {
+          "EndDate": "2020-11-30T00:00:00",
+          "Value": 1113.539235
+        },
+        {
+          "EndDate": "2020-12-31T00:00:00",
+          "Value": 1143.764179
+        },
+        {
+          "EndDate": "2021-01-31T00:00:00",
+          "Value": 1131.809708
+        },
+        {
+          "EndDate": "2021-02-28T00:00:00",
+          "Value": 1166.625977
+        },
+        {
+          "EndDate": "2021-03-31T00:00:00",
+          "Value": 1193.218658
+        },
+        {
+          "EndDate": "2021-04-30T00:00:00",
+          "Value": 1230.89034
+        },
+        {
+          "EndDate": "2021-05-31T00:00:00",
+          "Value": 1275.450678
+        },
+        {
+          "EndDate": "2021-06-30T00:00:00",
+          "Value": 1240.477867
+        },
+        {
+          "EndDate": "2021-07-31T00:00:00",
+          "Value": 1230.728752
+        },
+        {
+          "EndDate": "2021-08-31T00:00:00",
+          "Value": 1243.758078
+        },
+        {
+          "EndDate": "2021-09-30T00:00:00",
+          "Value": 1209.826104
+        },
+        {
+          "EndDate": "2021-10-31T00:00:00",
+          "Value": 1233.015351
+        },
+        {
+          "EndDate": "2021-11-30T00:00:00",
+          "Value": 1155.896573
+        },
+        {
+          "EndDate": "2021-12-31T00:00:00",
+          "Value": 1212.464365
+        },
+        {
+          "EndDate": "2022-01-31T00:00:00",
+          "Value": 1192.41392
+        },
+        {
+          "EndDate": "2022-02-28T00:00:00",
+          "Value": 1165.360485
+        },
+        {
+          "EndDate": "2022-03-31T00:00:00",
+          "Value": 1161.880908
+        },
+        {
+          "EndDate": "2022-04-30T00:00:00",
+          "Value": 1114.135817
+        },
+        {
+          "EndDate": "2022-05-31T00:00:00",
+          "Value": 1142.52335
+        },
+        {
+          "EndDate": "2022-06-30T00:00:00",
+          "Value": 1038.463579
+        },
+        {
+          "EndDate": "2022-07-31T00:00:00",
+          "Value": 1051.607107
+        },
+        {
+          "EndDate": "2022-08-31T00:00:00",
+          "Value": 1012.171932
+        },
+        {
+          "EndDate": "2022-09-30T00:00:00",
+          "Value": 941.233207
+        },
+        {
+          "EndDate": "2022-10-31T00:00:00",
+          "Value": 994.680597
+        },
+        {
+          "EndDate": "2022-11-30T00:00:00",
+          "Value": 1061.197734
+        },
+        {
+          "EndDate": "2022-12-31T00:00:00",
+          "Value": 1063.990119
+        },
+        {
+          "EndDate": "2023-01-31T00:00:00",
+          "Value": 1136.888965
+        },
+        {
+          "EndDate": "2023-02-28T00:00:00",
+          "Value": 1122.379636
+        },
+        {
+          "EndDate": "2023-03-31T00:00:00",
+          "Value": 1141.74318
+        },
+        {
+          "EndDate": "2023-04-30T00:00:00",
+          "Value": 1180.558696
+        },
+        {
+          "EndDate": "2023-05-31T00:00:00",
+          "Value": 1133.41052
+        },
+        {
+          "EndDate": "2023-06-30T00:00:00",
+          "Value": 1187.183326
+        },
+        {
+          "EndDate": "2023-07-31T00:00:00",
+          "Value": 1218.140454
+        },
+        {
+          "EndDate": "2023-08-31T00:00:00",
+          "Value": 1189.126363
+        },
+        {
+          "EndDate": "2023-09-30T00:00:00",
+          "Value": 1142.319977
+        },
+        {
+          "EndDate": "2023-10-31T00:00:00",
+          "Value": 1112.113067
+        },
+        {
+          "EndDate": "2023-11-30T00:00:00",
+          "Value": 1184.963471
+        },
+        {
+          "EndDate": "2023-12-31T00:00:00",
+          "Value": 1224.388896
+        },
+        {
+          "EndDate": "2024-01-31T00:00:00",
+          "Value": 1212.275574
+        },
+        {
+          "EndDate": "2024-02-29T00:00:00",
+          "Value": 1210.961714
+        },
+        {
+          "EndDate": "2024-03-31T00:00:00",
+          "Value": 1241.519372
+        },
+        {
+          "EndDate": "2024-04-30T00:00:00",
+          "Value": 1216.460633
+        },
+        {
+          "EndDate": "2024-05-31T00:00:00",
+          "Value": 1263.7588
+        },
+        {
+          "EndDate": "2024-06-30T00:00:00",
+          "Value": 1227.480975
+        },
+        {
+          "EndDate": "2024-07-31T00:00:00",
+          "Value": 1259.875728
+        },
+        {
+          "EndDate": "2024-08-31T00:00:00",
+          "Value": 1300.346268
+        },
+        {
+          "EndDate": "2024-09-30T00:00:00",
+          "Value": 1308.312812
+        },
+        {
+          "EndDate": "2024-10-31T00:00:00",
+          "Value": 1249.94267
+        },
+        {
+          "EndDate": "2024-11-30T00:00:00",
+          "Value": 1218.476772
+        },
+        {
+          "EndDate": "2024-12-31T00:00:00",
+          "Value": 1195.143549
+        },
+        {
+          "EndDate": "2025-01-31T00:00:00",
+          "Value": 1254.616624
+        },
+        {
+          "EndDate": "2025-02-28T00:00:00",
+          "Value": 1294.277052
+        },
+        {
+          "EndDate": "2025-03-31T00:00:00",
+          "Value": 1312.68588
+        },
+        {
+          "EndDate": "2025-04-30T00:00:00",
+          "Value": 1385.839452
+        },
+        {
+          "EndDate": "2025-05-31T00:00:00",
+          "Value": 1436.79633
+        },
+        {
+          "EndDate": "2025-06-30T00:00:00",
+          "Value": 1477.515723
+        },
+        {
+          "EndDate": "2025-07-31T00:00:00",
+          "Value": 1439.414581
+        },
+        {
+          "EndDate": "2025-08-31T00:00:00",
+          "Value": 1476.20394
+        },
+        {
+          "EndDate": "2025-09-30T00:00:00",
+          "Value": 1508.582746
+        },
+        {
+          "EndDate": "2025-10-31T00:00:00",
+          "Value": 1493.752193
+        },
+        {
+          "EndDate": "2025-11-30T00:00:00",
+          "Value": 1505.058589
+        },
+        {
+          "EndDate": "2025-12-31T00:00:00",
+          "Value": 1551.224181
+        },
+        {
+          "EndDate": "2026-01-31T00:00:00",
+          "Value": 1605.713572
+        },
+        {
+          "EndDate": "2026-02-28T00:00:00",
+          "Value": 1634.265155
+        },
+        {
+          "EndDate": "2026-03-31T00:00:00",
+          "Value": 1485.854575
+        },
+        {
+          "EndDate": "2026-04-30T00:00:00",
+          "Value": 1583.090862
+        },
+        {
+          "EndDate": "2026-05-31T00:00:00",
+          "Value": 1628.711593
+        },
+        {
+          "EndDate": "2026-06-30T00:00:00",
+          "Value": 1616.187869
+        },
+        {
+          "EndDate": "2026-07-31T00:00:00",
+          "Value": 1629.496311
+        },
+        {
+          "EndDate": "2026-08-31T00:00:00",
+          "Value": 1656.281233
+        },
+        {
+          "EndDate": "2026-09-30T00:00:00",
+          "Value": 1584.688204
+        },
+        {
+          "EndDate": "2026-10-31T00:00:00",
+          "Value": 1574.644672
+        },
+        {
+          "EndDate": "2026-11-30T00:00:00",
+          "Value": 1533.091862
+        }
+      ],
+      "PeriodCalculation": "Calendar"
+    },
+    {
+      "CurrencyId": "EUR",
+      "NumberOfYears": 10,
+      "StartValue": 1000,
+      "HistoryDetails": [
+        {
+          "EndDate": "2016-12-31T00:00:00",
+          "Value": 1000
+        },
+        {
+          "EndDate": "2017-01-31T00:00:00",
+          "Value": 988.0052
+        },
+        {
+          "EndDate": "2017-02-28T00:00:00",
+          "Value": 1008.304162
+        },
+        {
+          "EndDate": "2017-03-31T00:00:00",
+          "Value": 1035.800012
+        },
+        {
+          "EndDate": "2017-04-30T00:00:00",
+          "Value": 1049.271109
+        },
+        {
+          "EndDate": "2017-05-31T00:00:00",
+          "Value": 1067.540178
+        },
+        {
+          "EndDate": "2017-06-30T00:00:00",
+          "Value": 1052.408223
+        },
+        {
+          "EndDate": "2017-07-31T00:00:00",
+          "Value": 1043.181444
+        },
+        {
+          "EndDate": "2017-08-31T00:00:00",
+          "Value": 1031.740247
+        },
+        {
+          "EndDate": "2017-09-30T00:00:00",
+          "Value": 1059.605178
+        },
+        {
+          "EndDate": "2017-10-31T00:00:00",
+          "Value": 1076.766968
+        },
+        {
+          "EndDate": "2017-11-30T00:00:00",
+          "Value": 1054.253601
+        },
+        {
+          "EndDate": "2017-12-31T00:00:00",
+          "Value": 1055.545272
+        },
+        {
+          "EndDate": "2018-01-31T00:00:00",
+          "Value": 1063.484451
+        },
+        {
+          "EndDate": "2018-02-28T00:00:00",
+          "Value": 1037.08196
+        },
+        {
+          "EndDate": "2018-03-31T00:00:00",
+          "Value": 1012.52583
+        },
+        {
+          "EndDate": "2018-04-30T00:00:00",
+          "Value": 1047.606002
+        },
+        {
+          "EndDate": "2018-05-31T00:00:00",
+          "Value": 1037.635831
+        },
+        {
+          "EndDate": "2018-06-30T00:00:00",
+          "Value": 1022.865189
+        },
+        {
+          "EndDate": "2018-07-31T00:00:00",
+          "Value": 1043.174791
+        },
+        {
+          "EndDate": "2018-08-31T00:00:00",
+          "Value": 1023.234505
+        },
+        {
+          "EndDate": "2018-09-30T00:00:00",
+          "Value": 1033.020003
+        },
+        {
+          "EndDate": "2018-10-31T00:00:00",
+          "Value": 986.861777
+        },
+        {
+          "EndDate": "2018-11-30T00:00:00",
+          "Value": 981.50746
+        },
+        {
+          "EndDate": "2018-12-31T00:00:00",
+          "Value": 922.886731
+        },
+        {
+          "EndDate": "2019-01-31T00:00:00",
+          "Value": 959.387178
+        },
+        {
+          "EndDate": "2019-02-28T00:00:00",
+          "Value": 994.590643
+        },
+        {
+          "EndDate": "2019-03-31T00:00:00",
+          "Value": 1002.187227
+        },
+        {
+          "EndDate": "2019-04-30T00:00:00",
+          "Value": 1035.167304
+        },
+        {
+          "EndDate": "2019-05-31T00:00:00",
+          "Value": 986.808843
+        },
+        {
+          "EndDate": "2019-06-30T00:00:00",
+          "Value": 1024.79151
+        },
+        {
+          "EndDate": "2019-07-31T00:00:00",
+          "Value": 1031.646955
+        },
+        {
+          "EndDate": "2019-08-31T00:00:00",
+          "Value": 1020.715314
+        },
+        {
+          "EndDate": "2019-09-30T00:00:00",
+          "Value": 1049.804476
+        },
+        {
+          "EndDate": "2019-10-31T00:00:00",
+          "Value": 1050.360347
+        },
+        {
+          "EndDate": "2019-11-30T00:00:00",
+          "Value": 1071.29718
+        },
+        {
+          "EndDate": "2019-12-31T00:00:00",
+          "Value": 1081.096014
+        },
+        {
+          "EndDate": "2020-01-31T00:00:00",
+          "Value": 1060.01875
+        },
+        {
+          "EndDate": "2020-02-29T00:00:00",
+          "Value": 990.631619
+        },
+        {
+          "EndDate": "2020-03-31T00:00:00",
+          "Value": 852.417011
+        },
+        {
+          "EndDate": "2020-04-30T00:00:00",
+          "Value": 887.670166
+        },
+        {
+          "EndDate": "2020-05-31T00:00:00",
+          "Value": 904.830428
+        },
+        {
+          "EndDate": "2020-06-30T00:00:00",
+          "Value": 932.063019
+        },
+        {
+          "EndDate": "2020-07-31T00:00:00",
+          "Value": 915.835429
+        },
+        {
+          "EndDate": "2020-08-31T00:00:00",
+          "Value": 936.726184
+        },
+        {
+          "EndDate": "2020-09-30T00:00:00",
+          "Value": 911.545392
+        },
+        {
+          "EndDate": "2020-10-31T00:00:00",
+          "Value": 874.986588
+        },
+        {
+          "EndDate": "2020-11-30T00:00:00",
+          "Value": 981.86515
+        },
+        {
+          "EndDate": "2020-12-31T00:00:00",
+          "Value": 985.968659
+        },
+        {
+          "EndDate": "2021-01-31T00:00:00",
+          "Value": 982.611238
+        },
+        {
+          "EndDate": "2021-02-28T00:00:00",
+          "Value": 1013.760801
+        },
+        {
+          "EndDate": "2021-03-31T00:00:00",
+          "Value": 1070.837257
+        },
+        {
+          "EndDate": "2021-04-30T00:00:00",
+          "Value": 1078.484748
+        },
+        {
+          "EndDate": "2021-05-31T00:00:00",
+          "Value": 1100.308103
+        },
+        {
+          "EndDate": "2021-06-30T00:00:00",
+          "Value": 1103.292469
+        },
+        {
+          "EndDate": "2021-07-31T00:00:00",
+          "Value": 1094.712384
+        },
+        {
+          "EndDate": "2021-08-31T00:00:00",
+          "Value": 1111.31304
+        },
+        {
+          "EndDate": "2021-09-30T00:00:00",
+          "Value": 1101.054176
+        },
+        {
+          "EndDate": "2021-10-31T00:00:00",
+          "Value": 1123.810213
+        },
+        {
+          "EndDate": "2021-11-30T00:00:00",
+          "Value": 1083.147838
+        },
+        {
+          "EndDate": "2021-12-31T00:00:00",
+          "Value": 1124.556255
+        },
+        {
+          "EndDate": "2022-01-31T00:00:00",
+          "Value": 1121.944923
+        },
+        {
+          "EndDate": "2022-02-28T00:00:00",
+          "Value": 1094.339244
+        },
+        {
+          "EndDate": "2022-03-31T00:00:00",
+          "Value": 1101.427169
+        },
+        {
+          "EndDate": "2022-04-30T00:00:00",
+          "Value": 1113.924293
+        },
+        {
+          "EndDate": "2022-05-31T00:00:00",
+          "Value": 1124.929196
+        },
+        {
+          "EndDate": "2022-06-30T00:00:00",
+          "Value": 1047.708094
+        },
+        {
+          "EndDate": "2022-07-31T00:00:00",
+          "Value": 1087.810902
+        },
+        {
+          "EndDate": "2022-08-31T00:00:00",
+          "Value": 1061.697458
+        },
+        {
+          "EndDate": "2022-09-30T00:00:00",
+          "Value": 1013.387569
+        },
+        {
+          "EndDate": "2022-10-31T00:00:00",
+          "Value": 1061.510913
+        },
+        {
+          "EndDate": "2022-11-30T00:00:00",
+          "Value": 1087.064771
+        },
+        {
+          "EndDate": "2022-12-31T00:00:00",
+          "Value": 1051.533189
+        },
+        {
+          "EndDate": "2023-01-31T00:00:00",
+          "Value": 1104.128566
+        },
+        {
+          "EndDate": "2023-02-28T00:00:00",
+          "Value": 1116.294738
+        },
+        {
+          "EndDate": "2023-03-31T00:00:00",
+          "Value": 1108.433456
+        },
+        {
+          "EndDate": "2023-04-30T00:00:00",
+          "Value": 1127.899321
+        },
+        {
+          "EndDate": "2023-05-31T00:00:00",
+          "Value": 1121.348256
+        },
+        {
+          "EndDate": "2023-06-30T00:00:00",
+          "Value": 1147.739523
+        },
+        {
+          "EndDate": "2023-07-31T00:00:00",
+          "Value": 1165.333682
+        },
+        {
+          "EndDate": "2023-08-31T00:00:00",
+          "Value": 1155.600698
+        },
+        {
+          "EndDate": "2023-09-30T00:00:00",
+          "Value": 1138.006562
+        },
+        {
+          "EndDate": "2023-10-31T00:00:00",
+          "Value": 1109.7436
+        },
+        {
+          "EndDate": "2023-11-30T00:00:00",
+          "Value": 1145.493435
+        },
+        {
+          "EndDate": "2023-12-31T00:00:00",
+          "Value": 1169.077083
+        },
+        {
+          "EndDate": "2024-01-31T00:00:00",
+          "Value": 1177.125477
+        },
+        {
+          "EndDate": "2024-02-29T00:00:00",
+          "Value": 1180.307365
+        },
+        {
+          "EndDate": "2024-03-31T00:00:00",
+          "Value": 1212.500957
+        },
+        {
+          "EndDate": "2024-04-30T00:00:00",
+          "Value": 1199.960423
+        },
+        {
+          "EndDate": "2024-05-31T00:00:00",
+          "Value": 1227.849063
+        },
+        {
+          "EndDate": "2024-06-30T00:00:00",
+          "Value": 1208.008864
+        },
+        {
+          "EndDate": "2024-07-31T00:00:00",
+          "Value": 1228.036322
+        },
+        {
+          "EndDate": "2024-08-31T00:00:00",
+          "Value": 1239.079439
+        },
+        {
+          "EndDate": "2024-09-30T00:00:00",
+          "Value": 1236.459034
+        },
+        {
+          "EndDate": "2024-10-31T00:00:00",
+          "Value": 1214.372784
+        },
+        {
+          "EndDate": "2024-11-30T00:00:00",
+          "Value": 1216.806023
+        },
+        {
+          "EndDate": "2024-12-31T00:00:00",
+          "Value": 1217.367579
+        },
+        {
+          "EndDate": "2025-01-31T00:00:00",
+          "Value": 1272.957696
+        },
+        {
+          "EndDate": "2025-02-28T00:00:00",
+          "Value": 1312.638206
+        },
+        {
+          "EndDate": "2025-03-31T00:00:00",
+          "Value": 1281.754848
+        },
+        {
+          "EndDate": "2025-04-30T00:00:00",
+          "Value": 1285.872613
+        },
+        {
+          "EndDate": "2025-05-31T00:00:00",
+          "Value": 1334.91168
+        },
+        {
+          "EndDate": "2025-06-30T00:00:00",
+          "Value": 1327.611983
+        },
+        {
+          "EndDate": "2025-07-31T00:00:00",
+          "Value": 1326.488956
+        },
+        {
+          "EndDate": "2025-08-31T00:00:00",
+          "Value": 1330.23244
+        },
+        {
+          "EndDate": "2025-09-30T00:00:00",
+          "Value": 1354.190458
+        },
+        {
+          "EndDate": "2025-10-31T00:00:00",
+          "Value": 1365.046462
+        },
+        {
+          "EndDate": "2025-11-30T00:00:00",
+          "Value": 1367.854089
+        },
+        {
+          "EndDate": "2025-12-31T00:00:00",
+          "Value": 1393.122321
+        },
+        {
+          "EndDate": "2026-01-31T00:00:00",
+          "Value": 1423.631421
+        },
+        {
+          "EndDate": "2026-02-28T00:00:00",
+          "Value": 1459.942849
+        },
+        {
+          "EndDate": "2026-03-31T00:00:00",
+          "Value": 1360.180136
+        },
+        {
+          "EndDate": "2026-04-30T00:00:00",
+          "Value": 1423.444291
+        },
+        {
+          "EndDate": "2026-05-31T00:00:00",
+          "Value": 1472.109004
+        },
+        {
+          "EndDate": "2026-06-30T00:00:00",
+          "Value": 1491.013386
+        },
+        {
+          "EndDate": "2026-07-31T00:00:00",
+          "Value": 1493.820965
+        },
+        {
+          "EndDate": "2026-08-31T00:00:00",
+          "Value": 1503.928307
+        },
+        {
+          "EndDate": "2026-09-30T00:00:00",
+          "Value": 1471.547527
+        },
+        {
+          "EndDate": "2026-10-31T00:00:00",
+          "Value": 1487.831525
+        },
+        {
+          "EndDate": "2026-11-30T00:00:00",
+          "Value": 1486.52134
+        }
+      ],
+      "PeriodCalculation": "Calendar"
+    }
+  ],
+  "Benchmark": [
+    {
+      "Id": "EUCA000739",
+      "GlobalAssetClassId": "$BCG$ALLOC",
+      "Type": "Category",
+      "Name": "EUR Flexible Allocation - Global",
+      "TrailingPerformance": [
+        {
+          "CurrencyId": "EUR",
+          "Date": "2026-12-23T00:00:00",
+          "StartDate": None,
+          "Type": "DayEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 1.35602,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D0"
+            },
+            {
+              "Value": -0.00549,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D1"
+            },
+            {
+              "Value": 6.02614,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 2.3693,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "W1"
+            },
+            {
+              "Value": 3.58289,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -1.46766,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.87013,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 6.31958,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 6.31958,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 25.372668,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 7.82868,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 19.432633,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.61547,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 50.033501,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.1403,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.068425,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M255"
+            },
+            {
+              "Value": 1.35602,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D0"
+            },
+            {
+              "Value": -0.00549,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D1"
+            },
+            {
+              "Value": 6.02614,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 2.3693,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "W1"
+            },
+            {
+              "Value": 3.58289,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -1.46766,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.87013,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 6.31958,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 6.31958,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 25.372668,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 7.82868,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 19.432633,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.61547,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 50.033501,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.1403,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.068425,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "GBP",
+          "Date": "2026-12-23T00:00:00",
+          "StartDate": None,
+          "Type": "DayEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 1.700224,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D0"
+            },
+            {
+              "Value": 0.112473,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D1"
+            },
+            {
+              "Value": 1.711976,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 2.254062,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "W1"
+            },
+            {
+              "Value": 3.662341,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -3.982379,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -3.695317,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 1.979578,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 1.979578,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 21.263514,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 6.637523,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 18.606029,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.471645,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 47.244125,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 3.945046,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.293156,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "EUR",
+          "Date": "2026-11-30T00:00:00",
+          "StartDate": None,
+          "Type": "MonthEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 4.05405,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -1.13341,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -2.3941,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.25872,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 4.54071,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 4.54071,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 24.837483,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 7.67503,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 17.247353,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.23349,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 48.530767,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.03552,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.052522,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M255"
+            },
+            {
+              "Value": 4.05405,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -1.13341,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -2.3941,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.25872,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 4.54071,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 4.54071,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 24.837483,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 7.67503,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 17.247353,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.23349,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 48.530767,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.03552,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.052522,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "GBP",
+          "Date": "2026-11-30T00:00:00",
+          "StartDate": None,
+          "Type": "MonthEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": -0.517712,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -0.951047,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -4.895416,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -4.785659,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": -0.362812,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -0.362812,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 20.916423,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 6.535684,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 15.044601,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 2.842648,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 46.039646,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 3.859703,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.267075,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "EUR",
+          "Date": "2026-09-30T00:00:00",
+          "StartDate": None,
+          "Type": "QuarterEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 5.48406,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -1.04333,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -0.1056,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 7.62007,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 7.82912,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 7.82912,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 28.95392,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 8.84576,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 20.740941,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.84149,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 51.227039,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.22285,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.114977,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M255"
+            },
+            {
+              "Value": 5.48406,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -1.04333,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -0.1056,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 7.62007,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 7.82912,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 7.82912,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 28.95392,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 8.84576,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 20.740941,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.84149,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 51.227039,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.22285,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.114977,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "GBP",
+          "Date": "2026-09-30T00:00:00",
+          "StartDate": None,
+          "Type": "QuarterEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 3.291315,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -1.244648,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -0.846509,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 5.314175,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 5.633236,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.633236,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 27.108438,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 8.324026,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 20.106708,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.732168,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 49.461166,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.100505,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.40575,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "USD",
+          "Date": "2026-12-23T00:00:00",
+          "StartDate": None,
+          "Type": "DayEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": -0.586209,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D0"
+            },
+            {
+              "Value": -0.309554,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D1"
+            },
+            {
+              "Value": -3.678829,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 2.230587,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "W1"
+            },
+            {
+              "Value": 1.425581,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -7.793284,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -7.079695,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": -3.661812,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -3.661812,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 21.468894,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 6.697692,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 12.683113,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 2.416933,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 53.017776,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.345612,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 3.753829,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "USD",
+          "Date": "2026-11-30T00:00:00",
+          "StartDate": None,
+          "Type": "MonthEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": -3.623599,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -3.657531,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -8.5958,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -7.956831,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": -2.012914,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -2.012914,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 24.459966,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 7.566381,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 13.310157,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 2.530664,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 52.309916,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.29724,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 3.797398,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "USD",
+          "Date": "2026-09-30T00:00:00",
+          "StartDate": None,
+          "Type": "QuarterEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 2.016649,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -3.237372,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -0.756888,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 6.09207,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 4.235633,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 4.235633,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 38.344238,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 11.426124,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 18.334076,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.424151,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 52.848556,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.334066,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 3.993376,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "GBP",
+          "Date": "2026-12-23T00:00:00",
+          "StartDate": None,
+          "Type": "DayEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "GbPostTax",
+          "Return": [
+            {
+              "Value": 1.700224,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D0"
+            },
+            {
+              "Value": 0.112473,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D1"
+            },
+            {
+              "Value": 1.711976,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 2.254062,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "W1"
+            },
+            {
+              "Value": 3.662341,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -3.982379,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -3.695317,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 1.979578,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 1.979578,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 21.263514,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 6.637523,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 18.606029,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 3.471645,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 47.244125,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 3.945046,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 4.293156,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M255"
+            }
+          ]
+        }
+      ],
+      "HistoricalPerformanceSeries": [
+        {
+          "CurrencyId": "EUR",
+          "Date": None,
+          "StartDate": "2008-01-01T00:00:00",
+          "Type": None,
+          "Frequency": "Q",
+          "TimePeriod": "M3",
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": -0.11012,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 7.62824,
+              "Annualized": None,
+              "Date": "2026-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.95186,
+              "Annualized": None,
+              "Date": "2026-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.13996,
+              "Annualized": None,
+              "Date": "2025-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.63991,
+              "Annualized": None,
+              "Date": "2025-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.90013,
+              "Annualized": None,
+              "Date": "2025-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.18114,
+              "Annualized": None,
+              "Date": "2025-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.27461,
+              "Annualized": None,
+              "Date": "2024-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.91251,
+              "Annualized": None,
+              "Date": "2024-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 0.98056,
+              "Annualized": None,
+              "Date": "2024-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 4.24405,
+              "Annualized": None,
+              "Date": "2024-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 4.87398,
+              "Annualized": None,
+              "Date": "2023-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.31969,
+              "Annualized": None,
+              "Date": "2023-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.54683,
+              "Annualized": None,
+              "Date": "2023-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.89317,
+              "Annualized": None,
+              "Date": "2023-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.47036,
+              "Annualized": None,
+              "Date": "2022-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.44715,
+              "Annualized": None,
+              "Date": "2022-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -7.52213,
+              "Annualized": None,
+              "Date": "2022-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -4.28485,
+              "Annualized": None,
+              "Date": "2022-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.73259,
+              "Annualized": None,
+              "Date": "2021-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.09816,
+              "Annualized": None,
+              "Date": "2021-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.20643,
+              "Annualized": None,
+              "Date": "2021-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.39437,
+              "Annualized": None,
+              "Date": "2021-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 6.02302,
+              "Annualized": None,
+              "Date": "2020-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.95784,
+              "Annualized": None,
+              "Date": "2020-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 8.48507,
+              "Annualized": None,
+              "Date": "2020-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -12.93474,
+              "Annualized": None,
+              "Date": "2020-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.73969,
+              "Annualized": None,
+              "Date": "2019-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.24906,
+              "Annualized": None,
+              "Date": "2019-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.17785,
+              "Annualized": None,
+              "Date": "2019-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 6.41786,
+              "Annualized": None,
+              "Date": "2019-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -7.87356,
+              "Annualized": None,
+              "Date": "2018-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 0.53004,
+              "Annualized": None,
+              "Date": "2018-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.23378,
+              "Annualized": None,
+              "Date": "2018-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.63226,
+              "Annualized": None,
+              "Date": "2018-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.16759,
+              "Annualized": None,
+              "Date": "2017-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 0.95967,
+              "Annualized": None,
+              "Date": "2017-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.22403,
+              "Annualized": None,
+              "Date": "2017-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.58665,
+              "Annualized": None,
+              "Date": "2017-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.08009,
+              "Annualized": None,
+              "Date": "2016-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.1386,
+              "Annualized": None,
+              "Date": "2016-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 0.35218,
+              "Annualized": None,
+              "Date": "2016-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.65525,
+              "Annualized": None,
+              "Date": "2016-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.86949,
+              "Annualized": None,
+              "Date": "2015-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -5.99236,
+              "Annualized": None,
+              "Date": "2015-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.4201,
+              "Annualized": None,
+              "Date": "2015-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 7.94804,
+              "Annualized": None,
+              "Date": "2015-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.0264,
+              "Annualized": None,
+              "Date": "2014-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 0.69616,
+              "Annualized": None,
+              "Date": "2014-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.45729,
+              "Annualized": None,
+              "Date": "2014-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 0.8761,
+              "Annualized": None,
+              "Date": "2014-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.05563,
+              "Annualized": None,
+              "Date": "2013-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.5475,
+              "Annualized": None,
+              "Date": "2013-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.48173,
+              "Annualized": None,
+              "Date": "2013-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.42964,
+              "Annualized": None,
+              "Date": "2013-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.23344,
+              "Annualized": None,
+              "Date": "2012-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.29333,
+              "Annualized": None,
+              "Date": "2012-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.69275,
+              "Annualized": None,
+              "Date": "2012-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 4.3398,
+              "Annualized": None,
+              "Date": "2012-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.35768,
+              "Annualized": None,
+              "Date": "2011-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -7.5565,
+              "Annualized": None,
+              "Date": "2011-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.49958,
+              "Annualized": None,
+              "Date": "2011-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.88722,
+              "Annualized": None,
+              "Date": "2011-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.37997,
+              "Annualized": None,
+              "Date": "2010-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.70744,
+              "Annualized": None,
+              "Date": "2010-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.17788,
+              "Annualized": None,
+              "Date": "2010-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.43819,
+              "Annualized": None,
+              "Date": "2010-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.78582,
+              "Annualized": None,
+              "Date": "2009-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 6.20279,
+              "Annualized": None,
+              "Date": "2009-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 6.46252,
+              "Annualized": None,
+              "Date": "2009-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.29101,
+              "Annualized": None,
+              "Date": "2009-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -8.26572,
+              "Annualized": None,
+              "Date": "2008-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -5.10531,
+              "Annualized": None,
+              "Date": "2008-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.93836,
+              "Annualized": None,
+              "Date": "2008-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -6.6765,
+              "Annualized": None,
+              "Date": "2008-03-31T00:00:00",
+              "TimePeriod": "M3"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "EUR",
+          "Date": None,
+          "StartDate": "2008-01-01T00:00:00",
+          "Type": None,
+          "Frequency": "Y",
+          "TimePeriod": "M12",
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 6.8174,
+              "Annualized": None,
+              "Date": "2025-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 8.95491,
+              "Annualized": None,
+              "Date": "2024-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 8.26294,
+              "Annualized": None,
+              "Date": "2023-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -12.1587,
+              "Annualized": None,
+              "Date": "2022-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 9.68509,
+              "Annualized": None,
+              "Date": "2021-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 2.2052,
+              "Annualized": None,
+              "Date": "2020-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 12.32807,
+              "Annualized": None,
+              "Date": "2019-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -8.57368,
+              "Annualized": None,
+              "Date": "2018-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.05665,
+              "Annualized": None,
+              "Date": "2017-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 2.18161,
+              "Annualized": None,
+              "Date": "2016-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 2.08555,
+              "Annualized": None,
+              "Date": "2015-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.27396,
+              "Annualized": None,
+              "Date": "2014-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.46668,
+              "Annualized": None,
+              "Date": "2013-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 6.46911,
+              "Annualized": None,
+              "Date": "2012-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -8.49459,
+              "Annualized": None,
+              "Date": "2011-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.76616,
+              "Annualized": None,
+              "Date": "2010-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 13.21973,
+              "Annualized": None,
+              "Date": "2009-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -19.58754,
+              "Annualized": None,
+              "Date": "2008-12-31T00:00:00",
+              "TimePeriod": "M12"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "EUR",
+          "Date": None,
+          "StartDate": "2016-01-01T00:00:00",
+          "Type": None,
+          "Frequency": "Q",
+          "TimePeriod": "M12",
+          "ReturnType": "GbPostTax",
+          "Return": [
+            {
+              "Value": 7.66702,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.692,
+              "Annualized": None,
+              "Date": "2025-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 12.50824,
+              "Annualized": None,
+              "Date": "2024-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 4.62189,
+              "Annualized": None,
+              "Date": "2023-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -11.29121,
+              "Annualized": None,
+              "Date": "2022-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 13.02572,
+              "Annualized": None,
+              "Date": "2021-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -1.05957,
+              "Annualized": None,
+              "Date": "2020-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 0.43272,
+              "Annualized": None,
+              "Date": "2019-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 0.24849,
+              "Annualized": None,
+              "Date": "2018-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.48866,
+              "Annualized": None,
+              "Date": "2017-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 2.63981,
+              "Annualized": None,
+              "Date": "2016-09-30T00:00:00",
+              "TimePeriod": "M12"
+            }
+          ]
+        }
+      ],
+      "GrowthOf10K": [
+        {
+          "CurrencyId": "EUR",
+          "NumberOfYears": 10,
+          "StartValue": 1000,
+          "HistoryDetails": [
+            {
+              "EndDate": "2016-12-31T00:00:00",
+              "Value": 1000
+            },
+            {
+              "EndDate": "2017-01-31T00:00:00",
+              "Value": 1002.7819
+            },
+            {
+              "EndDate": "2017-02-28T00:00:00",
+              "Value": 1019.856669
+            },
+            {
+              "EndDate": "2017-03-31T00:00:00",
+              "Value": 1025.86648
+            },
+            {
+              "EndDate": "2017-04-30T00:00:00",
+              "Value": 1030.445127
+            },
+            {
+              "EndDate": "2017-05-31T00:00:00",
+              "Value": 1033.116556
+            },
+            {
+              "EndDate": "2017-06-30T00:00:00",
+              "Value": 1023.568183
+            },
+            {
+              "EndDate": "2017-07-31T00:00:00",
+              "Value": 1023.476267
+            },
+            {
+              "EndDate": "2017-08-31T00:00:00",
+              "Value": 1018.987811
+            },
+            {
+              "EndDate": "2017-09-30T00:00:00",
+              "Value": 1033.391102
+            },
+            {
+              "EndDate": "2017-10-31T00:00:00",
+              "Value": 1048.193913
+            },
+            {
+              "EndDate": "2017-11-30T00:00:00",
+              "Value": 1042.439853
+            },
+            {
+              "EndDate": "2017-12-31T00:00:00",
+              "Value": 1045.456882
+            },
+            {
+              "EndDate": "2018-01-31T00:00:00",
+              "Value": 1058.299065
+            },
+            {
+              "EndDate": "2018-02-28T00:00:00",
+              "Value": 1038.104179
+            },
+            {
+              "EndDate": "2018-03-31T00:00:00",
+              "Value": 1017.93776
+            },
+            {
+              "EndDate": "2018-04-30T00:00:00",
+              "Value": 1033.614001
+            },
+            {
+              "EndDate": "2018-05-31T00:00:00",
+              "Value": 1041.321868
+            },
+            {
+              "EndDate": "2018-06-30T00:00:00",
+              "Value": 1030.49691
+            },
+            {
+              "EndDate": "2018-07-31T00:00:00",
+              "Value": 1041.280648
+            },
+            {
+              "EndDate": "2018-08-31T00:00:00",
+              "Value": 1037.487679
+            },
+            {
+              "EndDate": "2018-09-30T00:00:00",
+              "Value": 1035.958941
+            },
+            {
+              "EndDate": "2018-10-31T00:00:00",
+              "Value": 992.948827
+            },
+            {
+              "EndDate": "2018-11-30T00:00:00",
+              "Value": 992.870086
+            },
+            {
+              "EndDate": "2018-12-31T00:00:00",
+              "Value": 954.392101
+            },
+            {
+              "EndDate": "2019-01-31T00:00:00",
+              "Value": 990.096291
+            },
+            {
+              "EndDate": "2019-02-28T00:00:00",
+              "Value": 1006.962383
+            },
+            {
+              "EndDate": "2019-03-31T00:00:00",
+              "Value": 1015.643607
+            },
+            {
+              "EndDate": "2019-04-30T00:00:00",
+              "Value": 1034.361817
+            },
+            {
+              "EndDate": "2019-05-31T00:00:00",
+              "Value": 1006.862584
+            },
+            {
+              "EndDate": "2019-06-30T00:00:00",
+              "Value": 1027.60637
+            },
+            {
+              "EndDate": "2019-07-31T00:00:00",
+              "Value": 1039.096654
+            },
+            {
+              "EndDate": "2019-08-31T00:00:00",
+              "Value": 1030.599337
+            },
+            {
+              "EndDate": "2019-09-30T00:00:00",
+              "Value": 1040.441767
+            },
+            {
+              "EndDate": "2019-10-31T00:00:00",
+              "Value": 1042.784321
+            },
+            {
+              "EndDate": "2019-11-30T00:00:00",
+              "Value": 1058.263203
+            },
+            {
+              "EndDate": "2019-12-31T00:00:00",
+              "Value": 1068.946688
+            },
+            {
+              "EndDate": "2020-01-31T00:00:00",
+              "Value": 1068.901471
+            },
+            {
+              "EndDate": "2020-02-29T00:00:00",
+              "Value": 1032.422857
+            },
+            {
+              "EndDate": "2020-03-31T00:00:00",
+              "Value": 930.681198
+            },
+            {
+              "EndDate": "2020-04-30T00:00:00",
+              "Value": 979.951181
+            },
+            {
+              "EndDate": "2020-05-31T00:00:00",
+              "Value": 997.555318
+            },
+            {
+              "EndDate": "2020-06-30T00:00:00",
+              "Value": 1009.650178
+            },
+            {
+              "EndDate": "2020-07-31T00:00:00",
+              "Value": 1019.485584
+            },
+            {
+              "EndDate": "2020-08-31T00:00:00",
+              "Value": 1041.182786
+            },
+            {
+              "EndDate": "2020-09-30T00:00:00",
+              "Value": 1029.417525
+            },
+            {
+              "EndDate": "2020-10-31T00:00:00",
+              "Value": 1018.391022
+            },
+            {
+              "EndDate": "2020-11-30T00:00:00",
+              "Value": 1075.011118
+            },
+            {
+              "EndDate": "2020-12-31T00:00:00",
+              "Value": 1091.419551
+            },
+            {
+              "EndDate": "2021-01-31T00:00:00",
+              "Value": 1098.248017
+            },
+            {
+              "EndDate": "2021-02-28T00:00:00",
+              "Value": 1107.599159
+            },
+            {
+              "EndDate": "2021-03-31T00:00:00",
+              "Value": 1128.466328
+            },
+            {
+              "EndDate": "2021-04-30T00:00:00",
+              "Value": 1143.076468
+            },
+            {
+              "EndDate": "2021-05-31T00:00:00",
+              "Value": 1147.745021
+            },
+            {
+              "EndDate": "2021-06-30T00:00:00",
+              "Value": 1164.649813
+            },
+            {
+              "EndDate": "2021-07-31T00:00:00",
+              "Value": 1169.434195
+            },
+            {
+              "EndDate": "2021-08-31T00:00:00",
+              "Value": 1182.068762
+            },
+            {
+              "EndDate": "2021-09-30T00:00:00",
+              "Value": 1163.506618
+            },
+            {
+              "EndDate": "2021-10-31T00:00:00",
+              "Value": 1186.647136
+            },
+            {
+              "EndDate": "2021-11-30T00:00:00",
+              "Value": 1181.268539
+            },
+            {
+              "EndDate": "2021-12-31T00:00:00",
+              "Value": 1195.300473
+            },
+            {
+              "EndDate": "2022-01-31T00:00:00",
+              "Value": 1153.450852
+            },
+            {
+              "EndDate": "2022-02-28T00:00:00",
+              "Value": 1132.800622
+            },
+            {
+              "EndDate": "2022-03-31T00:00:00",
+              "Value": 1144.083656
+            },
+            {
+              "EndDate": "2022-04-30T00:00:00",
+              "Value": 1120.311885
+            },
+            {
+              "EndDate": "2022-05-31T00:00:00",
+              "Value": 1105.084046
+            },
+            {
+              "EndDate": "2022-06-30T00:00:00",
+              "Value": 1058.024153
+            },
+            {
+              "EndDate": "2022-07-31T00:00:00",
+              "Value": 1099.071892
+            },
+            {
+              "EndDate": "2022-08-31T00:00:00",
+              "Value": 1081.996272
+            },
+            {
+              "EndDate": "2022-09-30T00:00:00",
+              "Value": 1032.13269
+            },
+            {
+              "EndDate": "2022-10-31T00:00:00",
+              "Value": 1049.456728
+            },
+            {
+              "EndDate": "2022-11-30T00:00:00",
+              "Value": 1074.909202
+            },
+            {
+              "EndDate": "2022-12-31T00:00:00",
+              "Value": 1047.308758
+            },
+            {
+              "EndDate": "2023-01-31T00:00:00",
+              "Value": 1085.525369
+            },
+            {
+              "EndDate": "2023-02-28T00:00:00",
+              "Value": 1078.075625
+            },
+            {
+              "EndDate": "2023-03-31T00:00:00",
+              "Value": 1077.609142
+            },
+            {
+              "EndDate": "2023-04-30T00:00:00",
+              "Value": 1078.320903
+            },
+            {
+              "EndDate": "2023-05-31T00:00:00",
+              "Value": 1082.53304
+            },
+            {
+              "EndDate": "2023-06-30T00:00:00",
+              "Value": 1094.277874
+            },
+            {
+              "EndDate": "2023-07-31T00:00:00",
+              "Value": 1111.405183
+            },
+            {
+              "EndDate": "2023-08-31T00:00:00",
+              "Value": 1097.764574
+            },
+            {
+              "EndDate": "2023-09-30T00:00:00",
+              "Value": 1079.836761
+            },
+            {
+              "EndDate": "2023-10-31T00:00:00",
+              "Value": 1057.721164
+            },
+            {
+              "EndDate": "2023-11-30T00:00:00",
+              "Value": 1100.007375
+            },
+            {
+              "EndDate": "2023-12-31T00:00:00",
+              "Value": 1132.467823
+            },
+            {
+              "EndDate": "2024-01-31T00:00:00",
+              "Value": 1140.650922
+            },
+            {
+              "EndDate": "2024-02-29T00:00:00",
+              "Value": 1156.158414
+            },
+            {
+              "EndDate": "2024-03-31T00:00:00",
+              "Value": 1180.530349
+            },
+            {
+              "EndDate": "2024-04-30T00:00:00",
+              "Value": 1166.811878
+            },
+            {
+              "EndDate": "2024-05-31T00:00:00",
+              "Value": 1181.737619
+            },
+            {
+              "EndDate": "2024-06-30T00:00:00",
+              "Value": 1192.106185
+            },
+            {
+              "EndDate": "2024-07-31T00:00:00",
+              "Value": 1197.711825
+            },
+            {
+              "EndDate": "2024-08-31T00:00:00",
+              "Value": 1201.92837
+            },
+            {
+              "EndDate": "2024-09-30T00:00:00",
+              "Value": 1214.90535
+            },
+            {
+              "EndDate": "2024-10-31T00:00:00",
+              "Value": 1209.569364
+            },
+            {
+              "EndDate": "2024-11-30T00:00:00",
+              "Value": 1238.783247
+            },
+            {
+              "EndDate": "2024-12-31T00:00:00",
+              "Value": 1230.390614
+            },
+            {
+              "EndDate": "2025-01-31T00:00:00",
+              "Value": 1259.64352
+            },
+            {
+              "EndDate": "2025-02-28T00:00:00",
+              "Value": 1258.948071
+            },
+            {
+              "EndDate": "2025-03-31T00:00:00",
+              "Value": 1215.857929
+            },
+            {
+              "EndDate": "2025-04-30T00:00:00",
+              "Value": 1196.252828
+            },
+            {
+              "EndDate": "2025-05-31T00:00:00",
+              "Value": 1233.57783
+            },
+            {
+              "EndDate": "2025-06-30T00:00:00",
+              "Value": 1238.960794
+            },
+            {
+              "EndDate": "2025-07-31T00:00:00",
+              "Value": 1258.370849
+            },
+            {
+              "EndDate": "2025-08-31T00:00:00",
+              "Value": 1263.557476
+            },
+            {
+              "EndDate": "2025-09-30T00:00:00",
+              "Value": 1284.057812
+            },
+            {
+              "EndDate": "2025-10-31T00:00:00",
+              "Value": 1309.348229
+            },
+            {
+              "EndDate": "2025-11-30T00:00:00",
+              "Value": 1306.133387
+            },
+            {
+              "EndDate": "2025-12-31T00:00:00",
+              "Value": 1311.536077
+            },
+            {
+              "EndDate": "2026-01-31T00:00:00",
+              "Value": 1334.608488
+            },
+            {
+              "EndDate": "2026-02-28T00:00:00",
+              "Value": 1351.873651
+            },
+            {
+              "EndDate": "2026-03-31T00:00:00",
+              "Value": 1285.93669
+            },
+            {
+              "EndDate": "2026-04-30T00:00:00",
+              "Value": 1340.932087
+            },
+            {
+              "EndDate": "2026-05-31T00:00:00",
+              "Value": 1381.301384
+            },
+            {
+              "EndDate": "2026-06-30T00:00:00",
+              "Value": 1384.030973
+            },
+            {
+              "EndDate": "2026-07-31T00:00:00",
+              "Value": 1375.585893
+            },
+            {
+              "EndDate": "2026-08-31T00:00:00",
+              "Value": 1397.082999
+            },
+            {
+              "EndDate": "2026-09-30T00:00:00",
+              "Value": 1382.506813
+            },
+            {
+              "EndDate": "2026-10-31T00:00:00",
+              "Value": 1379.708896
+            },
+            {
+              "EndDate": "2026-11-30T00:00:00",
+              "Value": 1364.071137
+            }
+          ],
+          "PeriodCalculation": "Calendar"
+        },
+        {
+          "CurrencyId": "GBP",
+          "NumberOfYears": 10,
+          "StartValue": 1000,
+          "HistoryDetails": [
+            {
+              "EndDate": "2016-12-31T00:00:00",
+              "Value": 1000
+            },
+            {
+              "EndDate": "2017-01-31T00:00:00",
+              "Value": 1009.115074
+            },
+            {
+              "EndDate": "2017-02-28T00:00:00",
+              "Value": 1020.218684
+            },
+            {
+              "EndDate": "2017-03-31T00:00:00",
+              "Value": 1027.948018
+            },
+            {
+              "EndDate": "2017-04-30T00:00:00",
+              "Value": 1016.079737
+            },
+            {
+              "EndDate": "2017-05-31T00:00:00",
+              "Value": 1054.253327
+            },
+            {
+              "EndDate": "2017-06-30T00:00:00",
+              "Value": 1052.889047
+            },
+            {
+              "EndDate": "2017-07-31T00:00:00",
+              "Value": 1072.265246
+            },
+            {
+              "EndDate": "2017-08-31T00:00:00",
+              "Value": 1101.445126
+            },
+            {
+              "EndDate": "2017-09-30T00:00:00",
+              "Value": 1066.747505
+            },
+            {
+              "EndDate": "2017-10-31T00:00:00",
+              "Value": 1077.235368
+            },
+            {
+              "EndDate": "2017-11-30T00:00:00",
+              "Value": 1075.702428
+            },
+            {
+              "EndDate": "2017-12-31T00:00:00",
+              "Value": 1087.178401
+            },
+            {
+              "EndDate": "2018-01-31T00:00:00",
+              "Value": 1086.099253
+            },
+            {
+              "EndDate": "2018-02-28T00:00:00",
+              "Value": 1076.513791
+            },
+            {
+              "EndDate": "2018-03-31T00:00:00",
+              "Value": 1045.494585
+            },
+            {
+              "EndDate": "2018-04-30T00:00:00",
+              "Value": 1062.175217
+            },
+            {
+              "EndDate": "2018-05-31T00:00:00",
+              "Value": 1070.154626
+            },
+            {
+              "EndDate": "2018-06-30T00:00:00",
+              "Value": 1067.609769
+            },
+            {
+              "EndDate": "2018-07-31T00:00:00",
+              "Value": 1088.099242
+            },
+            {
+              "EndDate": "2018-08-31T00:00:00",
+              "Value": 1088.011725
+            },
+            {
+              "EndDate": "2018-09-30T00:00:00",
+              "Value": 1080.960532
+            },
+            {
+              "EndDate": "2018-10-31T00:00:00",
+              "Value": 1031.525633
+            },
+            {
+              "EndDate": "2018-11-30T00:00:00",
+              "Value": 1032.195232
+            },
+            {
+              "EndDate": "2018-12-31T00:00:00",
+              "Value": 1003.5585
+            },
+            {
+              "EndDate": "2019-01-31T00:00:00",
+              "Value": 1011.773786
+            },
+            {
+              "EndDate": "2019-02-28T00:00:00",
+              "Value": 1009.913906
+            },
+            {
+              "EndDate": "2019-03-31T00:00:00",
+              "Value": 1025.293173
+            },
+            {
+              "EndDate": "2019-04-30T00:00:00",
+              "Value": 1041.712378
+            },
+            {
+              "EndDate": "2019-05-31T00:00:00",
+              "Value": 1042.87302
+            },
+            {
+              "EndDate": "2019-06-30T00:00:00",
+              "Value": 1077.189341
+            },
+            {
+              "EndDate": "2019-07-31T00:00:00",
+              "Value": 1106.90331
+            },
+            {
+              "EndDate": "2019-08-31T00:00:00",
+              "Value": 1091.760385
+            },
+            {
+              "EndDate": "2019-09-30T00:00:00",
+              "Value": 1078.335738
+            },
+            {
+              "EndDate": "2019-10-31T00:00:00",
+              "Value": 1053.257365
+            },
+            {
+              "EndDate": "2019-11-30T00:00:00",
+              "Value": 1056.796561
+            },
+            {
+              "EndDate": "2019-12-31T00:00:00",
+              "Value": 1061.093636
+            },
+            {
+              "EndDate": "2020-01-31T00:00:00",
+              "Value": 1052.742726
+            },
+            {
+              "EndDate": "2020-02-29T00:00:00",
+              "Value": 1040.139419
+            },
+            {
+              "EndDate": "2020-03-31T00:00:00",
+              "Value": 964.818532
+            },
+            {
+              "EndDate": "2020-04-30T00:00:00",
+              "Value": 996.891387
+            },
+            {
+              "EndDate": "2020-05-31T00:00:00",
+              "Value": 1051.48127
+            },
+            {
+              "EndDate": "2020-06-30T00:00:00",
+              "Value": 1075.167438
+            },
+            {
+              "EndDate": "2020-07-31T00:00:00",
+              "Value": 1076.02786
+            },
+            {
+              "EndDate": "2020-08-31T00:00:00",
+              "Value": 1089.472883
+            },
+            {
+              "EndDate": "2020-09-30T00:00:00",
+              "Value": 1093.883953
+            },
+            {
+              "EndDate": "2020-10-31T00:00:00",
+              "Value": 1074.816518
+            },
+            {
+              "EndDate": "2020-11-30T00:00:00",
+              "Value": 1128.411565
+            },
+            {
+              "EndDate": "2020-12-31T00:00:00",
+              "Value": 1144.488164
+            },
+            {
+              "EndDate": "2021-01-31T00:00:00",
+              "Value": 1138.300103
+            },
+            {
+              "EndDate": "2021-02-28T00:00:00",
+              "Value": 1126.518915
+            },
+            {
+              "EndDate": "2021-03-31T00:00:00",
+              "Value": 1126.158101
+            },
+            {
+              "EndDate": "2021-04-30T00:00:00",
+              "Value": 1164.31364
+            },
+            {
+              "EndDate": "2021-05-31T00:00:00",
+              "Value": 1156.491602
+            },
+            {
+              "EndDate": "2021-06-30T00:00:00",
+              "Value": 1171.268506
+            },
+            {
+              "EndDate": "2021-07-31T00:00:00",
+              "Value": 1168.443683
+            },
+            {
+              "EndDate": "2021-08-31T00:00:00",
+              "Value": 1187.789387
+            },
+            {
+              "EndDate": "2021-09-30T00:00:00",
+              "Value": 1171.596369
+            },
+            {
+              "EndDate": "2021-10-31T00:00:00",
+              "Value": 1173.643507
+            },
+            {
+              "EndDate": "2021-11-30T00:00:00",
+              "Value": 1177.381257
+            },
+            {
+              "EndDate": "2021-12-31T00:00:00",
+              "Value": 1175.708804
+            },
+            {
+              "EndDate": "2022-01-31T00:00:00",
+              "Value": 1129.04407
+            },
+            {
+              "EndDate": "2022-02-28T00:00:00",
+              "Value": 1110.935552
+            },
+            {
+              "EndDate": "2022-03-31T00:00:00",
+              "Value": 1132.628076
+            },
+            {
+              "EndDate": "2022-04-30T00:00:00",
+              "Value": 1102.816856
+            },
+            {
+              "EndDate": "2022-05-31T00:00:00",
+              "Value": 1100.414367
+            },
+            {
+              "EndDate": "2022-06-30T00:00:00",
+              "Value": 1066.999261
+            },
+            {
+              "EndDate": "2022-07-31T00:00:00",
+              "Value": 1078.864729
+            },
+            {
+              "EndDate": "2022-08-31T00:00:00",
+              "Value": 1095.394468
+            },
+            {
+              "EndDate": "2022-09-30T00:00:00",
+              "Value": 1061.14268
+            },
+            {
+              "EndDate": "2022-10-31T00:00:00",
+              "Value": 1055.393732
+            },
+            {
+              "EndDate": "2022-11-30T00:00:00",
+              "Value": 1088.761124
+            },
+            {
+              "EndDate": "2022-12-31T00:00:00",
+              "Value": 1088.563104
+            },
+            {
+              "EndDate": "2023-01-31T00:00:00",
+              "Value": 1121.864272
+            },
+            {
+              "EndDate": "2023-02-28T00:00:00",
+              "Value": 1106.333432
+            },
+            {
+              "EndDate": "2023-03-31T00:00:00",
+              "Value": 1109.279691
+            },
+            {
+              "EndDate": "2023-04-30T00:00:00",
+              "Value": 1109.587914
+            },
+            {
+              "EndDate": "2023-05-31T00:00:00",
+              "Value": 1090.866363
+            },
+            {
+              "EndDate": "2023-06-30T00:00:00",
+              "Value": 1100.108211
+            },
+            {
+              "EndDate": "2023-07-31T00:00:00",
+              "Value": 1115.716175
+            },
+            {
+              "EndDate": "2023-08-31T00:00:00",
+              "Value": 1101.528816
+            },
+            {
+              "EndDate": "2023-09-30T00:00:00",
+              "Value": 1097.337302
+            },
+            {
+              "EndDate": "2023-10-31T00:00:00",
+              "Value": 1079.377435
+            },
+            {
+              "EndDate": "2023-11-30T00:00:00",
+              "Value": 1110.674973
+            },
+            {
+              "EndDate": "2023-12-31T00:00:00",
+              "Value": 1149.629964
+            },
+            {
+              "EndDate": "2024-01-31T00:00:00",
+              "Value": 1139.84648
+            },
+            {
+              "EndDate": "2024-02-29T00:00:00",
+              "Value": 1158.718324
+            },
+            {
+              "EndDate": "2024-03-31T00:00:00",
+              "Value": 1182.376656
+            },
+            {
+              "EndDate": "2024-04-30T00:00:00",
+              "Value": 1167.276634
+            },
+            {
+              "EndDate": "2024-05-31T00:00:00",
+              "Value": 1180.425192
+            },
+            {
+              "EndDate": "2024-06-30T00:00:00",
+              "Value": 1184.066171
+            },
+            {
+              "EndDate": "2024-07-31T00:00:00",
+              "Value": 1182.076747
+            },
+            {
+              "EndDate": "2024-08-31T00:00:00",
+              "Value": 1185.922841
+            },
+            {
+              "EndDate": "2024-09-30T00:00:00",
+              "Value": 1184.21248
+            },
+            {
+              "EndDate": "2024-10-31T00:00:00",
+              "Value": 1196.586615
+            },
+            {
+              "EndDate": "2024-11-30T00:00:00",
+              "Value": 1205.935754
+            },
+            {
+              "EndDate": "2024-12-31T00:00:00",
+              "Value": 1191.779469
+            },
+            {
+              "EndDate": "2025-01-31T00:00:00",
+              "Value": 1234.607072
+            },
+            {
+              "EndDate": "2025-02-28T00:00:00",
+              "Value": 1218.176796
+            },
+            {
+              "EndDate": "2025-03-31T00:00:00",
+              "Value": 1192.039307
+            },
+            {
+              "EndDate": "2025-04-30T00:00:00",
+              "Value": 1192.680606
+            },
+            {
+              "EndDate": "2025-05-31T00:00:00",
+              "Value": 1216.577116
+            },
+            {
+              "EndDate": "2025-06-30T00:00:00",
+              "Value": 1243.319509
+            },
+            {
+              "EndDate": "2025-07-31T00:00:00",
+              "Value": 1275.010062
+            },
+            {
+              "EndDate": "2025-08-31T00:00:00",
+              "Value": 1282.453108
+            },
+            {
+              "EndDate": "2025-09-30T00:00:00",
+              "Value": 1312.931061
+            },
+            {
+              "EndDate": "2025-10-31T00:00:00",
+              "Value": 1347.521191
+            },
+            {
+              "EndDate": "2025-11-30T00:00:00",
+              "Value": 1340.241891
+            },
+            {
+              "EndDate": "2025-12-31T00:00:00",
+              "Value": 1341.606452
+            },
+            {
+              "EndDate": "2026-01-31T00:00:00",
+              "Value": 1355.460964
+            },
+            {
+              "EndDate": "2026-02-28T00:00:00",
+              "Value": 1390.833459
+            },
+            {
+              "EndDate": "2026-03-31T00:00:00",
+              "Value": 1316.27883
+            },
+            {
+              "EndDate": "2026-04-30T00:00:00",
+              "Value": 1356.122824
+            },
+            {
+              "EndDate": "2026-05-31T00:00:00",
+              "Value": 1400.930233
+            },
+            {
+              "EndDate": "2026-06-30T00:00:00",
+              "Value": 1396.692522
+            },
+            {
+              "EndDate": "2026-07-31T00:00:00",
+              "Value": 1377.761433
+            },
+            {
+              "EndDate": "2026-08-31T00:00:00",
+              "Value": 1402.259866
+            },
+            {
+              "EndDate": "2026-09-30T00:00:00",
+              "Value": 1384.806672
+            },
+            {
+              "EndDate": "2026-10-31T00:00:00",
+              "Value": 1346.848678
+            },
+            {
+              "EndDate": "2026-11-30T00:00:00",
+              "Value": 1334.03952
+            }
+          ],
+          "PeriodCalculation": "Calendar"
+        },
+        {
+          "CurrencyId": "USD",
+          "NumberOfYears": 10,
+          "StartValue": 1000,
+          "HistoryDetails": [
+            {
+              "EndDate": "2016-12-31T00:00:00",
+              "Value": 1000
+            },
+            {
+              "EndDate": "2017-01-31T00:00:00",
+              "Value": 1027.446956
+            },
+            {
+              "EndDate": "2017-02-28T00:00:00",
+              "Value": 1027.442549
+            },
+            {
+              "EndDate": "2017-03-31T00:00:00",
+              "Value": 1040.261988
+            },
+            {
+              "EndDate": "2017-04-30T00:00:00",
+              "Value": 1063.849988
+            },
+            {
+              "EndDate": "2017-05-31T00:00:00",
+              "Value": 1101.438777
+            },
+            {
+              "EndDate": "2017-06-30T00:00:00",
+              "Value": 1106.829338
+            },
+            {
+              "EndDate": "2017-07-31T00:00:00",
+              "Value": 1144.035009
+            },
+            {
+              "EndDate": "2017-08-31T00:00:00",
+              "Value": 1148.591925
+            },
+            {
+              "EndDate": "2017-09-30T00:00:00",
+              "Value": 1158.258583
+            },
+            {
+              "EndDate": "2017-10-31T00:00:00",
+              "Value": 1157.70106
+            },
+            {
+              "EndDate": "2017-11-30T00:00:00",
+              "Value": 1178.431344
+            },
+            {
+              "EndDate": "2017-12-31T00:00:00",
+              "Value": 1190.214961
+            },
+            {
+              "EndDate": "2018-01-31T00:00:00",
+              "Value": 1249.938037
+            },
+            {
+              "EndDate": "2018-02-28T00:00:00",
+              "Value": 1200.395399
+            },
+            {
+              "EndDate": "2018-03-31T00:00:00",
+              "Value": 1186.92011
+            },
+            {
+              "EndDate": "2018-04-30T00:00:00",
+              "Value": 1183.983059
+            },
+            {
+              "EndDate": "2018-05-31T00:00:00",
+              "Value": 1152.433639
+            },
+            {
+              "EndDate": "2018-06-30T00:00:00",
+              "Value": 1140.706623
+            },
+            {
+              "EndDate": "2018-07-31T00:00:00",
+              "Value": 1155.111705
+            },
+            {
+              "EndDate": "2018-08-31T00:00:00",
+              "Value": 1144.449777
+            },
+            {
+              "EndDate": "2018-09-30T00:00:00",
+              "Value": 1140.799006
+            },
+            {
+              "EndDate": "2018-10-31T00:00:00",
+              "Value": 1066.663101
+            },
+            {
+              "EndDate": "2018-11-30T00:00:00",
+              "Value": 1065.817708
+            },
+            {
+              "EndDate": "2018-12-31T00:00:00",
+              "Value": 1034.373907
+            },
+            {
+              "EndDate": "2019-01-31T00:00:00",
+              "Value": 1077.108884
+            },
+            {
+              "EndDate": "2019-02-28T00:00:00",
+              "Value": 1087.11209
+            },
+            {
+              "EndDate": "2019-03-31T00:00:00",
+              "Value": 1081.217561
+            },
+            {
+              "EndDate": "2019-04-30T00:00:00",
+              "Value": 1099.034064
+            },
+            {
+              "EndDate": "2019-05-31T00:00:00",
+              "Value": 1063.75933
+            },
+            {
+              "EndDate": "2019-06-30T00:00:00",
+              "Value": 1109.487682
+            },
+            {
+              "EndDate": "2019-07-31T00:00:00",
+              "Value": 1096.873736
+            },
+            {
+              "EndDate": "2019-08-31T00:00:00",
+              "Value": 1076.031237
+            },
+            {
+              "EndDate": "2019-09-30T00:00:00",
+              "Value": 1075.412025
+            },
+            {
+              "EndDate": "2019-10-31T00:00:00",
+              "Value": 1102.989253
+            },
+            {
+              "EndDate": "2019-11-30T00:00:00",
+              "Value": 1106.266895
+            },
+            {
+              "EndDate": "2019-12-31T00:00:00",
+              "Value": 1137.604437
+            },
+            {
+              "EndDate": "2020-01-31T00:00:00",
+              "Value": 1123.071497
+            },
+            {
+              "EndDate": "2020-02-29T00:00:00",
+              "Value": 1075.199959
+            },
+            {
+              "EndDate": "2020-03-31T00:00:00",
+              "Value": 968.179265
+            },
+            {
+              "EndDate": "2020-04-30T00:00:00",
+              "Value": 1017.625511
+            },
+            {
+              "EndDate": "2020-05-31T00:00:00",
+              "Value": 1052.026943
+            },
+            {
+              "EndDate": "2020-06-30T00:00:00",
+              "Value": 1075.126902
+            },
+            {
+              "EndDate": "2020-07-31T00:00:00",
+              "Value": 1142.956576
+            },
+            {
+              "EndDate": "2020-08-31T00:00:00",
+              "Value": 1180.557534
+            },
+            {
+              "EndDate": "2020-09-30T00:00:00",
+              "Value": 1144.48264
+            },
+            {
+              "EndDate": "2020-10-31T00:00:00",
+              "Value": 1124.69288
+            },
+            {
+              "EndDate": "2020-11-30T00:00:00",
+              "Value": 1219.176644
+            },
+            {
+              "EndDate": "2020-12-31T00:00:00",
+              "Value": 1266.091548
+            },
+            {
+              "EndDate": "2021-01-31T00:00:00",
+              "Value": 1265.004632
+            },
+            {
+              "EndDate": "2021-02-28T00:00:00",
+              "Value": 1274.614239
+            },
+            {
+              "EndDate": "2021-03-31T00:00:00",
+              "Value": 1257.433908
+            },
+            {
+              "EndDate": "2021-04-30T00:00:00",
+              "Value": 1304.60981
+            },
+            {
+              "EndDate": "2021-05-31T00:00:00",
+              "Value": 1330.438412
+            },
+            {
+              "EndDate": "2021-06-30T00:00:00",
+              "Value": 1309.464496
+            },
+            {
+              "EndDate": "2021-07-31T00:00:00",
+              "Value": 1314.734636
+            },
+            {
+              "EndDate": "2021-08-31T00:00:00",
+              "Value": 1322.946387
+            },
+            {
+              "EndDate": "2021-09-30T00:00:00",
+              "Value": 1278.448154
+            },
+            {
+              "EndDate": "2021-10-31T00:00:00",
+              "Value": 1301.958389
+            },
+            {
+              "EndDate": "2021-11-30T00:00:00",
+              "Value": 1260.60747
+            },
+            {
+              "EndDate": "2021-12-31T00:00:00",
+              "Value": 1288.738757
+            },
+            {
+              "EndDate": "2022-01-31T00:00:00",
+              "Value": 1225.898727
+            },
+            {
+              "EndDate": "2022-02-28T00:00:00",
+              "Value": 1206.317958
+            },
+            {
+              "EndDate": "2022-03-31T00:00:00",
+              "Value": 1206.87867
+            },
+            {
+              "EndDate": "2022-04-30T00:00:00",
+              "Value": 1120.524623
+            },
+            {
+              "EndDate": "2022-05-31T00:00:00",
+              "Value": 1122.367817
+            },
+            {
+              "EndDate": "2022-06-30T00:00:00",
+              "Value": 1048.688613
+            },
+            {
+              "EndDate": "2022-07-31T00:00:00",
+              "Value": 1062.493317
+            },
+            {
+              "EndDate": "2022-08-31T00:00:00",
+              "Value": 1031.523857
+            },
+            {
+              "EndDate": "2022-09-30T00:00:00",
+              "Value": 958.643653
+            },
+            {
+              "EndDate": "2022-10-31T00:00:00",
+              "Value": 983.385316
+            },
+            {
+              "EndDate": "2022-11-30T00:00:00",
+              "Value": 1049.33141
+            },
+            {
+              "EndDate": "2022-12-31T00:00:00",
+              "Value": 1059.715643
+            },
+            {
+              "EndDate": "2023-01-31T00:00:00",
+              "Value": 1117.733796
+            },
+            {
+              "EndDate": "2023-02-28T00:00:00",
+              "Value": 1083.952192
+            },
+            {
+              "EndDate": "2023-03-31T00:00:00",
+              "Value": 1109.992559
+            },
+            {
+              "EndDate": "2023-04-30T00:00:00",
+              "Value": 1128.665561
+            },
+            {
+              "EndDate": "2023-05-31T00:00:00",
+              "Value": 1094.177772
+            },
+            {
+              "EndDate": "2023-06-30T00:00:00",
+              "Value": 1131.884386
+            },
+            {
+              "EndDate": "2023-07-31T00:00:00",
+              "Value": 1161.7682
+            },
+            {
+              "EndDate": "2023-08-31T00:00:00",
+              "Value": 1129.612328
+            },
+            {
+              "EndDate": "2023-09-30T00:00:00",
+              "Value": 1083.929693
+            },
+            {
+              "EndDate": "2023-10-31T00:00:00",
+              "Value": 1059.979556
+            },
+            {
+              "EndDate": "2023-11-30T00:00:00",
+              "Value": 1137.910107
+            },
+            {
+              "EndDate": "2023-12-31T00:00:00",
+              "Value": 1186.047565
+            },
+            {
+              "EndDate": "2024-01-31T00:00:00",
+              "Value": 1174.711854
+            },
+            {
+              "EndDate": "2024-02-29T00:00:00",
+              "Value": 1186.185578
+            },
+            {
+              "EndDate": "2024-03-31T00:00:00",
+              "Value": 1208.783621
+            },
+            {
+              "EndDate": "2024-04-30T00:00:00",
+              "Value": 1182.856274
+            },
+            {
+              "EndDate": "2024-05-31T00:00:00",
+              "Value": 1216.298778
+            },
+            {
+              "EndDate": "2024-06-30T00:00:00",
+              "Value": 1211.321958
+            },
+            {
+              "EndDate": "2024-07-31T00:00:00",
+              "Value": 1228.765006
+            },
+            {
+              "EndDate": "2024-08-31T00:00:00",
+              "Value": 1261.358248
+            },
+            {
+              "EndDate": "2024-09-30T00:00:00",
+              "Value": 1285.506589
+            },
+            {
+              "EndDate": "2024-10-31T00:00:00",
+              "Value": 1244.998555
+            },
+            {
+              "EndDate": "2024-11-30T00:00:00",
+              "Value": 1240.484171
+            },
+            {
+              "EndDate": "2024-12-31T00:00:00",
+              "Value": 1207.928838
+            },
+            {
+              "EndDate": "2025-01-31T00:00:00",
+              "Value": 1241.494282
+            },
+            {
+              "EndDate": "2025-02-28T00:00:00",
+              "Value": 1241.337933
+            },
+            {
+              "EndDate": "2025-03-31T00:00:00",
+              "Value": 1245.198751
+            },
+            {
+              "EndDate": "2025-04-30T00:00:00",
+              "Value": 1289.252408
+            },
+            {
+              "EndDate": "2025-05-31T00:00:00",
+              "Value": 1327.728362
+            },
+            {
+              "EndDate": "2025-06-30T00:00:00",
+              "Value": 1378.854724
+            },
+            {
+              "EndDate": "2025-07-31T00:00:00",
+              "Value": 1365.497497
+            },
+            {
+              "EndDate": "2025-08-31T00:00:00",
+              "Value": 1402.212477
+            },
+            {
+              "EndDate": "2025-09-30T00:00:00",
+              "Value": 1430.454223
+            },
+            {
+              "EndDate": "2025-10-31T00:00:00",
+              "Value": 1432.802358
+            },
+            {
+              "EndDate": "2025-11-30T00:00:00",
+              "Value": 1437.146905
+            },
+            {
+              "EndDate": "2025-12-31T00:00:00",
+              "Value": 1460.378924
+            },
+            {
+              "EndDate": "2026-01-31T00:00:00",
+              "Value": 1505.304625
+            },
+            {
+              "EndDate": "2026-02-28T00:00:00",
+              "Value": 1513.292115
+            },
+            {
+              "EndDate": "2026-03-31T00:00:00",
+              "Value": 1404.751372
+            },
+            {
+              "EndDate": "2026-04-30T00:00:00",
+              "Value": 1491.324491
+            },
+            {
+              "EndDate": "2026-05-31T00:00:00",
+              "Value": 1528.243881
+            },
+            {
+              "EndDate": "2026-06-30T00:00:00",
+              "Value": 1500.224002
+            },
+            {
+              "EndDate": "2026-07-31T00:00:00",
+              "Value": 1500.522613
+            },
+            {
+              "EndDate": "2026-08-31T00:00:00",
+              "Value": 1538.612142
+            },
+            {
+              "EndDate": "2026-09-30T00:00:00",
+              "Value": 1488.80155
+            },
+            {
+              "EndDate": "2026-10-31T00:00:00",
+              "Value": 1460.21322
+            },
+            {
+              "EndDate": "2026-11-30T00:00:00",
+              "Value": 1406.805474
+            }
+          ],
+          "PeriodCalculation": "Calendar"
+        },
+        {
+          "CurrencyId": "EUR",
+          "NumberOfYears": 10,
+          "StartValue": 1000,
+          "HistoryDetails": [
+            {
+              "EndDate": "2016-12-31T00:00:00",
+              "Value": 1000
+            },
+            {
+              "EndDate": "2017-01-31T00:00:00",
+              "Value": 1002.7819
+            },
+            {
+              "EndDate": "2017-02-28T00:00:00",
+              "Value": 1019.856669
+            },
+            {
+              "EndDate": "2017-03-31T00:00:00",
+              "Value": 1025.86648
+            },
+            {
+              "EndDate": "2017-04-30T00:00:00",
+              "Value": 1030.445127
+            },
+            {
+              "EndDate": "2017-05-31T00:00:00",
+              "Value": 1033.116556
+            },
+            {
+              "EndDate": "2017-06-30T00:00:00",
+              "Value": 1023.568183
+            },
+            {
+              "EndDate": "2017-07-31T00:00:00",
+              "Value": 1023.476267
+            },
+            {
+              "EndDate": "2017-08-31T00:00:00",
+              "Value": 1018.987811
+            },
+            {
+              "EndDate": "2017-09-30T00:00:00",
+              "Value": 1033.391102
+            },
+            {
+              "EndDate": "2017-10-31T00:00:00",
+              "Value": 1048.193913
+            },
+            {
+              "EndDate": "2017-11-30T00:00:00",
+              "Value": 1042.439853
+            },
+            {
+              "EndDate": "2017-12-31T00:00:00",
+              "Value": 1045.456882
+            },
+            {
+              "EndDate": "2018-01-31T00:00:00",
+              "Value": 1058.299065
+            },
+            {
+              "EndDate": "2018-02-28T00:00:00",
+              "Value": 1038.104179
+            },
+            {
+              "EndDate": "2018-03-31T00:00:00",
+              "Value": 1017.93776
+            },
+            {
+              "EndDate": "2018-04-30T00:00:00",
+              "Value": 1033.614001
+            },
+            {
+              "EndDate": "2018-05-31T00:00:00",
+              "Value": 1041.321868
+            },
+            {
+              "EndDate": "2018-06-30T00:00:00",
+              "Value": 1030.49691
+            },
+            {
+              "EndDate": "2018-07-31T00:00:00",
+              "Value": 1041.280648
+            },
+            {
+              "EndDate": "2018-08-31T00:00:00",
+              "Value": 1037.487679
+            },
+            {
+              "EndDate": "2018-09-30T00:00:00",
+              "Value": 1035.958941
+            },
+            {
+              "EndDate": "2018-10-31T00:00:00",
+              "Value": 992.948827
+            },
+            {
+              "EndDate": "2018-11-30T00:00:00",
+              "Value": 992.870086
+            },
+            {
+              "EndDate": "2018-12-31T00:00:00",
+              "Value": 954.392101
+            },
+            {
+              "EndDate": "2019-01-31T00:00:00",
+              "Value": 990.096291
+            },
+            {
+              "EndDate": "2019-02-28T00:00:00",
+              "Value": 1006.962383
+            },
+            {
+              "EndDate": "2019-03-31T00:00:00",
+              "Value": 1015.643607
+            },
+            {
+              "EndDate": "2019-04-30T00:00:00",
+              "Value": 1034.361817
+            },
+            {
+              "EndDate": "2019-05-31T00:00:00",
+              "Value": 1006.862584
+            },
+            {
+              "EndDate": "2019-06-30T00:00:00",
+              "Value": 1027.60637
+            },
+            {
+              "EndDate": "2019-07-31T00:00:00",
+              "Value": 1039.096654
+            },
+            {
+              "EndDate": "2019-08-31T00:00:00",
+              "Value": 1030.599337
+            },
+            {
+              "EndDate": "2019-09-30T00:00:00",
+              "Value": 1040.441767
+            },
+            {
+              "EndDate": "2019-10-31T00:00:00",
+              "Value": 1042.784321
+            },
+            {
+              "EndDate": "2019-11-30T00:00:00",
+              "Value": 1058.263203
+            },
+            {
+              "EndDate": "2019-12-31T00:00:00",
+              "Value": 1068.946688
+            },
+            {
+              "EndDate": "2020-01-31T00:00:00",
+              "Value": 1068.901471
+            },
+            {
+              "EndDate": "2020-02-29T00:00:00",
+              "Value": 1032.422857
+            },
+            {
+              "EndDate": "2020-03-31T00:00:00",
+              "Value": 930.681198
+            },
+            {
+              "EndDate": "2020-04-30T00:00:00",
+              "Value": 979.951181
+            },
+            {
+              "EndDate": "2020-05-31T00:00:00",
+              "Value": 997.555318
+            },
+            {
+              "EndDate": "2020-06-30T00:00:00",
+              "Value": 1009.650178
+            },
+            {
+              "EndDate": "2020-07-31T00:00:00",
+              "Value": 1019.485584
+            },
+            {
+              "EndDate": "2020-08-31T00:00:00",
+              "Value": 1041.182786
+            },
+            {
+              "EndDate": "2020-09-30T00:00:00",
+              "Value": 1029.417525
+            },
+            {
+              "EndDate": "2020-10-31T00:00:00",
+              "Value": 1018.391022
+            },
+            {
+              "EndDate": "2020-11-30T00:00:00",
+              "Value": 1075.011118
+            },
+            {
+              "EndDate": "2020-12-31T00:00:00",
+              "Value": 1091.419551
+            },
+            {
+              "EndDate": "2021-01-31T00:00:00",
+              "Value": 1098.248017
+            },
+            {
+              "EndDate": "2021-02-28T00:00:00",
+              "Value": 1107.599159
+            },
+            {
+              "EndDate": "2021-03-31T00:00:00",
+              "Value": 1128.466328
+            },
+            {
+              "EndDate": "2021-04-30T00:00:00",
+              "Value": 1143.076468
+            },
+            {
+              "EndDate": "2021-05-31T00:00:00",
+              "Value": 1147.745021
+            },
+            {
+              "EndDate": "2021-06-30T00:00:00",
+              "Value": 1164.649813
+            },
+            {
+              "EndDate": "2021-07-31T00:00:00",
+              "Value": 1169.434195
+            },
+            {
+              "EndDate": "2021-08-31T00:00:00",
+              "Value": 1182.068762
+            },
+            {
+              "EndDate": "2021-09-30T00:00:00",
+              "Value": 1163.506618
+            },
+            {
+              "EndDate": "2021-10-31T00:00:00",
+              "Value": 1186.647136
+            },
+            {
+              "EndDate": "2021-11-30T00:00:00",
+              "Value": 1181.268539
+            },
+            {
+              "EndDate": "2021-12-31T00:00:00",
+              "Value": 1195.300473
+            },
+            {
+              "EndDate": "2022-01-31T00:00:00",
+              "Value": 1153.450852
+            },
+            {
+              "EndDate": "2022-02-28T00:00:00",
+              "Value": 1132.800622
+            },
+            {
+              "EndDate": "2022-03-31T00:00:00",
+              "Value": 1144.083656
+            },
+            {
+              "EndDate": "2022-04-30T00:00:00",
+              "Value": 1120.311885
+            },
+            {
+              "EndDate": "2022-05-31T00:00:00",
+              "Value": 1105.084046
+            },
+            {
+              "EndDate": "2022-06-30T00:00:00",
+              "Value": 1058.024153
+            },
+            {
+              "EndDate": "2022-07-31T00:00:00",
+              "Value": 1099.071892
+            },
+            {
+              "EndDate": "2022-08-31T00:00:00",
+              "Value": 1081.996272
+            },
+            {
+              "EndDate": "2022-09-30T00:00:00",
+              "Value": 1032.13269
+            },
+            {
+              "EndDate": "2022-10-31T00:00:00",
+              "Value": 1049.456728
+            },
+            {
+              "EndDate": "2022-11-30T00:00:00",
+              "Value": 1074.909202
+            },
+            {
+              "EndDate": "2022-12-31T00:00:00",
+              "Value": 1047.308758
+            },
+            {
+              "EndDate": "2023-01-31T00:00:00",
+              "Value": 1085.525369
+            },
+            {
+              "EndDate": "2023-02-28T00:00:00",
+              "Value": 1078.075625
+            },
+            {
+              "EndDate": "2023-03-31T00:00:00",
+              "Value": 1077.609142
+            },
+            {
+              "EndDate": "2023-04-30T00:00:00",
+              "Value": 1078.320903
+            },
+            {
+              "EndDate": "2023-05-31T00:00:00",
+              "Value": 1082.53304
+            },
+            {
+              "EndDate": "2023-06-30T00:00:00",
+              "Value": 1094.277874
+            },
+            {
+              "EndDate": "2023-07-31T00:00:00",
+              "Value": 1111.405183
+            },
+            {
+              "EndDate": "2023-08-31T00:00:00",
+              "Value": 1097.764574
+            },
+            {
+              "EndDate": "2023-09-30T00:00:00",
+              "Value": 1079.836761
+            },
+            {
+              "EndDate": "2023-10-31T00:00:00",
+              "Value": 1057.721164
+            },
+            {
+              "EndDate": "2023-11-30T00:00:00",
+              "Value": 1100.007375
+            },
+            {
+              "EndDate": "2023-12-31T00:00:00",
+              "Value": 1132.467823
+            },
+            {
+              "EndDate": "2024-01-31T00:00:00",
+              "Value": 1140.650922
+            },
+            {
+              "EndDate": "2024-02-29T00:00:00",
+              "Value": 1156.158414
+            },
+            {
+              "EndDate": "2024-03-31T00:00:00",
+              "Value": 1180.530349
+            },
+            {
+              "EndDate": "2024-04-30T00:00:00",
+              "Value": 1166.811878
+            },
+            {
+              "EndDate": "2024-05-31T00:00:00",
+              "Value": 1181.737619
+            },
+            {
+              "EndDate": "2024-06-30T00:00:00",
+              "Value": 1192.106185
+            },
+            {
+              "EndDate": "2024-07-31T00:00:00",
+              "Value": 1197.711825
+            },
+            {
+              "EndDate": "2024-08-31T00:00:00",
+              "Value": 1201.92837
+            },
+            {
+              "EndDate": "2024-09-30T00:00:00",
+              "Value": 1214.90535
+            },
+            {
+              "EndDate": "2024-10-31T00:00:00",
+              "Value": 1209.569364
+            },
+            {
+              "EndDate": "2024-11-30T00:00:00",
+              "Value": 1238.783247
+            },
+            {
+              "EndDate": "2024-12-31T00:00:00",
+              "Value": 1230.390614
+            },
+            {
+              "EndDate": "2025-01-31T00:00:00",
+              "Value": 1259.64352
+            },
+            {
+              "EndDate": "2025-02-28T00:00:00",
+              "Value": 1258.948071
+            },
+            {
+              "EndDate": "2025-03-31T00:00:00",
+              "Value": 1215.857929
+            },
+            {
+              "EndDate": "2025-04-30T00:00:00",
+              "Value": 1196.252828
+            },
+            {
+              "EndDate": "2025-05-31T00:00:00",
+              "Value": 1233.57783
+            },
+            {
+              "EndDate": "2025-06-30T00:00:00",
+              "Value": 1238.960794
+            },
+            {
+              "EndDate": "2025-07-31T00:00:00",
+              "Value": 1258.370849
+            },
+            {
+              "EndDate": "2025-08-31T00:00:00",
+              "Value": 1263.557476
+            },
+            {
+              "EndDate": "2025-09-30T00:00:00",
+              "Value": 1284.057812
+            },
+            {
+              "EndDate": "2025-10-31T00:00:00",
+              "Value": 1309.348229
+            },
+            {
+              "EndDate": "2025-11-30T00:00:00",
+              "Value": 1306.133387
+            },
+            {
+              "EndDate": "2025-12-31T00:00:00",
+              "Value": 1311.536077
+            },
+            {
+              "EndDate": "2026-01-31T00:00:00",
+              "Value": 1334.608488
+            },
+            {
+              "EndDate": "2026-02-28T00:00:00",
+              "Value": 1351.873651
+            },
+            {
+              "EndDate": "2026-03-31T00:00:00",
+              "Value": 1285.93669
+            },
+            {
+              "EndDate": "2026-04-30T00:00:00",
+              "Value": 1340.932087
+            },
+            {
+              "EndDate": "2026-05-31T00:00:00",
+              "Value": 1381.301384
+            },
+            {
+              "EndDate": "2026-06-30T00:00:00",
+              "Value": 1384.030973
+            },
+            {
+              "EndDate": "2026-07-31T00:00:00",
+              "Value": 1375.585893
+            },
+            {
+              "EndDate": "2026-08-31T00:00:00",
+              "Value": 1397.082999
+            },
+            {
+              "EndDate": "2026-09-30T00:00:00",
+              "Value": 1382.506813
+            },
+            {
+              "EndDate": "2026-10-31T00:00:00",
+              "Value": 1379.708896
+            },
+            {
+              "EndDate": "2026-11-30T00:00:00",
+              "Value": 1364.071137
+            }
+          ],
+          "PeriodCalculation": "Calendar"
+        }
+      ],
+      "Portfolios": [
+        {
+          "Date": "2026-11-30T00:00:00",
+          "SuppressionExpiration": "2026-11-30T00:00:00",
+          "ReleaseStatisticsDate": "2026-11-30T00:00:00",
+          "ReleaseTopHoldingDate": "2026-11-30T00:00:00",
+          "TopNcount": 0,
+          "CurrencyId": "EUR",
+          "Statistics": None,
+          "Holdings": None,
+          "Id": 516448,
+          "TotalMarketValues": [],
+          "AssetAllocations": [],
+          "AssetAllocationBreakdown": [],
+          "SpecialBreakdown": [],
+          "RegionalExposure": [],
+          "MarketCapitalBreakdown": [],
+          "StyleBoxBreakdown": [],
+          "GlobalStockSectorBreakdown": [],
+          "IndustryGroupBreakdown": [],
+          "CashBreakdown": [],
+          "GlobalBondSectorBreakdownLevel1": [],
+          "GlobalBondSectorBreakdownLevel2": [],
+          "GlobalBondSectorBreakdownLevel3": [],
+          "MaturityRange": [],
+          "CouponRange": [],
+          "CreditQualityBreakdown": [],
+          "CountryExposure": [],
+          "EquityStatistics": {
+            "StyleBox": 2,
+            "StyleScore": 146.37026,
+            "SizeScore": 282.59259,
+            "ProspectiveEarningsYield": 14.01164,
+            "ProspectiveBookValueYield": 2.72594,
+            "ProspectiveRevenueYield": 1.66025,
+            "ProspectiveCashFlowYield": 8.9,
+            "ProspectiveDividendYield": 2.04627,
+            "Forecasted5YearEarningsGrowth": 16.56355,
+            "ForecastedEarningsGrowth": 12.17942,
+            "ForecastedBookValueGrowth": None,
+            "ForecastedRevenueGrowth": None,
+            "ForecastedCashFlowGrowth": None,
+            "MarketCapital": None,
+            "DTC": None,
+            "ROA": None,
+            "ROE": None,
+            "NetMargin": None,
+            "EarningsYield": None,
+            "BookValueYield": None,
+            "RevenueYield": None,
+            "CashFlowYield": None,
+            "Past3YearEarningsGrowth": None,
+            "EconomicMoatScore": None,
+            "FreeCashFlowYield": None,
+            "ROIC": None,
+            "FinancialHealthGrade": None,
+            "ProfitabilityGrade": None,
+            "GrowthGrade": None,
+            "CashReturn": None
+          },
+          "BondStatistics": None,
+          "PortfolioHoldings": [],
+          "HoldingAggregates": []
+        },
+        {
+          "Date": "2026-11-30T00:00:00",
+          "SuppressionExpiration": "2026-11-30T00:00:00",
+          "ReleaseStatisticsDate": "2026-11-30T00:00:00",
+          "ReleaseTopHoldingDate": "2026-11-30T00:00:00",
+          "TopNcount": 0,
+          "CurrencyId": "EUR",
+          "Statistics": "Latest",
+          "Holdings": "Unsuppressed",
+          "Id": 516448,
+          "TotalMarketValues": [
+            {
+              "Value": 825092499,
+              "CurrencyId": "EUR",
+              "SalePosition": "N"
+            },
+            {
+              "Value": 1000000000,
+              "CurrencyId": "EUR",
+              "SalePosition": "L"
+            },
+            {
+              "Value": 174907501,
+              "CurrencyId": "EUR",
+              "SalePosition": "S"
+            },
+            {
+              "Value": 825092499,
+              "CurrencyId": "EUR",
+              "SalePosition": "N"
+            }
+          ],
+          "AssetAllocations": [
+            {
+              "Type": "MorningStarDefault",
+              "SalePosition": "N",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 56.17754,
+                  "Type": "1"
+                },
+                {
+                  "Value": 27.13995,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.0367,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.15603,
+                  "Type": "6"
+                },
+                {
+                  "Value": 8.01637,
+                  "Type": "7"
+                },
+                {
+                  "Value": 8.47343,
+                  "Type": "8"
+                },
+                {
+                  "Value": -0.00002,
+                  "Type": "99"
+                }
+              ]
+            },
+            {
+              "Type": "MorningStarDefault",
+              "SalePosition": "S",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 2.80638,
+                  "Type": "1"
+                },
+                {
+                  "Value": 5.10741,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.00001,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                },
+                {
+                  "Value": 19.19603,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.82153,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0,
+                  "Type": "99"
+                }
+              ]
+            },
+            {
+              "Type": "MorningStarDefault",
+              "SalePosition": "L",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 58.98392,
+                  "Type": "1"
+                },
+                {
+                  "Value": 32.24736,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.03671,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.15603,
+                  "Type": "6"
+                },
+                {
+                  "Value": 27.2124,
+                  "Type": "7"
+                },
+                {
+                  "Value": 9.29496,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0,
+                  "Type": "99"
+                }
+              ]
+            },
+            {
+              "Type": "MorningStarDefault",
+              "SalePosition": "N",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 56.17754,
+                  "Type": "1"
+                },
+                {
+                  "Value": 27.13995,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.0367,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.15603,
+                  "Type": "6"
+                },
+                {
+                  "Value": 8.01637,
+                  "Type": "7"
+                },
+                {
+                  "Value": 8.47343,
+                  "Type": "8"
+                },
+                {
+                  "Value": -0.00002,
+                  "Type": "99"
+                }
+              ]
+            },
+            {
+              "Type": "MorningstarUK6",
+              "SalePosition": "N",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 16.70567,
+                  "Type": "1"
+                },
+                {
+                  "Value": 29.04991,
+                  "Type": "2"
+                },
+                {
+                  "Value": 10.42196,
+                  "Type": "3"
+                },
+                {
+                  "Value": 27.13995,
+                  "Type": "4"
+                },
+                {
+                  "Value": 8.01637,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                },
+                {
+                  "Value": 8.66616,
+                  "Type": "7"
+                },
+                {
+                  "Value": -0.00002,
+                  "Type": "99"
+                }
+              ]
+            },
+            {
+              "Type": "MorningstarUK6",
+              "SalePosition": "L",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 16.70567,
+                  "Type": "1"
+                },
+                {
+                  "Value": 29.04991,
+                  "Type": "2"
+                },
+                {
+                  "Value": 13.22834,
+                  "Type": "3"
+                },
+                {
+                  "Value": 32.24736,
+                  "Type": "4"
+                },
+                {
+                  "Value": 27.2124,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                },
+                {
+                  "Value": 9.4877,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0,
+                  "Type": "99"
+                }
+              ]
+            },
+            {
+              "Type": "MorningstarUK6",
+              "SalePosition": "S",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 0,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0,
+                  "Type": "2"
+                },
+                {
+                  "Value": 2.80638,
+                  "Type": "3"
+                },
+                {
+                  "Value": 5.10741,
+                  "Type": "4"
+                },
+                {
+                  "Value": 19.19603,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.82154,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0,
+                  "Type": "99"
+                }
+              ]
+            },
+            {
+              "Type": "MorningstarEUR3",
+              "SalePosition": "N",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 56.17754,
+                  "Type": "1"
+                },
+                {
+                  "Value": 27.13995,
+                  "Type": "2"
+                },
+                {
+                  "Value": 8.01637,
+                  "Type": "3"
+                },
+                {
+                  "Value": 8.66616,
+                  "Type": "4"
+                },
+                {
+                  "Value": -0.00002,
+                  "Type": "99"
+                }
+              ]
+            },
+            {
+              "Type": "MorningstarEUR3",
+              "SalePosition": "L",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 58.98392,
+                  "Type": "1"
+                },
+                {
+                  "Value": 32.24736,
+                  "Type": "2"
+                },
+                {
+                  "Value": 27.2124,
+                  "Type": "3"
+                },
+                {
+                  "Value": 9.4877,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "99"
+                }
+              ]
+            },
+            {
+              "Type": "MorningstarEUR3",
+              "SalePosition": "S",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 2.80638,
+                  "Type": "1"
+                },
+                {
+                  "Value": 5.10741,
+                  "Type": "2"
+                },
+                {
+                  "Value": 19.19603,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.82154,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "99"
+                }
+              ]
+            }
+          ],
+          "AssetAllocationBreakdown": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 0.30382,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0.27012,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.08611,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.38019,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0.02607,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.06293,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.03249,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.08416,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.01175,
+                  "Type": "9"
+                },
+                {
+                  "Value": 0.00413,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.00303,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0.00497,
+                  "Type": "12"
+                },
+                {
+                  "Value": -0.01147,
+                  "Type": "13"
+                },
+                {
+                  "Value": 0.00115,
+                  "Type": "19"
+                },
+                {
+                  "Value": 0.00059,
+                  "Type": "22"
+                },
+                {
+                  "Value": 0.00043,
+                  "Type": "23"
+                },
+                {
+                  "Value": 0.00046,
+                  "Type": "24"
+                },
+                {
+                  "Value": 28.54041,
+                  "Type": "27"
+                },
+                {
+                  "Value": 16.56778,
+                  "Type": "28"
+                },
+                {
+                  "Value": 2.58125,
+                  "Type": "29"
+                },
+                {
+                  "Value": 0.41935,
+                  "Type": "30"
+                },
+                {
+                  "Value": 4.16607,
+                  "Type": "31"
+                },
+                {
+                  "Value": 0.80107,
+                  "Type": "32"
+                },
+                {
+                  "Value": 1.80802,
+                  "Type": "33"
+                },
+                {
+                  "Value": 0.12235,
+                  "Type": "34"
+                },
+                {
+                  "Value": 0.00484,
+                  "Type": "35"
+                },
+                {
+                  "Value": 0.05157,
+                  "Type": "36"
+                },
+                {
+                  "Value": 0.17349,
+                  "Type": "37"
+                },
+                {
+                  "Value": 0.03182,
+                  "Type": "38"
+                },
+                {
+                  "Value": 0.00852,
+                  "Type": "39"
+                },
+                {
+                  "Value": 0.00472,
+                  "Type": "40"
+                },
+                {
+                  "Value": 0.0035,
+                  "Type": "41"
+                },
+                {
+                  "Value": 0.01128,
+                  "Type": "42"
+                },
+                {
+                  "Value": 0.07215,
+                  "Type": "43"
+                },
+                {
+                  "Value": 6.13251,
+                  "Type": "44"
+                },
+                {
+                  "Value": 16.17457,
+                  "Type": "45"
+                },
+                {
+                  "Value": 0.42524,
+                  "Type": "46"
+                },
+                {
+                  "Value": 0.44896,
+                  "Type": "47"
+                },
+                {
+                  "Value": 0.39016,
+                  "Type": "48"
+                },
+                {
+                  "Value": 2.07476,
+                  "Type": "49"
+                },
+                {
+                  "Value": 1.00951,
+                  "Type": "50"
+                },
+                {
+                  "Value": 1.19122,
+                  "Type": "52"
+                },
+                {
+                  "Value": 0.0367,
+                  "Type": "54"
+                },
+                {
+                  "Value": 0.15603,
+                  "Type": "55"
+                },
+                {
+                  "Value": 8.01637,
+                  "Type": "56"
+                },
+                {
+                  "Value": 7.31485,
+                  "Type": "57"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 0.238386,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0.213122,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.069092,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.298707,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0.020839,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.049253,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.025428,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.066051,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.009224,
+                  "Type": "9"
+                },
+                {
+                  "Value": 0.003267,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.0024,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0.00408,
+                  "Type": "12"
+                },
+                {
+                  "Value": 0.000891,
+                  "Type": "13"
+                },
+                {
+                  "Value": 0.000899,
+                  "Type": "19"
+                },
+                {
+                  "Value": 0.000461,
+                  "Type": "22"
+                },
+                {
+                  "Value": 0.000336,
+                  "Type": "23"
+                },
+                {
+                  "Value": 0.00036,
+                  "Type": "24"
+                },
+                {
+                  "Value": 22.707419,
+                  "Type": "27"
+                },
+                {
+                  "Value": 13.058299,
+                  "Type": "28"
+                },
+                {
+                  "Value": 2.037507,
+                  "Type": "29"
+                },
+                {
+                  "Value": 0.339979,
+                  "Type": "30"
+                },
+                {
+                  "Value": 3.290851,
+                  "Type": "31"
+                },
+                {
+                  "Value": 0.630596,
+                  "Type": "32"
+                },
+                {
+                  "Value": 3.012514,
+                  "Type": "33"
+                },
+                {
+                  "Value": 0.095637,
+                  "Type": "34"
+                },
+                {
+                  "Value": 0.003783,
+                  "Type": "35"
+                },
+                {
+                  "Value": 0.040311,
+                  "Type": "36"
+                },
+                {
+                  "Value": 0.135612,
+                  "Type": "37"
+                },
+                {
+                  "Value": 0.024873,
+                  "Type": "38"
+                },
+                {
+                  "Value": 0.00666,
+                  "Type": "39"
+                },
+                {
+                  "Value": 0.003689,
+                  "Type": "40"
+                },
+                {
+                  "Value": 0.002736,
+                  "Type": "41"
+                },
+                {
+                  "Value": 0.008817,
+                  "Type": "42"
+                },
+                {
+                  "Value": 0.056757,
+                  "Type": "43"
+                },
+                {
+                  "Value": 5.590865,
+                  "Type": "44"
+                },
+                {
+                  "Value": 13.849544,
+                  "Type": "45"
+                },
+                {
+                  "Value": 0.3674,
+                  "Type": "46"
+                },
+                {
+                  "Value": 0.412245,
+                  "Type": "47"
+                },
+                {
+                  "Value": 0.31921,
+                  "Type": "48"
+                },
+                {
+                  "Value": 1.712903,
+                  "Type": "49"
+                },
+                {
+                  "Value": 2.575717,
+                  "Type": "50"
+                },
+                {
+                  "Value": 0.932062,
+                  "Type": "52"
+                },
+                {
+                  "Value": 0.028695,
+                  "Type": "54"
+                },
+                {
+                  "Value": 0.121964,
+                  "Type": "55"
+                },
+                {
+                  "Value": 21.271094,
+                  "Type": "56"
+                },
+                {
+                  "Value": 6.359465,
+                  "Type": "57"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 72.06864,
+              "BreakdownValues": [
+                {
+                  "Value": 0.004117,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0.009058,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.008163,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.006981,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0.002112,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.000286,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.000143,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.001217,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.000179,
+                  "Type": "9"
+                },
+                {
+                  "Value": 0.000179,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.000143,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0.000895,
+                  "Type": "12"
+                },
+                {
+                  "Value": 0.045146,
+                  "Type": "13"
+                },
+                {
+                  "Value": 0,
+                  "Type": "19"
+                },
+                {
+                  "Value": 0,
+                  "Type": "22"
+                },
+                {
+                  "Value": 0,
+                  "Type": "23"
+                },
+                {
+                  "Value": 0,
+                  "Type": "24"
+                },
+                {
+                  "Value": 1.824115,
+                  "Type": "27"
+                },
+                {
+                  "Value": 0.493639,
+                  "Type": "28"
+                },
+                {
+                  "Value": 0.090794,
+                  "Type": "29"
+                },
+                {
+                  "Value": 0.055815,
+                  "Type": "30"
+                },
+                {
+                  "Value": 0.157386,
+                  "Type": "31"
+                },
+                {
+                  "Value": 0.020264,
+                  "Type": "32"
+                },
+                {
+                  "Value": 7.324849,
+                  "Type": "33"
+                },
+                {
+                  "Value": 0,
+                  "Type": "34"
+                },
+                {
+                  "Value": 0,
+                  "Type": "35"
+                },
+                {
+                  "Value": 0,
+                  "Type": "36"
+                },
+                {
+                  "Value": 0,
+                  "Type": "37"
+                },
+                {
+                  "Value": 0,
+                  "Type": "38"
+                },
+                {
+                  "Value": 0,
+                  "Type": "39"
+                },
+                {
+                  "Value": 0,
+                  "Type": "40"
+                },
+                {
+                  "Value": 0,
+                  "Type": "41"
+                },
+                {
+                  "Value": 0,
+                  "Type": "42"
+                },
+                {
+                  "Value": 0.001647,
+                  "Type": "43"
+                },
+                {
+                  "Value": 3.651666,
+                  "Type": "44"
+                },
+                {
+                  "Value": 5.525474,
+                  "Type": "45"
+                },
+                {
+                  "Value": 0.160322,
+                  "Type": "46"
+                },
+                {
+                  "Value": 0.280795,
+                  "Type": "47"
+                },
+                {
+                  "Value": 0.065196,
+                  "Type": "48"
+                },
+                {
+                  "Value": 0.41738,
+                  "Type": "49"
+                },
+                {
+                  "Value": 8.18306,
+                  "Type": "50"
+                },
+                {
+                  "Value": 0.004225,
+                  "Type": "52"
+                },
+                {
+                  "Value": 0.000036,
+                  "Type": "54"
+                },
+                {
+                  "Value": 0,
+                  "Type": "55"
+                },
+                {
+                  "Value": 68.725726,
+                  "Type": "56"
+                },
+                {
+                  "Value": 2.93899,
+                  "Type": "57"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 1.08853,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0.40467,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.24947,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.55742,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0.10423,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.03693,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.17718,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.09593,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.02607,
+                  "Type": "9"
+                },
+                {
+                  "Value": 0.02537,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.00836,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0.02377,
+                  "Type": "12"
+                },
+                {
+                  "Value": 11.592745,
+                  "Type": "13"
+                },
+                {
+                  "Value": 1.955239,
+                  "Type": "14"
+                },
+                {
+                  "Value": 0.29039,
+                  "Type": "15"
+                },
+                {
+                  "Value": 29.883628,
+                  "Type": "16"
+                },
+                {
+                  "Value": 2.581249,
+                  "Type": "17"
+                },
+                {
+                  "Value": 4.584848,
+                  "Type": "18"
+                },
+                {
+                  "Value": 0.71257,
+                  "Type": "19"
+                },
+                {
+                  "Value": 1.746289,
+                  "Type": "20"
+                },
+                {
+                  "Value": 0.03401,
+                  "Type": "21"
+                },
+                {
+                  "Value": 0.14928,
+                  "Type": "22"
+                },
+                {
+                  "Value": 0.26087,
+                  "Type": "23"
+                },
+                {
+                  "Value": 0.25006,
+                  "Type": "24"
+                },
+                {
+                  "Value": 0.02724,
+                  "Type": "25"
+                },
+                {
+                  "Value": 15.457294,
+                  "Type": "26"
+                },
+                {
+                  "Value": 6.562237,
+                  "Type": "27"
+                },
+                {
+                  "Value": 0.42524,
+                  "Type": "28"
+                },
+                {
+                  "Value": 0.82131,
+                  "Type": "29"
+                },
+                {
+                  "Value": 1.412399,
+                  "Type": "30"
+                },
+                {
+                  "Value": 1.254859,
+                  "Type": "31"
+                },
+                {
+                  "Value": 1.19122,
+                  "Type": "33"
+                },
+                {
+                  "Value": 0.0367,
+                  "Type": "35"
+                },
+                {
+                  "Value": 0.15603,
+                  "Type": "36"
+                },
+                {
+                  "Value": 8.016367,
+                  "Type": "37"
+                },
+                {
+                  "Value": 7.314847,
+                  "Type": "38"
+                },
+                {
+                  "Value": 0.48515,
+                  "Type": "39"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 0.853434,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0.316506,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.196449,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.437266,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0.081661,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.029289,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.138715,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.075173,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.020433,
+                  "Type": "9"
+                },
+                {
+                  "Value": 0.019854,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.006535,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0.018705,
+                  "Type": "12"
+                },
+                {
+                  "Value": 9.080936,
+                  "Type": "13"
+                },
+                {
+                  "Value": 1.53247,
+                  "Type": "14"
+                },
+                {
+                  "Value": 0.227309,
+                  "Type": "15"
+                },
+                {
+                  "Value": 23.657636,
+                  "Type": "16"
+                },
+                {
+                  "Value": 2.037506,
+                  "Type": "17"
+                },
+                {
+                  "Value": 3.626076,
+                  "Type": "18"
+                },
+                {
+                  "Value": 0.560933,
+                  "Type": "19"
+                },
+                {
+                  "Value": 3.163085,
+                  "Type": "20"
+                },
+                {
+                  "Value": 0.026585,
+                  "Type": "21"
+                },
+                {
+                  "Value": 0.116688,
+                  "Type": "22"
+                },
+                {
+                  "Value": 0.203914,
+                  "Type": "23"
+                },
+                {
+                  "Value": 0.195464,
+                  "Type": "24"
+                },
+                {
+                  "Value": 0.021293,
+                  "Type": "25"
+                },
+                {
+                  "Value": 13.135475,
+                  "Type": "26"
+                },
+                {
+                  "Value": 5.941566,
+                  "Type": "27"
+                },
+                {
+                  "Value": 0.3674,
+                  "Type": "28"
+                },
+                {
+                  "Value": 0.717541,
+                  "Type": "29"
+                },
+                {
+                  "Value": 1.175012,
+                  "Type": "30"
+                },
+                {
+                  "Value": 2.926599,
+                  "Type": "31"
+                },
+                {
+                  "Value": 0.932062,
+                  "Type": "33"
+                },
+                {
+                  "Value": 0.028695,
+                  "Type": "35"
+                },
+                {
+                  "Value": 0.121964,
+                  "Type": "36"
+                },
+                {
+                  "Value": 21.271084,
+                  "Type": "37"
+                },
+                {
+                  "Value": 6.359462,
+                  "Type": "38"
+                },
+                {
+                  "Value": 0.379227,
+                  "Type": "39"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 72.06862,
+              "BreakdownValues": [
+                {
+                  "Value": 0.011743,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0.000859,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.006623,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0.007089,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0.000859,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.001933,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.001002,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.000859,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.000251,
+                  "Type": "9"
+                },
+                {
+                  "Value": 0.000107,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0.000573,
+                  "Type": "12"
+                },
+                {
+                  "Value": 0.088145,
+                  "Type": "13"
+                },
+                {
+                  "Value": 0.018868,
+                  "Type": "14"
+                },
+                {
+                  "Value": 0.001468,
+                  "Type": "15"
+                },
+                {
+                  "Value": 1.367315,
+                  "Type": "16"
+                },
+                {
+                  "Value": 0.090794,
+                  "Type": "17"
+                },
+                {
+                  "Value": 0.193474,
+                  "Type": "18"
+                },
+                {
+                  "Value": 0.018044,
+                  "Type": "19"
+                },
+                {
+                  "Value": 8.235504,
+                  "Type": "20"
+                },
+                {
+                  "Value": 0,
+                  "Type": "21"
+                },
+                {
+                  "Value": 0,
+                  "Type": "22"
+                },
+                {
+                  "Value": 0,
+                  "Type": "23"
+                },
+                {
+                  "Value": 0,
+                  "Type": "24"
+                },
+                {
+                  "Value": 0,
+                  "Type": "25"
+                },
+                {
+                  "Value": 4.822891,
+                  "Type": "26"
+                },
+                {
+                  "Value": 3.719437,
+                  "Type": "27"
+                },
+                {
+                  "Value": 0.160321,
+                  "Type": "28"
+                },
+                {
+                  "Value": 0.346027,
+                  "Type": "29"
+                },
+                {
+                  "Value": 0.325118,
+                  "Type": "30"
+                },
+                {
+                  "Value": 8.911769,
+                  "Type": "31"
+                },
+                {
+                  "Value": 0.004225,
+                  "Type": "33"
+                },
+                {
+                  "Value": 0.000036,
+                  "Type": "35"
+                },
+                {
+                  "Value": 0,
+                  "Type": "36"
+                },
+                {
+                  "Value": 68.725677,
+                  "Type": "37"
+                },
+                {
+                  "Value": 2.938988,
+                  "Type": "38"
+                },
+                {
+                  "Value": 0,
+                  "Type": "39"
+                }
+              ]
+            }
+          ],
+          "SpecialBreakdown": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 94.16375,
+              "BreakdownValues": [
+                {
+                  "Value": 49.205397,
+                  "Type": "1"
+                },
+                {
+                  "Value": 78.032641,
+                  "Type": "2"
+                },
+                {
+                  "Value": 20.847291,
+                  "Type": "3"
+                },
+                {
+                  "Value": -48.085329,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 88.5024,
+              "BreakdownValues": [
+                {
+                  "Value": 46.245651,
+                  "Type": "1"
+                },
+                {
+                  "Value": 43.158746,
+                  "Type": "2"
+                },
+                {
+                  "Value": 10.595603,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 94.33865,
+              "BreakdownValues": [
+                {
+                  "Value": 43.194468,
+                  "Type": "1"
+                },
+                {
+                  "Value": 7.207468,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.027202,
+                  "Type": "3"
+                },
+                {
+                  "Value": 49.570862,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                }
+              ]
+            }
+          ],
+          "RegionalExposure": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 44.90321,
+              "BreakdownValues": [
+                {
+                  "Value": 52.725231,
+                  "Type": "1"
+                },
+                {
+                  "Value": 2.328448,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.839396,
+                  "Type": "3"
+                },
+                {
+                  "Value": 5.09841,
+                  "Type": "4"
+                },
+                {
+                  "Value": 19.07652,
+                  "Type": "5"
+                },
+                {
+                  "Value": 6.145657,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.161389,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.165364,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.298057,
+                  "Type": "9"
+                },
+                {
+                  "Value": 4.730965,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.789411,
+                  "Type": "11"
+                },
+                {
+                  "Value": 4.734886,
+                  "Type": "12"
+                },
+                {
+                  "Value": 2.906267,
+                  "Type": "13"
+                },
+                {
+                  "Value": 4.192222,
+                  "Type": "14"
+                },
+                {
+                  "Value": 95.807796,
+                  "Type": "15"
+                },
+                {
+                  "Value": 0,
+                  "Type": "16"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 44.90321,
+              "BreakdownValues": [
+                {
+                  "Value": 52.725231,
+                  "Type": "1"
+                },
+                {
+                  "Value": 2.328448,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.839396,
+                  "Type": "3"
+                },
+                {
+                  "Value": 5.09841,
+                  "Type": "4"
+                },
+                {
+                  "Value": 19.07652,
+                  "Type": "5"
+                },
+                {
+                  "Value": 6.145657,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.161389,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.165364,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.298057,
+                  "Type": "9"
+                },
+                {
+                  "Value": 4.730965,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.789411,
+                  "Type": "11"
+                },
+                {
+                  "Value": 4.734886,
+                  "Type": "12"
+                },
+                {
+                  "Value": 2.906267,
+                  "Type": "13"
+                },
+                {
+                  "Value": 4.192222,
+                  "Type": "14"
+                },
+                {
+                  "Value": 95.807796,
+                  "Type": "15"
+                },
+                {
+                  "Value": 0,
+                  "Type": "16"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 100,
+              "BreakdownValues": [
+                {
+                  "Value": 0,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0,
+                  "Type": "9"
+                },
+                {
+                  "Value": 0,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0,
+                  "Type": "12"
+                },
+                {
+                  "Value": 0,
+                  "Type": "13"
+                },
+                {
+                  "Value": 0,
+                  "Type": "14"
+                },
+                {
+                  "Value": 0,
+                  "Type": "15"
+                },
+                {
+                  "Value": 0,
+                  "Type": "16"
+                }
+              ]
+            }
+          ],
+          "MarketCapitalBreakdown": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 45.1787,
+              "BreakdownValues": [
+                {
+                  "Value": 49.140827,
+                  "Type": "1"
+                },
+                {
+                  "Value": 27.845381,
+                  "Type": "2"
+                },
+                {
+                  "Value": 18.340225,
+                  "Type": "3"
+                },
+                {
+                  "Value": 3.827618,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0.845949,
+                  "Type": "5"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 45.1787,
+              "BreakdownValues": [
+                {
+                  "Value": 49.140827,
+                  "Type": "1"
+                },
+                {
+                  "Value": 27.845381,
+                  "Type": "2"
+                },
+                {
+                  "Value": 18.340225,
+                  "Type": "3"
+                },
+                {
+                  "Value": 3.827618,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0.845949,
+                  "Type": "5"
+                }
+              ]
+            }
+          ],
+          "StyleBoxBreakdown": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 45.17871,
+              "BreakdownValues": [
+                {
+                  "Value": 22.766009,
+                  "Type": "1"
+                },
+                {
+                  "Value": 33.091213,
+                  "Type": "2"
+                },
+                {
+                  "Value": 21.128999,
+                  "Type": "3"
+                },
+                {
+                  "Value": 5.896742,
+                  "Type": "4"
+                },
+                {
+                  "Value": 7.756676,
+                  "Type": "5"
+                },
+                {
+                  "Value": 4.686665,
+                  "Type": "6"
+                },
+                {
+                  "Value": 1.667728,
+                  "Type": "7"
+                },
+                {
+                  "Value": 1.981019,
+                  "Type": "8"
+                },
+                {
+                  "Value": 1.024949,
+                  "Type": "9"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 45.17871,
+              "BreakdownValues": [
+                {
+                  "Value": 22.766009,
+                  "Type": "1"
+                },
+                {
+                  "Value": 33.091213,
+                  "Type": "2"
+                },
+                {
+                  "Value": 21.128999,
+                  "Type": "3"
+                },
+                {
+                  "Value": 5.896742,
+                  "Type": "4"
+                },
+                {
+                  "Value": 7.756676,
+                  "Type": "5"
+                },
+                {
+                  "Value": 4.686665,
+                  "Type": "6"
+                },
+                {
+                  "Value": 1.667728,
+                  "Type": "7"
+                },
+                {
+                  "Value": 1.981019,
+                  "Type": "8"
+                },
+                {
+                  "Value": 1.024949,
+                  "Type": "9"
+                }
+              ]
+            }
+          ],
+          "GlobalStockSectorBreakdown": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 45.09063,
+              "BreakdownValues": [
+                {
+                  "Value": 4.214235,
+                  "Type": "101"
+                },
+                {
+                  "Value": 8.82374,
+                  "Type": "102"
+                },
+                {
+                  "Value": 17.230848,
+                  "Type": "103"
+                },
+                {
+                  "Value": 1.758552,
+                  "Type": "104"
+                },
+                {
+                  "Value": 5.225939,
+                  "Type": "205"
+                },
+                {
+                  "Value": 11.081223,
+                  "Type": "206"
+                },
+                {
+                  "Value": 2.54982,
+                  "Type": "207"
+                },
+                {
+                  "Value": 6.568405,
+                  "Type": "308"
+                },
+                {
+                  "Value": 3.46928,
+                  "Type": "309"
+                },
+                {
+                  "Value": 12.324326,
+                  "Type": "310"
+                },
+                {
+                  "Value": 26.753631,
+                  "Type": "311"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 45.09063,
+              "BreakdownValues": [
+                {
+                  "Value": 4.214235,
+                  "Type": "101"
+                },
+                {
+                  "Value": 8.82374,
+                  "Type": "102"
+                },
+                {
+                  "Value": 17.230848,
+                  "Type": "103"
+                },
+                {
+                  "Value": 1.758552,
+                  "Type": "104"
+                },
+                {
+                  "Value": 5.225939,
+                  "Type": "205"
+                },
+                {
+                  "Value": 11.081223,
+                  "Type": "206"
+                },
+                {
+                  "Value": 2.54982,
+                  "Type": "207"
+                },
+                {
+                  "Value": 6.568405,
+                  "Type": "308"
+                },
+                {
+                  "Value": 3.46928,
+                  "Type": "309"
+                },
+                {
+                  "Value": 12.324326,
+                  "Type": "310"
+                },
+                {
+                  "Value": 26.753631,
+                  "Type": "311"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 100,
+              "BreakdownValues": [
+                {
+                  "Value": 0,
+                  "Type": "101"
+                },
+                {
+                  "Value": 0,
+                  "Type": "102"
+                },
+                {
+                  "Value": 0,
+                  "Type": "103"
+                },
+                {
+                  "Value": 0,
+                  "Type": "104"
+                },
+                {
+                  "Value": 0,
+                  "Type": "205"
+                },
+                {
+                  "Value": 0,
+                  "Type": "206"
+                },
+                {
+                  "Value": 0,
+                  "Type": "207"
+                },
+                {
+                  "Value": 0,
+                  "Type": "308"
+                },
+                {
+                  "Value": 0,
+                  "Type": "309"
+                },
+                {
+                  "Value": 0,
+                  "Type": "310"
+                },
+                {
+                  "Value": 0,
+                  "Type": "311"
+                }
+              ]
+            }
+          ],
+          "IndustryGroupBreakdown": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 45.09065,
+              "BreakdownValues": [
+                {
+                  "Value": 0.073266,
+                  "Type": "10110"
+                },
+                {
+                  "Value": 0.171264,
+                  "Type": "10120"
+                },
+                {
+                  "Value": 1.859483,
+                  "Type": "10130"
+                },
+                {
+                  "Value": 0.036405,
+                  "Type": "10140"
+                },
+                {
+                  "Value": 1.927595,
+                  "Type": "10150"
+                },
+                {
+                  "Value": 0.146205,
+                  "Type": "10160"
+                },
+                {
+                  "Value": 1.779387,
+                  "Type": "10200"
+                },
+                {
+                  "Value": 0.060281,
+                  "Type": "10220"
+                },
+                {
+                  "Value": 0.111839,
+                  "Type": "10230"
+                },
+                {
+                  "Value": 0.891925,
+                  "Type": "10240"
+                },
+                {
+                  "Value": 0.079313,
+                  "Type": "10250"
+                },
+                {
+                  "Value": 0.044783,
+                  "Type": "10260"
+                },
+                {
+                  "Value": 0.317141,
+                  "Type": "10270"
+                },
+                {
+                  "Value": 4.592059,
+                  "Type": "10280"
+                },
+                {
+                  "Value": 0.947015,
+                  "Type": "10290"
+                },
+                {
+                  "Value": 0.893564,
+                  "Type": "10310"
+                },
+                {
+                  "Value": 9.551142,
+                  "Type": "10320"
+                },
+                {
+                  "Value": 1.406409,
+                  "Type": "10330"
+                },
+                {
+                  "Value": 2.930503,
+                  "Type": "10340"
+                },
+                {
+                  "Value": 0.598095,
+                  "Type": "10350"
+                },
+                {
+                  "Value": 1.851142,
+                  "Type": "10360"
+                },
+                {
+                  "Value": 0.519857,
+                  "Type": "10410"
+                },
+                {
+                  "Value": 1.238714,
+                  "Type": "10420"
+                },
+                {
+                  "Value": 0.762803,
+                  "Type": "20510"
+                },
+                {
+                  "Value": 0.699171,
+                  "Type": "20520"
+                },
+                {
+                  "Value": 2.557051,
+                  "Type": "20525"
+                },
+                {
+                  "Value": 0.015753,
+                  "Type": "20540"
+                },
+                {
+                  "Value": 1.048219,
+                  "Type": "20550"
+                },
+                {
+                  "Value": 0.142945,
+                  "Type": "20560"
+                },
+                {
+                  "Value": 0.727016,
+                  "Type": "20610"
+                },
+                {
+                  "Value": 5.223318,
+                  "Type": "20620"
+                },
+                {
+                  "Value": 0.25125,
+                  "Type": "20630"
+                },
+                {
+                  "Value": 0.53011,
+                  "Type": "20645"
+                },
+                {
+                  "Value": 2.799742,
+                  "Type": "20650"
+                },
+                {
+                  "Value": 1.411763,
+                  "Type": "20660"
+                },
+                {
+                  "Value": 0.137991,
+                  "Type": "20670"
+                },
+                {
+                  "Value": 0.241853,
+                  "Type": "20710"
+                },
+                {
+                  "Value": 2.307968,
+                  "Type": "20720"
+                },
+                {
+                  "Value": 1.218135,
+                  "Type": "30810"
+                },
+                {
+                  "Value": 0.855373,
+                  "Type": "30820"
+                },
+                {
+                  "Value": 4.494899,
+                  "Type": "30830"
+                },
+                {
+                  "Value": 3.354693,
+                  "Type": "30910"
+                },
+                {
+                  "Value": 0.114589,
+                  "Type": "30920"
+                },
+                {
+                  "Value": 1.59787,
+                  "Type": "31010"
+                },
+                {
+                  "Value": 1.188869,
+                  "Type": "31020"
+                },
+                {
+                  "Value": 0.610078,
+                  "Type": "31030"
+                },
+                {
+                  "Value": 1.306954,
+                  "Type": "31040"
+                },
+                {
+                  "Value": 0.68156,
+                  "Type": "31050"
+                },
+                {
+                  "Value": 0.281282,
+                  "Type": "31060"
+                },
+                {
+                  "Value": 5.457395,
+                  "Type": "31070"
+                },
+                {
+                  "Value": 1.070036,
+                  "Type": "31080"
+                },
+                {
+                  "Value": 0.130287,
+                  "Type": "31090"
+                },
+                {
+                  "Value": 11.322953,
+                  "Type": "31110"
+                },
+                {
+                  "Value": 4.892318,
+                  "Type": "31120"
+                },
+                {
+                  "Value": 10.538369,
+                  "Type": "31130"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 45.09065,
+              "BreakdownValues": [
+                {
+                  "Value": 0.073266,
+                  "Type": "10110"
+                },
+                {
+                  "Value": 0.171264,
+                  "Type": "10120"
+                },
+                {
+                  "Value": 1.859483,
+                  "Type": "10130"
+                },
+                {
+                  "Value": 0.036405,
+                  "Type": "10140"
+                },
+                {
+                  "Value": 1.927595,
+                  "Type": "10150"
+                },
+                {
+                  "Value": 0.146205,
+                  "Type": "10160"
+                },
+                {
+                  "Value": 1.779387,
+                  "Type": "10200"
+                },
+                {
+                  "Value": 0.060281,
+                  "Type": "10220"
+                },
+                {
+                  "Value": 0.111839,
+                  "Type": "10230"
+                },
+                {
+                  "Value": 0.891925,
+                  "Type": "10240"
+                },
+                {
+                  "Value": 0.079313,
+                  "Type": "10250"
+                },
+                {
+                  "Value": 0.044783,
+                  "Type": "10260"
+                },
+                {
+                  "Value": 0.317141,
+                  "Type": "10270"
+                },
+                {
+                  "Value": 4.592059,
+                  "Type": "10280"
+                },
+                {
+                  "Value": 0.947015,
+                  "Type": "10290"
+                },
+                {
+                  "Value": 0.893564,
+                  "Type": "10310"
+                },
+                {
+                  "Value": 9.551142,
+                  "Type": "10320"
+                },
+                {
+                  "Value": 1.406409,
+                  "Type": "10330"
+                },
+                {
+                  "Value": 2.930503,
+                  "Type": "10340"
+                },
+                {
+                  "Value": 0.598095,
+                  "Type": "10350"
+                },
+                {
+                  "Value": 1.851142,
+                  "Type": "10360"
+                },
+                {
+                  "Value": 0.519857,
+                  "Type": "10410"
+                },
+                {
+                  "Value": 1.238714,
+                  "Type": "10420"
+                },
+                {
+                  "Value": 0.762803,
+                  "Type": "20510"
+                },
+                {
+                  "Value": 0.699171,
+                  "Type": "20520"
+                },
+                {
+                  "Value": 2.557051,
+                  "Type": "20525"
+                },
+                {
+                  "Value": 0.015753,
+                  "Type": "20540"
+                },
+                {
+                  "Value": 1.048219,
+                  "Type": "20550"
+                },
+                {
+                  "Value": 0.142945,
+                  "Type": "20560"
+                },
+                {
+                  "Value": 0.727016,
+                  "Type": "20610"
+                },
+                {
+                  "Value": 5.223318,
+                  "Type": "20620"
+                },
+                {
+                  "Value": 0.25125,
+                  "Type": "20630"
+                },
+                {
+                  "Value": 0.53011,
+                  "Type": "20645"
+                },
+                {
+                  "Value": 2.799742,
+                  "Type": "20650"
+                },
+                {
+                  "Value": 1.411763,
+                  "Type": "20660"
+                },
+                {
+                  "Value": 0.137991,
+                  "Type": "20670"
+                },
+                {
+                  "Value": 0.241853,
+                  "Type": "20710"
+                },
+                {
+                  "Value": 2.307968,
+                  "Type": "20720"
+                },
+                {
+                  "Value": 1.218135,
+                  "Type": "30810"
+                },
+                {
+                  "Value": 0.855373,
+                  "Type": "30820"
+                },
+                {
+                  "Value": 4.494899,
+                  "Type": "30830"
+                },
+                {
+                  "Value": 3.354693,
+                  "Type": "30910"
+                },
+                {
+                  "Value": 0.114589,
+                  "Type": "30920"
+                },
+                {
+                  "Value": 1.59787,
+                  "Type": "31010"
+                },
+                {
+                  "Value": 1.188869,
+                  "Type": "31020"
+                },
+                {
+                  "Value": 0.610078,
+                  "Type": "31030"
+                },
+                {
+                  "Value": 1.306954,
+                  "Type": "31040"
+                },
+                {
+                  "Value": 0.68156,
+                  "Type": "31050"
+                },
+                {
+                  "Value": 0.281282,
+                  "Type": "31060"
+                },
+                {
+                  "Value": 5.457395,
+                  "Type": "31070"
+                },
+                {
+                  "Value": 1.070036,
+                  "Type": "31080"
+                },
+                {
+                  "Value": 0.130287,
+                  "Type": "31090"
+                },
+                {
+                  "Value": 11.322953,
+                  "Type": "31110"
+                },
+                {
+                  "Value": 4.892318,
+                  "Type": "31120"
+                },
+                {
+                  "Value": 10.538369,
+                  "Type": "31130"
+                }
+              ]
+            }
+          ],
+          "CashBreakdown": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 92.14052,
+              "BreakdownValues": [
+                {
+                  "Value": 49.274252,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0.833007,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.40906,
+                  "Type": "3"
+                },
+                {
+                  "Value": 3.391827,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.020358,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.042115,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.016922,
+                  "Type": "8"
+                },
+                {
+                  "Value": 10.196476,
+                  "Type": "9"
+                },
+                {
+                  "Value": 1.240286,
+                  "Type": "10"
+                },
+                {
+                  "Value": -7.041306,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0.618234,
+                  "Type": "12"
+                },
+                {
+                  "Value": 11.45203,
+                  "Type": "13"
+                },
+                {
+                  "Value": 29.269366,
+                  "Type": "14"
+                },
+                {
+                  "Value": -2.689491,
+                  "Type": "15"
+                },
+                {
+                  "Value": 2.966863,
+                  "Type": "16"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 73.15865,
+              "BreakdownValues": [
+                {
+                  "Value": 14.428112,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0.243915,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0.1298,
+                  "Type": "3"
+                },
+                {
+                  "Value": 1.003191,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.005961,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.012332,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.004955,
+                  "Type": "8"
+                },
+                {
+                  "Value": 2.985655,
+                  "Type": "9"
+                },
+                {
+                  "Value": 0.505712,
+                  "Type": "10"
+                },
+                {
+                  "Value": 1.498956,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0.181027,
+                  "Type": "12"
+                },
+                {
+                  "Value": 33.693536,
+                  "Type": "13"
+                },
+                {
+                  "Value": 41.742573,
+                  "Type": "14"
+                },
+                {
+                  "Value": 2.695543,
+                  "Type": "15"
+                },
+                {
+                  "Value": 0.868734,
+                  "Type": "16"
+                }
+              ]
+            }
+          ],
+          "GlobalBondSectorBreakdownLevel1": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 65.13388,
+              "BreakdownValues": [
+                {
+                  "Value": 56.221857,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.001233,
+                  "Type": "20"
+                },
+                {
+                  "Value": 31.155173,
+                  "Type": "30"
+                },
+                {
+                  "Value": 3.149218,
+                  "Type": "40"
+                },
+                {
+                  "Value": 13.64508,
+                  "Type": "50"
+                },
+                {
+                  "Value": -4.172561,
+                  "Type": "60"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 76.75598,
+              "BreakdownValues": [
+                {
+                  "Value": 9.119335,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0,
+                  "Type": "20"
+                },
+                {
+                  "Value": 0.036052,
+                  "Type": "30"
+                },
+                {
+                  "Value": 0.004087,
+                  "Type": "40"
+                },
+                {
+                  "Value": 48.933059,
+                  "Type": "50"
+                },
+                {
+                  "Value": 41.907467,
+                  "Type": "60"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 41.88986,
+              "BreakdownValues": [
+                {
+                  "Value": 37.380877,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.00074,
+                  "Type": "20"
+                },
+                {
+                  "Value": 18.707544,
+                  "Type": "30"
+                },
+                {
+                  "Value": 1.891167,
+                  "Type": "40"
+                },
+                {
+                  "Value": 27.76025,
+                  "Type": "50"
+                },
+                {
+                  "Value": 14.259422,
+                  "Type": "60"
+                }
+              ]
+            }
+          ],
+          "GlobalBondSectorBreakdownLevel2": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 65.13385,
+              "BreakdownValues": [
+                {
+                  "Value": 38.541852,
+                  "Type": "1010"
+                },
+                {
+                  "Value": 17.679985,
+                  "Type": "1020"
+                },
+                {
+                  "Value": 0.001233,
+                  "Type": "2010"
+                },
+                {
+                  "Value": 0.063844,
+                  "Type": "3010"
+                },
+                {
+                  "Value": 0.383094,
+                  "Type": "3020"
+                },
+                {
+                  "Value": 30.596295,
+                  "Type": "3030"
+                },
+                {
+                  "Value": 0.111971,
+                  "Type": "3040"
+                },
+                {
+                  "Value": 0.419174,
+                  "Type": "4010"
+                },
+                {
+                  "Value": 0.115155,
+                  "Type": "4020"
+                },
+                {
+                  "Value": 0.040096,
+                  "Type": "4030"
+                },
+                {
+                  "Value": 2.301373,
+                  "Type": "4040"
+                },
+                {
+                  "Value": 0.273417,
+                  "Type": "4050"
+                },
+                {
+                  "Value": 13.645068,
+                  "Type": "5010"
+                },
+                {
+                  "Value": -7.496325,
+                  "Type": "6010"
+                },
+                {
+                  "Value": 3.323768,
+                  "Type": "6020"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 76.75599,
+              "BreakdownValues": [
+                {
+                  "Value": 0.002581,
+                  "Type": "1010"
+                },
+                {
+                  "Value": 9.116757,
+                  "Type": "1020"
+                },
+                {
+                  "Value": 0,
+                  "Type": "2010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "3010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "3020"
+                },
+                {
+                  "Value": 0.035966,
+                  "Type": "3030"
+                },
+                {
+                  "Value": 0.000043,
+                  "Type": "3040"
+                },
+                {
+                  "Value": 0.004087,
+                  "Type": "4010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "4020"
+                },
+                {
+                  "Value": 0,
+                  "Type": "4030"
+                },
+                {
+                  "Value": 0,
+                  "Type": "4040"
+                },
+                {
+                  "Value": 0,
+                  "Type": "4050"
+                },
+                {
+                  "Value": 48.93308,
+                  "Type": "5010"
+                },
+                {
+                  "Value": 12.235109,
+                  "Type": "6010"
+                },
+                {
+                  "Value": 29.672376,
+                  "Type": "6020"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 41.88984,
+              "BreakdownValues": [
+                {
+                  "Value": 23.12618,
+                  "Type": "1010"
+                },
+                {
+                  "Value": 14.254702,
+                  "Type": "1020"
+                },
+                {
+                  "Value": 0.00074,
+                  "Type": "2010"
+                },
+                {
+                  "Value": 0.038307,
+                  "Type": "3010"
+                },
+                {
+                  "Value": 0.229857,
+                  "Type": "3020"
+                },
+                {
+                  "Value": 18.372192,
+                  "Type": "3030"
+                },
+                {
+                  "Value": 0.0672,
+                  "Type": "3040"
+                },
+                {
+                  "Value": 0.25314,
+                  "Type": "4010"
+                },
+                {
+                  "Value": 0.069093,
+                  "Type": "4020"
+                },
+                {
+                  "Value": 0.024058,
+                  "Type": "4030"
+                },
+                {
+                  "Value": 1.380826,
+                  "Type": "4040"
+                },
+                {
+                  "Value": 0.16405,
+                  "Type": "4050"
+                },
+                {
+                  "Value": 27.76024,
+                  "Type": "5010"
+                },
+                {
+                  "Value": 0.39623,
+                  "Type": "6010"
+                },
+                {
+                  "Value": 13.863187,
+                  "Type": "6020"
+                }
+              ]
+            }
+          ],
+          "GlobalBondSectorBreakdownLevel3": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 65.13392,
+              "BreakdownValues": [
+                {
+                  "Value": 37.306603,
+                  "Type": "101010"
+                },
+                {
+                  "Value": 1.235298,
+                  "Type": "101020"
+                },
+                {
+                  "Value": 1.054721,
+                  "Type": "102010"
+                },
+                {
+                  "Value": 1.729303,
+                  "Type": "102020"
+                },
+                {
+                  "Value": 4.552677,
+                  "Type": "102030"
+                },
+                {
+                  "Value": 10.343291,
+                  "Type": "102040"
+                },
+                {
+                  "Value": 0,
+                  "Type": "102050"
+                },
+                {
+                  "Value": 0.000143,
+                  "Type": "201010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201011"
+                },
+                {
+                  "Value": 0.000086,
+                  "Type": "201012"
+                },
+                {
+                  "Value": 0.000717,
+                  "Type": "201013"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201014"
+                },
+                {
+                  "Value": 0.000029,
+                  "Type": "201016"
+                },
+                {
+                  "Value": 0.000057,
+                  "Type": "201017"
+                },
+                {
+                  "Value": 0.000029,
+                  "Type": "201018"
+                },
+                {
+                  "Value": 0.000029,
+                  "Type": "201019"
+                },
+                {
+                  "Value": 0.000172,
+                  "Type": "201020"
+                },
+                {
+                  "Value": 0.063844,
+                  "Type": "301012"
+                },
+                {
+                  "Value": 0.00086,
+                  "Type": "302001"
+                },
+                {
+                  "Value": 0.10351,
+                  "Type": "302002"
+                },
+                {
+                  "Value": 0.14593,
+                  "Type": "302003"
+                },
+                {
+                  "Value": 0.043538,
+                  "Type": "302004"
+                },
+                {
+                  "Value": 0.004245,
+                  "Type": "302005"
+                },
+                {
+                  "Value": 0.04807,
+                  "Type": "302006"
+                },
+                {
+                  "Value": 0.00066,
+                  "Type": "302007"
+                },
+                {
+                  "Value": 0.003298,
+                  "Type": "302008"
+                },
+                {
+                  "Value": 0.011616,
+                  "Type": "302010"
+                },
+                {
+                  "Value": 0.002008,
+                  "Type": "302011"
+                },
+                {
+                  "Value": 0.019331,
+                  "Type": "302012"
+                },
+                {
+                  "Value": 0.727957,
+                  "Type": "303001"
+                },
+                {
+                  "Value": 2.331292,
+                  "Type": "303002"
+                },
+                {
+                  "Value": 12.590059,
+                  "Type": "303003"
+                },
+                {
+                  "Value": 0.686742,
+                  "Type": "303004"
+                },
+                {
+                  "Value": 1.232516,
+                  "Type": "303005"
+                },
+                {
+                  "Value": 1.017809,
+                  "Type": "303006"
+                },
+                {
+                  "Value": 0.889288,
+                  "Type": "303007"
+                },
+                {
+                  "Value": 0.679227,
+                  "Type": "303008"
+                },
+                {
+                  "Value": 0.645699,
+                  "Type": "303009"
+                },
+                {
+                  "Value": 6.368883,
+                  "Type": "303010"
+                },
+                {
+                  "Value": 1.827048,
+                  "Type": "303011"
+                },
+                {
+                  "Value": 1.599778,
+                  "Type": "303012"
+                },
+                {
+                  "Value": 0.000115,
+                  "Type": "304002"
+                },
+                {
+                  "Value": 0.094935,
+                  "Type": "304003"
+                },
+                {
+                  "Value": 0.000057,
+                  "Type": "304008"
+                },
+                {
+                  "Value": 0.001721,
+                  "Type": "304009"
+                },
+                {
+                  "Value": 0.000746,
+                  "Type": "304010"
+                },
+                {
+                  "Value": 0.000086,
+                  "Type": "304011"
+                },
+                {
+                  "Value": 0.014312,
+                  "Type": "304012"
+                },
+                {
+                  "Value": 0.38972,
+                  "Type": "401010"
+                },
+                {
+                  "Value": 0.000029,
+                  "Type": "401020"
+                },
+                {
+                  "Value": 0.010038,
+                  "Type": "401030"
+                },
+                {
+                  "Value": 0.019388,
+                  "Type": "401040"
+                },
+                {
+                  "Value": 0.115155,
+                  "Type": "402010"
+                },
+                {
+                  "Value": 0.040096,
+                  "Type": "403010"
+                },
+                {
+                  "Value": 2.301377,
+                  "Type": "404010"
+                },
+                {
+                  "Value": 0.016434,
+                  "Type": "405010"
+                },
+                {
+                  "Value": 0.052028,
+                  "Type": "405030"
+                },
+                {
+                  "Value": 0.055211,
+                  "Type": "405040"
+                },
+                {
+                  "Value": 0.010325,
+                  "Type": "405050"
+                },
+                {
+                  "Value": 0.13939,
+                  "Type": "405060"
+                },
+                {
+                  "Value": 0.069781,
+                  "Type": "501010"
+                },
+                {
+                  "Value": 6.597874,
+                  "Type": "501011"
+                },
+                {
+                  "Value": 0.54107,
+                  "Type": "501012"
+                },
+                {
+                  "Value": 1.266044,
+                  "Type": "501013"
+                },
+                {
+                  "Value": -0.606263,
+                  "Type": "501014"
+                },
+                {
+                  "Value": 0.000459,
+                  "Type": "501015"
+                },
+                {
+                  "Value": 4.430696,
+                  "Type": "501016"
+                },
+                {
+                  "Value": 0,
+                  "Type": "501017"
+                },
+                {
+                  "Value": 0.139362,
+                  "Type": "501019"
+                },
+                {
+                  "Value": 2.239196,
+                  "Type": "501021"
+                },
+                {
+                  "Value": 0.279584,
+                  "Type": "501022"
+                },
+                {
+                  "Value": -1.587245,
+                  "Type": "501023"
+                },
+                {
+                  "Value": 0.048184,
+                  "Type": "501024"
+                },
+                {
+                  "Value": 0.226294,
+                  "Type": "501025"
+                },
+                {
+                  "Value": -7.49634,
+                  "Type": "601010"
+                },
+                {
+                  "Value": 0.001664,
+                  "Type": "602010"
+                },
+                {
+                  "Value": 3.321079,
+                  "Type": "602030"
+                },
+                {
+                  "Value": 0.001033,
+                  "Type": "602040"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 76.75599,
+              "BreakdownValues": [
+                {
+                  "Value": 0.002581,
+                  "Type": "101010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "101020"
+                },
+                {
+                  "Value": 0,
+                  "Type": "102010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "102020"
+                },
+                {
+                  "Value": 7.338794,
+                  "Type": "102030"
+                },
+                {
+                  "Value": 1.777963,
+                  "Type": "102040"
+                },
+                {
+                  "Value": 0,
+                  "Type": "102050"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201011"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201012"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201013"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201014"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201016"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201017"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201018"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201019"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201020"
+                },
+                {
+                  "Value": 0,
+                  "Type": "301012"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302001"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302002"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302003"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302004"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302005"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302006"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302007"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302008"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302011"
+                },
+                {
+                  "Value": 0,
+                  "Type": "302012"
+                },
+                {
+                  "Value": 0,
+                  "Type": "303001"
+                },
+                {
+                  "Value": 0.000301,
+                  "Type": "303002"
+                },
+                {
+                  "Value": 0.000387,
+                  "Type": "303003"
+                },
+                {
+                  "Value": 0,
+                  "Type": "303004"
+                },
+                {
+                  "Value": 0.032266,
+                  "Type": "303005"
+                },
+                {
+                  "Value": 0,
+                  "Type": "303006"
+                },
+                {
+                  "Value": 0,
+                  "Type": "303007"
+                },
+                {
+                  "Value": 0,
+                  "Type": "303008"
+                },
+                {
+                  "Value": 0,
+                  "Type": "303009"
+                },
+                {
+                  "Value": 0,
+                  "Type": "303010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "303011"
+                },
+                {
+                  "Value": 0.003012,
+                  "Type": "303012"
+                },
+                {
+                  "Value": 0,
+                  "Type": "304002"
+                },
+                {
+                  "Value": 0,
+                  "Type": "304003"
+                },
+                {
+                  "Value": 0,
+                  "Type": "304008"
+                },
+                {
+                  "Value": 0,
+                  "Type": "304009"
+                },
+                {
+                  "Value": 0,
+                  "Type": "304010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "304011"
+                },
+                {
+                  "Value": 0.000043,
+                  "Type": "304012"
+                },
+                {
+                  "Value": 0.004087,
+                  "Type": "401010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "401020"
+                },
+                {
+                  "Value": 0,
+                  "Type": "401030"
+                },
+                {
+                  "Value": 0,
+                  "Type": "401040"
+                },
+                {
+                  "Value": 0,
+                  "Type": "402010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "403010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "404010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "405010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "405030"
+                },
+                {
+                  "Value": 0,
+                  "Type": "405040"
+                },
+                {
+                  "Value": 0,
+                  "Type": "405050"
+                },
+                {
+                  "Value": 0,
+                  "Type": "405060"
+                },
+                {
+                  "Value": 0,
+                  "Type": "501010"
+                },
+                {
+                  "Value": 38.305998,
+                  "Type": "501011"
+                },
+                {
+                  "Value": 0.011573,
+                  "Type": "501012"
+                },
+                {
+                  "Value": 2.305411,
+                  "Type": "501013"
+                },
+                {
+                  "Value": 4.022112,
+                  "Type": "501014"
+                },
+                {
+                  "Value": 0,
+                  "Type": "501015"
+                },
+                {
+                  "Value": 0,
+                  "Type": "501016"
+                },
+                {
+                  "Value": 0,
+                  "Type": "501017"
+                },
+                {
+                  "Value": 0,
+                  "Type": "501019"
+                },
+                {
+                  "Value": 0,
+                  "Type": "501021"
+                },
+                {
+                  "Value": 0.164602,
+                  "Type": "501022"
+                },
+                {
+                  "Value": 4.111812,
+                  "Type": "501023"
+                },
+                {
+                  "Value": 0.011573,
+                  "Type": "501024"
+                },
+                {
+                  "Value": 0,
+                  "Type": "501025"
+                },
+                {
+                  "Value": 12.235109,
+                  "Type": "601010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "602010"
+                },
+                {
+                  "Value": 29.672376,
+                  "Type": "602030"
+                },
+                {
+                  "Value": 0,
+                  "Type": "602040"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 41.88991,
+              "BreakdownValues": [
+                {
+                  "Value": 22.385011,
+                  "Type": "101010"
+                },
+                {
+                  "Value": 0.741179,
+                  "Type": "101020"
+                },
+                {
+                  "Value": 0.632833,
+                  "Type": "102010"
+                },
+                {
+                  "Value": 1.037582,
+                  "Type": "102020"
+                },
+                {
+                  "Value": 5.667123,
+                  "Type": "102030"
+                },
+                {
+                  "Value": 6.917164,
+                  "Type": "102040"
+                },
+                {
+                  "Value": 0,
+                  "Type": "102050"
+                },
+                {
+                  "Value": 0.000086,
+                  "Type": "201010"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201011"
+                },
+                {
+                  "Value": 0.000052,
+                  "Type": "201012"
+                },
+                {
+                  "Value": 0.00043,
+                  "Type": "201013"
+                },
+                {
+                  "Value": 0,
+                  "Type": "201014"
+                },
+                {
+                  "Value": 0.000017,
+                  "Type": "201016"
+                },
+                {
+                  "Value": 0.000034,
+                  "Type": "201017"
+                },
+                {
+                  "Value": 0.000017,
+                  "Type": "201018"
+                },
+                {
+                  "Value": 0.000017,
+                  "Type": "201019"
+                },
+                {
+                  "Value": 0.000103,
+                  "Type": "201020"
+                },
+                {
+                  "Value": 0.038307,
+                  "Type": "301012"
+                },
+                {
+                  "Value": 0.000516,
+                  "Type": "302001"
+                },
+                {
+                  "Value": 0.062106,
+                  "Type": "302002"
+                },
+                {
+                  "Value": 0.087558,
+                  "Type": "302003"
+                },
+                {
+                  "Value": 0.026123,
+                  "Type": "302004"
+                },
+                {
+                  "Value": 0.002547,
+                  "Type": "302005"
+                },
+                {
+                  "Value": 0.028842,
+                  "Type": "302006"
+                },
+                {
+                  "Value": 0.000396,
+                  "Type": "302007"
+                },
+                {
+                  "Value": 0.001979,
+                  "Type": "302008"
+                },
+                {
+                  "Value": 0.00697,
+                  "Type": "302010"
+                },
+                {
+                  "Value": 0.001205,
+                  "Type": "302011"
+                },
+                {
+                  "Value": 0.011599,
+                  "Type": "302012"
+                },
+                {
+                  "Value": 0.436774,
+                  "Type": "303001"
+                },
+                {
+                  "Value": 1.398896,
+                  "Type": "303002"
+                },
+                {
+                  "Value": 7.554196,
+                  "Type": "303003"
+                },
+                {
+                  "Value": 0.412045,
+                  "Type": "303004"
+                },
+                {
+                  "Value": 0.752417,
+                  "Type": "303005"
+                },
+                {
+                  "Value": 0.610686,
+                  "Type": "303006"
+                },
+                {
+                  "Value": 0.533573,
+                  "Type": "303007"
+                },
+                {
+                  "Value": 0.407537,
+                  "Type": "303008"
+                },
+                {
+                  "Value": 0.38742,
+                  "Type": "303009"
+                },
+                {
+                  "Value": 3.821333,
+                  "Type": "303010"
+                },
+                {
+                  "Value": 1.09623,
+                  "Type": "303011"
+                },
+                {
+                  "Value": 0.961072,
+                  "Type": "303012"
+                },
+                {
+                  "Value": 0.000069,
+                  "Type": "304002"
+                },
+                {
+                  "Value": 0.056961,
+                  "Type": "304003"
+                },
+                {
+                  "Value": 0.000034,
+                  "Type": "304008"
+                },
+                {
+                  "Value": 0.001033,
+                  "Type": "304009"
+                },
+                {
+                  "Value": 0.000447,
+                  "Type": "304010"
+                },
+                {
+                  "Value": 0.000052,
+                  "Type": "304011"
+                },
+                {
+                  "Value": 0.008604,
+                  "Type": "304012"
+                },
+                {
+                  "Value": 0.235467,
+                  "Type": "401010"
+                },
+                {
+                  "Value": 0.000017,
+                  "Type": "401020"
+                },
+                {
+                  "Value": 0.006023,
+                  "Type": "401030"
+                },
+                {
+                  "Value": 0.011633,
+                  "Type": "401040"
+                },
+                {
+                  "Value": 0.069093,
+                  "Type": "402010"
+                },
+                {
+                  "Value": 0.024058,
+                  "Type": "403010"
+                },
+                {
+                  "Value": 1.380827,
+                  "Type": "404010"
+                },
+                {
+                  "Value": 0.009861,
+                  "Type": "405010"
+                },
+                {
+                  "Value": 0.031217,
+                  "Type": "405030"
+                },
+                {
+                  "Value": 0.033127,
+                  "Type": "405040"
+                },
+                {
+                  "Value": 0.006195,
+                  "Type": "405050"
+                },
+                {
+                  "Value": 0.083634,
+                  "Type": "405060"
+                },
+                {
+                  "Value": 0.041869,
+                  "Type": "501010"
+                },
+                {
+                  "Value": 19.281109,
+                  "Type": "501011"
+                },
+                {
+                  "Value": 0.329272,
+                  "Type": "501012"
+                },
+                {
+                  "Value": 1.681791,
+                  "Type": "501013"
+                },
+                {
+                  "Value": 1.245085,
+                  "Type": "501014"
+                },
+                {
+                  "Value": 0.000275,
+                  "Type": "501015"
+                },
+                {
+                  "Value": 2.65842,
+                  "Type": "501016"
+                },
+                {
+                  "Value": 0,
+                  "Type": "501017"
+                },
+                {
+                  "Value": 0.083617,
+                  "Type": "501019"
+                },
+                {
+                  "Value": 1.343519,
+                  "Type": "501021"
+                },
+                {
+                  "Value": 0.233591,
+                  "Type": "501022"
+                },
+                {
+                  "Value": 0.692375,
+                  "Type": "501023"
+                },
+                {
+                  "Value": 0.03354,
+                  "Type": "501024"
+                },
+                {
+                  "Value": 0.135777,
+                  "Type": "501025"
+                },
+                {
+                  "Value": 0.396231,
+                  "Type": "601010"
+                },
+                {
+                  "Value": 0.000998,
+                  "Type": "602010"
+                },
+                {
+                  "Value": 13.861586,
+                  "Type": "602030"
+                },
+                {
+                  "Value": 0.00062,
+                  "Type": "602040"
+                }
+              ]
+            }
+          ],
+          "MaturityRange": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 74.35558,
+              "BreakdownValues": [
+                {
+                  "Value": 30.388092,
+                  "Type": "1"
+                },
+                {
+                  "Value": 8.145359,
+                  "Type": "2"
+                },
+                {
+                  "Value": 9.347336,
+                  "Type": "3"
+                },
+                {
+                  "Value": 14.033501,
+                  "Type": "4"
+                },
+                {
+                  "Value": 4.342855,
+                  "Type": "5"
+                },
+                {
+                  "Value": 1.519161,
+                  "Type": "6"
+                },
+                {
+                  "Value": 4.068331,
+                  "Type": "7"
+                },
+                {
+                  "Value": 2.250002,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.000507,
+                  "Type": "9"
+                },
+                {
+                  "Value": 5.104502,
+                  "Type": "10"
+                },
+                {
+                  "Value": 7.105795,
+                  "Type": "11"
+                },
+                {
+                  "Value": 6.22845,
+                  "Type": "12"
+                },
+                {
+                  "Value": 7.466108,
+                  "Type": "13"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 69.34724,
+              "BreakdownValues": [
+                {
+                  "Value": 26.732601,
+                  "Type": "1"
+                },
+                {
+                  "Value": 14.586386,
+                  "Type": "2"
+                },
+                {
+                  "Value": 8.638602,
+                  "Type": "3"
+                },
+                {
+                  "Value": 14.456447,
+                  "Type": "4"
+                },
+                {
+                  "Value": 3.751636,
+                  "Type": "5"
+                },
+                {
+                  "Value": 1.276166,
+                  "Type": "6"
+                },
+                {
+                  "Value": 3.47649,
+                  "Type": "7"
+                },
+                {
+                  "Value": 1.92596,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.000457,
+                  "Type": "9"
+                },
+                {
+                  "Value": 7.292818,
+                  "Type": "10"
+                },
+                {
+                  "Value": 6.094949,
+                  "Type": "11"
+                },
+                {
+                  "Value": 5.348523,
+                  "Type": "12"
+                },
+                {
+                  "Value": 6.418965,
+                  "Type": "13"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 94.99166,
+              "BreakdownValues": [
+                {
+                  "Value": 8.015231,
+                  "Type": "1"
+                },
+                {
+                  "Value": 47.566659,
+                  "Type": "2"
+                },
+                {
+                  "Value": 5.009644,
+                  "Type": "3"
+                },
+                {
+                  "Value": 16.622074,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0.724392,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0.031947,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0.446056,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.266755,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0.0002,
+                  "Type": "9"
+                },
+                {
+                  "Value": 18.497746,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0.919067,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0.842994,
+                  "Type": "12"
+                },
+                {
+                  "Value": 1.057237,
+                  "Type": "13"
+                }
+              ]
+            }
+          ],
+          "CouponRange": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": 74.47033,
+              "BreakdownValues": [
+                {
+                  "Value": 10.189438,
+                  "Type": "1"
+                },
+                {
+                  "Value": 2.262779,
+                  "Type": "2"
+                },
+                {
+                  "Value": 12.615165,
+                  "Type": "3"
+                },
+                {
+                  "Value": 2.961535,
+                  "Type": "4"
+                },
+                {
+                  "Value": 4.025591,
+                  "Type": "5"
+                },
+                {
+                  "Value": 10.571112,
+                  "Type": "6"
+                },
+                {
+                  "Value": 9.489234,
+                  "Type": "7"
+                },
+                {
+                  "Value": 8.833095,
+                  "Type": "8"
+                },
+                {
+                  "Value": 11.15083,
+                  "Type": "9"
+                },
+                {
+                  "Value": 5.067751,
+                  "Type": "10"
+                },
+                {
+                  "Value": 5.602932,
+                  "Type": "11"
+                },
+                {
+                  "Value": 3.333807,
+                  "Type": "12"
+                },
+                {
+                  "Value": 3.454569,
+                  "Type": "13"
+                },
+                {
+                  "Value": 2.223139,
+                  "Type": "14"
+                },
+                {
+                  "Value": 1.874016,
+                  "Type": "15"
+                },
+                {
+                  "Value": 1.127786,
+                  "Type": "16"
+                },
+                {
+                  "Value": 1.579026,
+                  "Type": "17"
+                },
+                {
+                  "Value": 0.892765,
+                  "Type": "18"
+                },
+                {
+                  "Value": 0.670083,
+                  "Type": "19"
+                },
+                {
+                  "Value": 0.525976,
+                  "Type": "20"
+                },
+                {
+                  "Value": 0.70514,
+                  "Type": "21"
+                },
+                {
+                  "Value": 0.241719,
+                  "Type": "22"
+                },
+                {
+                  "Value": 0.067764,
+                  "Type": "23"
+                },
+                {
+                  "Value": 0.039914,
+                  "Type": "24"
+                },
+                {
+                  "Value": 0.190758,
+                  "Type": "25"
+                },
+                {
+                  "Value": 0.06181,
+                  "Type": "26"
+                },
+                {
+                  "Value": 0.020643,
+                  "Type": "27"
+                },
+                {
+                  "Value": 0.010968,
+                  "Type": "28"
+                },
+                {
+                  "Value": 0.019703,
+                  "Type": "29"
+                },
+                {
+                  "Value": 0.009753,
+                  "Type": "30"
+                },
+                {
+                  "Value": 0.008069,
+                  "Type": "31"
+                },
+                {
+                  "Value": 0.013749,
+                  "Type": "32"
+                },
+                {
+                  "Value": 0.063338,
+                  "Type": "33"
+                },
+                {
+                  "Value": 0.002154,
+                  "Type": "34"
+                },
+                {
+                  "Value": 0.009518,
+                  "Type": "35"
+                },
+                {
+                  "Value": 0.003173,
+                  "Type": "36"
+                },
+                {
+                  "Value": 0.002115,
+                  "Type": "37"
+                },
+                {
+                  "Value": 0.00756,
+                  "Type": "38"
+                },
+                {
+                  "Value": 0.002233,
+                  "Type": "39"
+                },
+                {
+                  "Value": 0,
+                  "Type": "40"
+                },
+                {
+                  "Value": 0.012769,
+                  "Type": "41"
+                },
+                {
+                  "Value": 0.056522,
+                  "Type": "42"
+                },
+                {
+                  "Value": 0,
+                  "Type": "43"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": 74.47033,
+              "BreakdownValues": [
+                {
+                  "Value": 10.189438,
+                  "Type": "1"
+                },
+                {
+                  "Value": 2.262779,
+                  "Type": "2"
+                },
+                {
+                  "Value": 12.615165,
+                  "Type": "3"
+                },
+                {
+                  "Value": 2.961535,
+                  "Type": "4"
+                },
+                {
+                  "Value": 4.025591,
+                  "Type": "5"
+                },
+                {
+                  "Value": 10.571112,
+                  "Type": "6"
+                },
+                {
+                  "Value": 9.489234,
+                  "Type": "7"
+                },
+                {
+                  "Value": 8.833095,
+                  "Type": "8"
+                },
+                {
+                  "Value": 11.15083,
+                  "Type": "9"
+                },
+                {
+                  "Value": 5.067751,
+                  "Type": "10"
+                },
+                {
+                  "Value": 5.602932,
+                  "Type": "11"
+                },
+                {
+                  "Value": 3.333807,
+                  "Type": "12"
+                },
+                {
+                  "Value": 3.454569,
+                  "Type": "13"
+                },
+                {
+                  "Value": 2.223139,
+                  "Type": "14"
+                },
+                {
+                  "Value": 1.874016,
+                  "Type": "15"
+                },
+                {
+                  "Value": 1.127786,
+                  "Type": "16"
+                },
+                {
+                  "Value": 1.579026,
+                  "Type": "17"
+                },
+                {
+                  "Value": 0.892765,
+                  "Type": "18"
+                },
+                {
+                  "Value": 0.670083,
+                  "Type": "19"
+                },
+                {
+                  "Value": 0.525976,
+                  "Type": "20"
+                },
+                {
+                  "Value": 0.70514,
+                  "Type": "21"
+                },
+                {
+                  "Value": 0.241719,
+                  "Type": "22"
+                },
+                {
+                  "Value": 0.067764,
+                  "Type": "23"
+                },
+                {
+                  "Value": 0.039914,
+                  "Type": "24"
+                },
+                {
+                  "Value": 0.190758,
+                  "Type": "25"
+                },
+                {
+                  "Value": 0.06181,
+                  "Type": "26"
+                },
+                {
+                  "Value": 0.020643,
+                  "Type": "27"
+                },
+                {
+                  "Value": 0.010968,
+                  "Type": "28"
+                },
+                {
+                  "Value": 0.019703,
+                  "Type": "29"
+                },
+                {
+                  "Value": 0.009753,
+                  "Type": "30"
+                },
+                {
+                  "Value": 0.008069,
+                  "Type": "31"
+                },
+                {
+                  "Value": 0.013749,
+                  "Type": "32"
+                },
+                {
+                  "Value": 0.063338,
+                  "Type": "33"
+                },
+                {
+                  "Value": 0.002154,
+                  "Type": "34"
+                },
+                {
+                  "Value": 0.009518,
+                  "Type": "35"
+                },
+                {
+                  "Value": 0.003173,
+                  "Type": "36"
+                },
+                {
+                  "Value": 0.002115,
+                  "Type": "37"
+                },
+                {
+                  "Value": 0.00756,
+                  "Type": "38"
+                },
+                {
+                  "Value": 0.002233,
+                  "Type": "39"
+                },
+                {
+                  "Value": 0,
+                  "Type": "40"
+                },
+                {
+                  "Value": 0.012769,
+                  "Type": "41"
+                },
+                {
+                  "Value": 0.056522,
+                  "Type": "42"
+                },
+                {
+                  "Value": 0,
+                  "Type": "43"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 100,
+              "BreakdownValues": [
+                {
+                  "Value": 0,
+                  "Type": "1"
+                },
+                {
+                  "Value": 0,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0,
+                  "Type": "9"
+                },
+                {
+                  "Value": 0,
+                  "Type": "10"
+                },
+                {
+                  "Value": 0,
+                  "Type": "11"
+                },
+                {
+                  "Value": 0,
+                  "Type": "12"
+                },
+                {
+                  "Value": 0,
+                  "Type": "13"
+                },
+                {
+                  "Value": 0,
+                  "Type": "14"
+                },
+                {
+                  "Value": 0,
+                  "Type": "15"
+                },
+                {
+                  "Value": 0,
+                  "Type": "16"
+                },
+                {
+                  "Value": 0,
+                  "Type": "17"
+                },
+                {
+                  "Value": 0,
+                  "Type": "18"
+                },
+                {
+                  "Value": 0,
+                  "Type": "19"
+                },
+                {
+                  "Value": 0,
+                  "Type": "20"
+                },
+                {
+                  "Value": 0,
+                  "Type": "21"
+                },
+                {
+                  "Value": 0,
+                  "Type": "22"
+                },
+                {
+                  "Value": 0,
+                  "Type": "23"
+                },
+                {
+                  "Value": 0,
+                  "Type": "24"
+                },
+                {
+                  "Value": 0,
+                  "Type": "25"
+                },
+                {
+                  "Value": 0,
+                  "Type": "26"
+                },
+                {
+                  "Value": 0,
+                  "Type": "27"
+                },
+                {
+                  "Value": 0,
+                  "Type": "28"
+                },
+                {
+                  "Value": 0,
+                  "Type": "29"
+                },
+                {
+                  "Value": 0,
+                  "Type": "30"
+                },
+                {
+                  "Value": 0,
+                  "Type": "31"
+                },
+                {
+                  "Value": 0,
+                  "Type": "32"
+                },
+                {
+                  "Value": 0,
+                  "Type": "33"
+                },
+                {
+                  "Value": 0,
+                  "Type": "34"
+                },
+                {
+                  "Value": 0,
+                  "Type": "35"
+                },
+                {
+                  "Value": 0,
+                  "Type": "36"
+                },
+                {
+                  "Value": 0,
+                  "Type": "37"
+                },
+                {
+                  "Value": 0,
+                  "Type": "38"
+                },
+                {
+                  "Value": 0,
+                  "Type": "39"
+                },
+                {
+                  "Value": 0,
+                  "Type": "40"
+                },
+                {
+                  "Value": 0,
+                  "Type": "41"
+                },
+                {
+                  "Value": 0,
+                  "Type": "42"
+                },
+                {
+                  "Value": 0,
+                  "Type": "43"
+                }
+              ]
+            }
+          ],
+          "CreditQualityBreakdown": [
+            {
+              "Type": None,
+              "SalePosition": "N",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 15.119467,
+                  "Type": "2"
+                },
+                {
+                  "Value": 16.315426,
+                  "Type": "3"
+                },
+                {
+                  "Value": 16.334775,
+                  "Type": "4"
+                },
+                {
+                  "Value": 19.485481,
+                  "Type": "5"
+                },
+                {
+                  "Value": 4.240324,
+                  "Type": "6"
+                },
+                {
+                  "Value": 4.357183,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.09415,
+                  "Type": "8"
+                },
+                {
+                  "Value": 24.053194,
+                  "Type": "9"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "L",
+              "NotClassified": None,
+              "BreakdownValues": [
+                {
+                  "Value": 15.119467,
+                  "Type": "2"
+                },
+                {
+                  "Value": 16.315426,
+                  "Type": "3"
+                },
+                {
+                  "Value": 16.334775,
+                  "Type": "4"
+                },
+                {
+                  "Value": 19.485481,
+                  "Type": "5"
+                },
+                {
+                  "Value": 4.240324,
+                  "Type": "6"
+                },
+                {
+                  "Value": 4.357183,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0.09415,
+                  "Type": "8"
+                },
+                {
+                  "Value": 24.053194,
+                  "Type": "9"
+                }
+              ]
+            },
+            {
+              "Type": None,
+              "SalePosition": "S",
+              "NotClassified": 100,
+              "BreakdownValues": [
+                {
+                  "Value": 0,
+                  "Type": "2"
+                },
+                {
+                  "Value": 0,
+                  "Type": "3"
+                },
+                {
+                  "Value": 0,
+                  "Type": "4"
+                },
+                {
+                  "Value": 0,
+                  "Type": "5"
+                },
+                {
+                  "Value": 0,
+                  "Type": "6"
+                },
+                {
+                  "Value": 0,
+                  "Type": "7"
+                },
+                {
+                  "Value": 0,
+                  "Type": "8"
+                },
+                {
+                  "Value": 0,
+                  "Type": "9"
+                }
+              ]
+            }
+          ],
+          "CountryExposure": [
+            {
+              "Type": "Equity",
+              "SalePosition": "N",
+              "NotClassified": 45.66326,
+              "BreakdownValues": [
+                {
+                  "Value": 0.084216,
+                  "Type": "ARE"
+                },
+                {
+                  "Value": 0.000055,
+                  "Type": "ARG"
+                },
+                {
+                  "Value": 0.753339,
+                  "Type": "AUS"
+                },
+                {
+                  "Value": 0.190203,
+                  "Type": "AUT"
+                },
+                {
+                  "Value": 0.416624,
+                  "Type": "BEL"
+                },
+                {
+                  "Value": 0.000018,
+                  "Type": "BHR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BMU"
+                },
+                {
+                  "Value": 0.597588,
+                  "Type": "BRA"
+                },
+                {
+                  "Value": 2.320603,
+                  "Type": "CAN"
+                },
+                {
+                  "Value": 3.908019,
+                  "Type": "CHE"
+                },
+                {
+                  "Value": 0.024661,
+                  "Type": "CHL"
+                },
+                {
+                  "Value": 1.999605,
+                  "Type": "CHN"
+                },
+                {
+                  "Value": -0.000478,
+                  "Type": "CMR"
+                },
+                {
+                  "Value": 0.021827,
+                  "Type": "COL"
+                },
+                {
+                  "Value": 0.000129,
+                  "Type": "CYM"
+                },
+                {
+                  "Value": 0.003386,
+                  "Type": "CYP"
+                },
+                {
+                  "Value": 0.009754,
+                  "Type": "CZE"
+                },
+                {
+                  "Value": 6.281606,
+                  "Type": "DEU"
+                },
+                {
+                  "Value": 0.832236,
+                  "Type": "DNK"
+                },
+                {
+                  "Value": 0.001528,
+                  "Type": "EGY"
+                },
+                {
+                  "Value": 1.694599,
+                  "Type": "ESP"
+                },
+                {
+                  "Value": 0.382062,
+                  "Type": "FIN"
+                },
+                {
+                  "Value": 5.155904,
+                  "Type": "FRA"
+                },
+                {
+                  "Value": 5.124838,
+                  "Type": "GBR"
+                },
+                {
+                  "Value": 0.00081,
+                  "Type": "GGY"
+                },
+                {
+                  "Value": 0.089221,
+                  "Type": "GRC"
+                },
+                {
+                  "Value": 0.004343,
+                  "Type": "GTM"
+                },
+                {
+                  "Value": 0.392,
+                  "Type": "HKG"
+                },
+                {
+                  "Value": 0.015717,
+                  "Type": "HUN"
+                },
+                {
+                  "Value": 0.061248,
+                  "Type": "IDN"
+                },
+                {
+                  "Value": 0.702434,
+                  "Type": "IND"
+                },
+                {
+                  "Value": 0.354309,
+                  "Type": "IRL"
+                },
+                {
+                  "Value": 0.000055,
+                  "Type": "ISL"
+                },
+                {
+                  "Value": 0.049745,
+                  "Type": "ISR"
+                },
+                {
+                  "Value": 1.57076,
+                  "Type": "ITA"
+                },
+                {
+                  "Value": 0.000442,
+                  "Type": "JEY"
+                },
+                {
+                  "Value": 4.750469,
+                  "Type": "JPN"
+                },
+                {
+                  "Value": 0.036476,
+                  "Type": "KAZ"
+                },
+                {
+                  "Value": 1.675257,
+                  "Type": "KOR"
+                },
+                {
+                  "Value": 0.021017,
+                  "Type": "KWT"
+                },
+                {
+                  "Value": 0.000166,
+                  "Type": "LIE"
+                },
+                {
+                  "Value": 0.000663,
+                  "Type": "LTU"
+                },
+                {
+                  "Value": 0.035059,
+                  "Type": "LUX"
+                },
+                {
+                  "Value": 0.002098,
+                  "Type": "MAC"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MCO"
+                },
+                {
+                  "Value": 0.179823,
+                  "Type": "MEX"
+                },
+                {
+                  "Value": 0.000663,
+                  "Type": "MHL"
+                },
+                {
+                  "Value": 0.000055,
+                  "Type": "MLT"
+                },
+                {
+                  "Value": 0.000037,
+                  "Type": "MUS"
+                },
+                {
+                  "Value": 0.035354,
+                  "Type": "MYS"
+                },
+                {
+                  "Value": 2.963023,
+                  "Type": "NLD"
+                },
+                {
+                  "Value": 0.36513,
+                  "Type": "NOR"
+                },
+                {
+                  "Value": 0.018422,
+                  "Type": "NZL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PAK"
+                },
+                {
+                  "Value": 0.012423,
+                  "Type": "PER"
+                },
+                {
+                  "Value": 0.012533,
+                  "Type": "PHL"
+                },
+                {
+                  "Value": 0.102656,
+                  "Type": "POL"
+                },
+                {
+                  "Value": 0.005153,
+                  "Type": "PRI"
+                },
+                {
+                  "Value": 0.050003,
+                  "Type": "PRT"
+                },
+                {
+                  "Value": 0.019766,
+                  "Type": "QAT"
+                },
+                {
+                  "Value": 0.008613,
+                  "Type": "ROU"
+                },
+                {
+                  "Value": 0.000147,
+                  "Type": "RUS"
+                },
+                {
+                  "Value": 0.126434,
+                  "Type": "SAU"
+                },
+                {
+                  "Value": 0.331562,
+                  "Type": "SGP"
+                },
+                {
+                  "Value": 0.000368,
+                  "Type": "SVN"
+                },
+                {
+                  "Value": 1.071761,
+                  "Type": "SWE"
+                },
+                {
+                  "Value": 0.068499,
+                  "Type": "THA"
+                },
+                {
+                  "Value": 0.024992,
+                  "Type": "TUR"
+                },
+                {
+                  "Value": 2.348926,
+                  "Type": "TWN"
+                },
+                {
+                  "Value": 52.525069,
+                  "Type": "USA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "VGB"
+                },
+                {
+                  "Value": 0.000497,
+                  "Type": "VNM"
+                },
+                {
+                  "Value": 0.163333,
+                  "Type": "ZAF"
+                },
+                {
+                  "Value": 0.000147,
+                  "Type": "ZWE"
+                }
+              ]
+            },
+            {
+              "Type": "Equity",
+              "SalePosition": "S",
+              "NotClassified": 99.2399,
+              "BreakdownValues": [
+                {
+                  "Value": 0,
+                  "Type": "ARE"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ARG"
+                },
+                {
+                  "Value": 2.04973,
+                  "Type": "AUS"
+                },
+                {
+                  "Value": 0.002631,
+                  "Type": "AUT"
+                },
+                {
+                  "Value": 0.011841,
+                  "Type": "BEL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BHR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BMU"
+                },
+                {
+                  "Value": 0.239442,
+                  "Type": "BRA"
+                },
+                {
+                  "Value": 2.889094,
+                  "Type": "CAN"
+                },
+                {
+                  "Value": 2.714117,
+                  "Type": "CHE"
+                },
+                {
+                  "Value": 0.059203,
+                  "Type": "CHL"
+                },
+                {
+                  "Value": 2.09183,
+                  "Type": "CHN"
+                },
+                {
+                  "Value": 0.057887,
+                  "Type": "CMR"
+                },
+                {
+                  "Value": 0.001316,
+                  "Type": "COL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "CYM"
+                },
+                {
+                  "Value": 0.068412,
+                  "Type": "CYP"
+                },
+                {
+                  "Value": 0,
+                  "Type": "CZE"
+                },
+                {
+                  "Value": 3.93764,
+                  "Type": "DEU"
+                },
+                {
+                  "Value": 0.049993,
+                  "Type": "DNK"
+                },
+                {
+                  "Value": 0,
+                  "Type": "EGY"
+                },
+                {
+                  "Value": 0.0421,
+                  "Type": "ESP"
+                },
+                {
+                  "Value": 0.069728,
+                  "Type": "FIN"
+                },
+                {
+                  "Value": 3.375872,
+                  "Type": "FRA"
+                },
+                {
+                  "Value": 3.120642,
+                  "Type": "GBR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GGY"
+                },
+                {
+                  "Value": 0.005262,
+                  "Type": "GRC"
+                },
+                {
+                  "Value": 0.031575,
+                  "Type": "GTM"
+                },
+                {
+                  "Value": 0.581502,
+                  "Type": "HKG"
+                },
+                {
+                  "Value": 0.001316,
+                  "Type": "HUN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "IDN"
+                },
+                {
+                  "Value": 0.017103,
+                  "Type": "IND"
+                },
+                {
+                  "Value": 0.027628,
+                  "Type": "IRL"
+                },
+                {
+                  "Value": 0.001316,
+                  "Type": "ISL"
+                },
+                {
+                  "Value": 0.023681,
+                  "Type": "ISR"
+                },
+                {
+                  "Value": 2.383897,
+                  "Type": "ITA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "JEY"
+                },
+                {
+                  "Value": 3.336403,
+                  "Type": "JPN"
+                },
+                {
+                  "Value": 0.002631,
+                  "Type": "KAZ"
+                },
+                {
+                  "Value": 1.097224,
+                  "Type": "KOR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "KWT"
+                },
+                {
+                  "Value": 0,
+                  "Type": "LIE"
+                },
+                {
+                  "Value": 0,
+                  "Type": "LTU"
+                },
+                {
+                  "Value": 0.001316,
+                  "Type": "LUX"
+                },
+                {
+                  "Value": 0.014472,
+                  "Type": "MAC"
+                },
+                {
+                  "Value": 0.001316,
+                  "Type": "MCO"
+                },
+                {
+                  "Value": 0.005262,
+                  "Type": "MEX"
+                },
+                {
+                  "Value": 0.002631,
+                  "Type": "MHL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MLT"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MUS"
+                },
+                {
+                  "Value": 0.003947,
+                  "Type": "MYS"
+                },
+                {
+                  "Value": 1.228786,
+                  "Type": "NLD"
+                },
+                {
+                  "Value": 0.017103,
+                  "Type": "NOR"
+                },
+                {
+                  "Value": 0.001316,
+                  "Type": "NZL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PAK"
+                },
+                {
+                  "Value": 0.001316,
+                  "Type": "PER"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PHL"
+                },
+                {
+                  "Value": 0.002631,
+                  "Type": "POL"
+                },
+                {
+                  "Value": 0.027628,
+                  "Type": "PRI"
+                },
+                {
+                  "Value": 0.011841,
+                  "Type": "PRT"
+                },
+                {
+                  "Value": 0,
+                  "Type": "QAT"
+                },
+                {
+                  "Value": 0.007894,
+                  "Type": "ROU"
+                },
+                {
+                  "Value": 0.035522,
+                  "Type": "RUS"
+                },
+                {
+                  "Value": 0.051309,
+                  "Type": "SAU"
+                },
+                {
+                  "Value": 0.511775,
+                  "Type": "SGP"
+                },
+                {
+                  "Value": 0,
+                  "Type": "SVN"
+                },
+                {
+                  "Value": 1.093277,
+                  "Type": "SWE"
+                },
+                {
+                  "Value": 0,
+                  "Type": "THA"
+                },
+                {
+                  "Value": 0.034206,
+                  "Type": "TUR"
+                },
+                {
+                  "Value": 1.46165,
+                  "Type": "TWN"
+                },
+                {
+                  "Value": 67.030654,
+                  "Type": "USA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "VGB"
+                },
+                {
+                  "Value": 0,
+                  "Type": "VNM"
+                },
+                {
+                  "Value": 0.163136,
+                  "Type": "ZAF"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ZWE"
+                }
+              ]
+            },
+            {
+              "Type": "Equity",
+              "SalePosition": "L",
+              "NotClassified": 44.90316,
+              "BreakdownValues": [
+                {
+                  "Value": 0.083054,
+                  "Type": "ARE"
+                },
+                {
+                  "Value": 0.000054,
+                  "Type": "ARG"
+                },
+                {
+                  "Value": 0.771224,
+                  "Type": "AUS"
+                },
+                {
+                  "Value": 0.187615,
+                  "Type": "AUT"
+                },
+                {
+                  "Value": 0.41104,
+                  "Type": "BEL"
+                },
+                {
+                  "Value": 0.000018,
+                  "Type": "BHR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BMU"
+                },
+                {
+                  "Value": 0.592647,
+                  "Type": "BRA"
+                },
+                {
+                  "Value": 2.328446,
+                  "Type": "CAN"
+                },
+                {
+                  "Value": 3.891548,
+                  "Type": "CHE"
+                },
+                {
+                  "Value": 0.025138,
+                  "Type": "CHL"
+                },
+                {
+                  "Value": 2.000877,
+                  "Type": "CHN"
+                },
+                {
+                  "Value": 0.000327,
+                  "Type": "CMR"
+                },
+                {
+                  "Value": 0.021544,
+                  "Type": "COL"
+                },
+                {
+                  "Value": 0.000127,
+                  "Type": "CYM"
+                },
+                {
+                  "Value": 0.004283,
+                  "Type": "CYP"
+                },
+                {
+                  "Value": 0.009619,
+                  "Type": "CZE"
+                },
+                {
+                  "Value": 6.249269,
+                  "Type": "DEU"
+                },
+                {
+                  "Value": 0.821445,
+                  "Type": "DNK"
+                },
+                {
+                  "Value": 0.001506,
+                  "Type": "EGY"
+                },
+                {
+                  "Value": 1.671802,
+                  "Type": "ESP"
+                },
+                {
+                  "Value": 0.377753,
+                  "Type": "FIN"
+                },
+                {
+                  "Value": 5.131347,
+                  "Type": "FRA"
+                },
+                {
+                  "Value": 5.097189,
+                  "Type": "GBR"
+                },
+                {
+                  "Value": 0.000799,
+                  "Type": "GGY"
+                },
+                {
+                  "Value": 0.088063,
+                  "Type": "GRC"
+                },
+                {
+                  "Value": 0.004719,
+                  "Type": "GTM"
+                },
+                {
+                  "Value": 0.394614,
+                  "Type": "HKG"
+                },
+                {
+                  "Value": 0.015518,
+                  "Type": "HUN"
+                },
+                {
+                  "Value": 0.060403,
+                  "Type": "IDN"
+                },
+                {
+                  "Value": 0.69298,
+                  "Type": "IND"
+                },
+                {
+                  "Value": 0.349802,
+                  "Type": "IRL"
+                },
+                {
+                  "Value": 0.000073,
+                  "Type": "ISL"
+                },
+                {
+                  "Value": 0.049386,
+                  "Type": "ISR"
+                },
+                {
+                  "Value": 1.581978,
+                  "Type": "ITA"
+                },
+                {
+                  "Value": 0.000436,
+                  "Type": "JEY"
+                },
+                {
+                  "Value": 4.730961,
+                  "Type": "JPN"
+                },
+                {
+                  "Value": 0.036009,
+                  "Type": "KAZ"
+                },
+                {
+                  "Value": 1.667283,
+                  "Type": "KOR"
+                },
+                {
+                  "Value": 0.020727,
+                  "Type": "KWT"
+                },
+                {
+                  "Value": 0.000163,
+                  "Type": "LIE"
+                },
+                {
+                  "Value": 0.000653,
+                  "Type": "LTU"
+                },
+                {
+                  "Value": 0.034594,
+                  "Type": "LUX"
+                },
+                {
+                  "Value": 0.002269,
+                  "Type": "MAC"
+                },
+                {
+                  "Value": 0.000018,
+                  "Type": "MCO"
+                },
+                {
+                  "Value": 0.177415,
+                  "Type": "MEX"
+                },
+                {
+                  "Value": 0.00069,
+                  "Type": "MHL"
+                },
+                {
+                  "Value": 0.000054,
+                  "Type": "MLT"
+                },
+                {
+                  "Value": 0.000036,
+                  "Type": "MUS"
+                },
+                {
+                  "Value": 0.03492,
+                  "Type": "MYS"
+                },
+                {
+                  "Value": 2.939098,
+                  "Type": "NLD"
+                },
+                {
+                  "Value": 0.360329,
+                  "Type": "NOR"
+                },
+                {
+                  "Value": 0.018186,
+                  "Type": "NZL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PAK"
+                },
+                {
+                  "Value": 0.012269,
+                  "Type": "PER"
+                },
+                {
+                  "Value": 0.01236,
+                  "Type": "PHL"
+                },
+                {
+                  "Value": 0.101276,
+                  "Type": "POL"
+                },
+                {
+                  "Value": 0.005463,
+                  "Type": "PRI"
+                },
+                {
+                  "Value": 0.049477,
+                  "Type": "PRT"
+                },
+                {
+                  "Value": 0.019493,
+                  "Type": "QAT"
+                },
+                {
+                  "Value": 0.008603,
+                  "Type": "ROU"
+                },
+                {
+                  "Value": 0.000635,
+                  "Type": "RUS"
+                },
+                {
+                  "Value": 0.125397,
+                  "Type": "SAU"
+                },
+                {
+                  "Value": 0.334048,
+                  "Type": "SGP"
+                },
+                {
+                  "Value": 0.000363,
+                  "Type": "SVN"
+                },
+                {
+                  "Value": 1.072058,
+                  "Type": "SWE"
+                },
+                {
+                  "Value": 0.067554,
+                  "Type": "THA"
+                },
+                {
+                  "Value": 0.025119,
+                  "Type": "TUR"
+                },
+                {
+                  "Value": 2.336686,
+                  "Type": "TWN"
+                },
+                {
+                  "Value": 52.725184,
+                  "Type": "USA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "VGB"
+                },
+                {
+                  "Value": 0.00049,
+                  "Type": "VNM"
+                },
+                {
+                  "Value": 0.163331,
+                  "Type": "ZAF"
+                },
+                {
+                  "Value": 0.000145,
+                  "Type": "ZWE"
+                }
+              ]
+            },
+            {
+              "Type": "Bond",
+              "SalePosition": "N",
+              "NotClassified": 73.64221,
+              "BreakdownValues": [
+                {
+                  "Value": 0.056757,
+                  "Type": "AGO"
+                },
+                {
+                  "Value": 0.009978,
+                  "Type": "ALB"
+                },
+                {
+                  "Value": 0.006412,
+                  "Type": "AND"
+                },
+                {
+                  "Value": 0.158094,
+                  "Type": "ARE"
+                },
+                {
+                  "Value": 0.199903,
+                  "Type": "ARG"
+                },
+                {
+                  "Value": 0.004742,
+                  "Type": "ARM"
+                },
+                {
+                  "Value": 1.598996,
+                  "Type": "AUS"
+                },
+                {
+                  "Value": 1.041362,
+                  "Type": "AUT"
+                },
+                {
+                  "Value": 0.016959,
+                  "Type": "AZE"
+                },
+                {
+                  "Value": 1.419998,
+                  "Type": "BEL"
+                },
+                {
+                  "Value": 0.012254,
+                  "Type": "BEN"
+                },
+                {
+                  "Value": 0.067001,
+                  "Type": "BGR"
+                },
+                {
+                  "Value": 0.025192,
+                  "Type": "BHR"
+                },
+                {
+                  "Value": 0.003301,
+                  "Type": "BHS"
+                },
+                {
+                  "Value": 0.006791,
+                  "Type": "BIH"
+                },
+                {
+                  "Value": 0.01123,
+                  "Type": "BLZ"
+                },
+                {
+                  "Value": 0.00736,
+                  "Type": "BMU"
+                },
+                {
+                  "Value": 0.005463,
+                  "Type": "BOL"
+                },
+                {
+                  "Value": 0.954519,
+                  "Type": "BRA"
+                },
+                {
+                  "Value": 0.00239,
+                  "Type": "BRB"
+                },
+                {
+                  "Value": 2.548165,
+                  "Type": "CAN"
+                },
+                {
+                  "Value": 0.63025,
+                  "Type": "CHE"
+                },
+                {
+                  "Value": 0.19406,
+                  "Type": "CHL"
+                },
+                {
+                  "Value": 0.196413,
+                  "Type": "CHN"
+                },
+                {
+                  "Value": 0.076107,
+                  "Type": "CIV"
+                },
+                {
+                  "Value": 0.014265,
+                  "Type": "CMR"
+                },
+                {
+                  "Value": 0.000607,
+                  "Type": "COD"
+                },
+                {
+                  "Value": 0.018287,
+                  "Type": "COG"
+                },
+                {
+                  "Value": 0.370972,
+                  "Type": "COL"
+                },
+                {
+                  "Value": 0.044199,
+                  "Type": "CRI"
+                },
+                {
+                  "Value": 0.04659,
+                  "Type": "CYM"
+                },
+                {
+                  "Value": 0.004704,
+                  "Type": "CYP"
+                },
+                {
+                  "Value": 0.268497,
+                  "Type": "CZE"
+                },
+                {
+                  "Value": 16.827587,
+                  "Type": "DEU"
+                },
+                {
+                  "Value": 2.219799,
+                  "Type": "DNK"
+                },
+                {
+                  "Value": 0.108924,
+                  "Type": "DOM"
+                },
+                {
+                  "Value": 0.050308,
+                  "Type": "ECU"
+                },
+                {
+                  "Value": 0.087488,
+                  "Type": "EGY"
+                },
+                {
+                  "Value": 6.205035,
+                  "Type": "ESP"
+                },
+                {
+                  "Value": 0.022308,
+                  "Type": "EST"
+                },
+                {
+                  "Value": 0.929782,
+                  "Type": "FIN"
+                },
+                {
+                  "Value": 9.454928,
+                  "Type": "FRA"
+                },
+                {
+                  "Value": 0.001593,
+                  "Type": "FRO"
+                },
+                {
+                  "Value": 0.008119,
+                  "Type": "GAB"
+                },
+                {
+                  "Value": 4.149665,
+                  "Type": "GBR"
+                },
+                {
+                  "Value": 0.007095,
+                  "Type": "GEO"
+                },
+                {
+                  "Value": 0.002656,
+                  "Type": "GGY"
+                },
+                {
+                  "Value": 0.050497,
+                  "Type": "GHA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GLP"
+                },
+                {
+                  "Value": 0.290844,
+                  "Type": "GRC"
+                },
+                {
+                  "Value": 0.041506,
+                  "Type": "GTM"
+                },
+                {
+                  "Value": 0.118599,
+                  "Type": "HKG"
+                },
+                {
+                  "Value": 0.005312,
+                  "Type": "HND"
+                },
+                {
+                  "Value": 0.037598,
+                  "Type": "HRV"
+                },
+                {
+                  "Value": 0.357807,
+                  "Type": "HUN"
+                },
+                {
+                  "Value": 0.274454,
+                  "Type": "IDN"
+                },
+                {
+                  "Value": 0.003263,
+                  "Type": "IMN"
+                },
+                {
+                  "Value": 0.135444,
+                  "Type": "IND"
+                },
+                {
+                  "Value": 0.307006,
+                  "Type": "IRL"
+                },
+                {
+                  "Value": 0.000152,
+                  "Type": "IRN"
+                },
+                {
+                  "Value": 0.000493,
+                  "Type": "IRQ"
+                },
+                {
+                  "Value": 0.055012,
+                  "Type": "ISL"
+                },
+                {
+                  "Value": 0.044427,
+                  "Type": "ISR"
+                },
+                {
+                  "Value": 10.583892,
+                  "Type": "ITA"
+                },
+                {
+                  "Value": 0.023598,
+                  "Type": "JAM"
+                },
+                {
+                  "Value": 0.088816,
+                  "Type": "JEY"
+                },
+                {
+                  "Value": 0.005236,
+                  "Type": "JOR"
+                },
+                {
+                  "Value": 1.590308,
+                  "Type": "JPN"
+                },
+                {
+                  "Value": 0.040481,
+                  "Type": "KAZ"
+                },
+                {
+                  "Value": 0.045451,
+                  "Type": "KEN"
+                },
+                {
+                  "Value": 0.003984,
+                  "Type": "KGZ"
+                },
+                {
+                  "Value": 0.242812,
+                  "Type": "KOR"
+                },
+                {
+                  "Value": 0.032097,
+                  "Type": "KWT"
+                },
+                {
+                  "Value": 0.005312,
+                  "Type": "LAO"
+                },
+                {
+                  "Value": 0.003718,
+                  "Type": "LBN"
+                },
+                {
+                  "Value": 0.004477,
+                  "Type": "LIE"
+                },
+                {
+                  "Value": 0.042189,
+                  "Type": "LKA"
+                },
+                {
+                  "Value": 0.037029,
+                  "Type": "LTU"
+                },
+                {
+                  "Value": 0.494237,
+                  "Type": "LUX"
+                },
+                {
+                  "Value": 0.024054,
+                  "Type": "LVA"
+                },
+                {
+                  "Value": 0.01988,
+                  "Type": "MAC"
+                },
+                {
+                  "Value": 0.038736,
+                  "Type": "MAR"
+                },
+                {
+                  "Value": 0.000948,
+                  "Type": "MDA"
+                },
+                {
+                  "Value": 1.013211,
+                  "Type": "MEX"
+                },
+                {
+                  "Value": 0.014151,
+                  "Type": "MKD"
+                },
+                {
+                  "Value": 0.004818,
+                  "Type": "MLT"
+                },
+                {
+                  "Value": 0.007778,
+                  "Type": "MNE"
+                },
+                {
+                  "Value": 0.017983,
+                  "Type": "MNG"
+                },
+                {
+                  "Value": 0.005274,
+                  "Type": "MOZ"
+                },
+                {
+                  "Value": 0.002504,
+                  "Type": "MUS"
+                },
+                {
+                  "Value": 0.053305,
+                  "Type": "MYS"
+                },
+                {
+                  "Value": 0.003263,
+                  "Type": "NAM"
+                },
+                {
+                  "Value": 0.094887,
+                  "Type": "NGA"
+                },
+                {
+                  "Value": 3.711654,
+                  "Type": "NLD"
+                },
+                {
+                  "Value": 0.339748,
+                  "Type": "NOR"
+                },
+                {
+                  "Value": 0.098149,
+                  "Type": "NZL"
+                },
+                {
+                  "Value": 0.023219,
+                  "Type": "OMN"
+                },
+                {
+                  "Value": 0.030314,
+                  "Type": "PAK"
+                },
+                {
+                  "Value": 0.070074,
+                  "Type": "PAN"
+                },
+                {
+                  "Value": 0.134761,
+                  "Type": "PER"
+                },
+                {
+                  "Value": 0.036839,
+                  "Type": "PHL"
+                },
+                {
+                  "Value": 0.007246,
+                  "Type": "PNG"
+                },
+                {
+                  "Value": 0.58992,
+                  "Type": "POL"
+                },
+                {
+                  "Value": 0.00019,
+                  "Type": "PRI"
+                },
+                {
+                  "Value": 0.376473,
+                  "Type": "PRT"
+                },
+                {
+                  "Value": 0.039419,
+                  "Type": "PRY"
+                },
+                {
+                  "Value": 0.04124,
+                  "Type": "QAT"
+                },
+                {
+                  "Value": 0.450379,
+                  "Type": "ROU"
+                },
+                {
+                  "Value": 0.001404,
+                  "Type": "RUS"
+                },
+                {
+                  "Value": 0.002466,
+                  "Type": "RWA"
+                },
+                {
+                  "Value": 0.145346,
+                  "Type": "SAU"
+                },
+                {
+                  "Value": 0.019766,
+                  "Type": "SEN"
+                },
+                {
+                  "Value": 0.016238,
+                  "Type": "SGP"
+                },
+                {
+                  "Value": 0.023067,
+                  "Type": "SLV"
+                },
+                {
+                  "Value": 0.000911,
+                  "Type": "SMR"
+                },
+                {
+                  "Value": 0.051711,
+                  "Type": "SRB"
+                },
+                {
+                  "Value": 0.005349,
+                  "Type": "SUR"
+                },
+                {
+                  "Value": 0.098339,
+                  "Type": "SVK"
+                },
+                {
+                  "Value": 0.036991,
+                  "Type": "SVN"
+                },
+                {
+                  "Value": 1.244034,
+                  "Type": "SWE"
+                },
+                {
+                  "Value": 0.000721,
+                  "Type": "TGO"
+                },
+                {
+                  "Value": 0.030427,
+                  "Type": "THA"
+                },
+                {
+                  "Value": 0.001669,
+                  "Type": "TJK"
+                },
+                {
+                  "Value": 0.004439,
+                  "Type": "TTO"
+                },
+                {
+                  "Value": 0.00019,
+                  "Type": "TUN"
+                },
+                {
+                  "Value": 0.252601,
+                  "Type": "TUR"
+                },
+                {
+                  "Value": 0.002314,
+                  "Type": "TWN"
+                },
+                {
+                  "Value": 0.0011,
+                  "Type": "TZA"
+                },
+                {
+                  "Value": 0.021246,
+                  "Type": "UGA"
+                },
+                {
+                  "Value": 0.044844,
+                  "Type": "UKR"
+                },
+                {
+                  "Value": 0.045869,
+                  "Type": "URY"
+                },
+                {
+                  "Value": 22.885341,
+                  "Type": "USA"
+                },
+                {
+                  "Value": 0.072692,
+                  "Type": "UZB"
+                },
+                {
+                  "Value": 0.03278,
+                  "Type": "VEN"
+                },
+                {
+                  "Value": 0.005729,
+                  "Type": "VGB"
+                },
+                {
+                  "Value": 0.00148,
+                  "Type": "VNM"
+                },
+                {
+                  "Value": 2.140923,
+                  "Type": "XSN"
+                },
+                {
+                  "Value": 0.483235,
+                  "Type": "ZAF"
+                },
+                {
+                  "Value": 0.013203,
+                  "Type": "ZMB"
+                }
+              ]
+            },
+            {
+              "Type": "Bond",
+              "SalePosition": "S",
+              "NotClassified": 97.16965,
+              "BreakdownValues": [
+                {
+                  "Value": 0,
+                  "Type": "AGO"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ALB"
+                },
+                {
+                  "Value": 0,
+                  "Type": "AND"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ARE"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ARG"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ARM"
+                },
+                {
+                  "Value": 2.771035,
+                  "Type": "AUS"
+                },
+                {
+                  "Value": 0,
+                  "Type": "AUT"
+                },
+                {
+                  "Value": 0,
+                  "Type": "AZE"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BEL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BEN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BGR"
+                },
+                {
+                  "Value": 0.072076,
+                  "Type": "BHR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BHS"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BIH"
+                },
+                {
+                  "Value": 2.058756,
+                  "Type": "BLZ"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BMU"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BOL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BRA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "BRB"
+                },
+                {
+                  "Value": 0.668469,
+                  "Type": "CAN"
+                },
+                {
+                  "Value": 0.00212,
+                  "Type": "CHE"
+                },
+                {
+                  "Value": 0.164997,
+                  "Type": "CHL"
+                },
+                {
+                  "Value": 0.025085,
+                  "Type": "CHN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "CIV"
+                },
+                {
+                  "Value": 0,
+                  "Type": "CMR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "COD"
+                },
+                {
+                  "Value": 0,
+                  "Type": "COG"
+                },
+                {
+                  "Value": 0.142739,
+                  "Type": "COL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "CRI"
+                },
+                {
+                  "Value": 0,
+                  "Type": "CYM"
+                },
+                {
+                  "Value": 0,
+                  "Type": "CYP"
+                },
+                {
+                  "Value": 0.41161,
+                  "Type": "CZE"
+                },
+                {
+                  "Value": 13.811719,
+                  "Type": "DEU"
+                },
+                {
+                  "Value": 0,
+                  "Type": "DNK"
+                },
+                {
+                  "Value": 0,
+                  "Type": "DOM"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ECU"
+                },
+                {
+                  "Value": 0,
+                  "Type": "EGY"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ESP"
+                },
+                {
+                  "Value": 0,
+                  "Type": "EST"
+                },
+                {
+                  "Value": 0,
+                  "Type": "FIN"
+                },
+                {
+                  "Value": 26.324306,
+                  "Type": "FRA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "FRO"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GAB"
+                },
+                {
+                  "Value": 7.84214,
+                  "Type": "GBR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GEO"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GGY"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GHA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GLP"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GRC"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GTM"
+                },
+                {
+                  "Value": 0,
+                  "Type": "HKG"
+                },
+                {
+                  "Value": 0,
+                  "Type": "HND"
+                },
+                {
+                  "Value": 0,
+                  "Type": "HRV"
+                },
+                {
+                  "Value": 0.211635,
+                  "Type": "HUN"
+                },
+                {
+                  "Value": 0.010246,
+                  "Type": "IDN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "IMN"
+                },
+                {
+                  "Value": 0.078436,
+                  "Type": "IND"
+                },
+                {
+                  "Value": 5.73392,
+                  "Type": "IRL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "IRN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "IRQ"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ISL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ISR"
+                },
+                {
+                  "Value": 0.388645,
+                  "Type": "ITA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "JAM"
+                },
+                {
+                  "Value": 0,
+                  "Type": "JEY"
+                },
+                {
+                  "Value": 0,
+                  "Type": "JOR"
+                },
+                {
+                  "Value": 1.580723,
+                  "Type": "JPN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "KAZ"
+                },
+                {
+                  "Value": 0,
+                  "Type": "KEN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "KGZ"
+                },
+                {
+                  "Value": 0.068543,
+                  "Type": "KOR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "KWT"
+                },
+                {
+                  "Value": 0,
+                  "Type": "LAO"
+                },
+                {
+                  "Value": 0,
+                  "Type": "LBN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "LIE"
+                },
+                {
+                  "Value": 0,
+                  "Type": "LKA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "LTU"
+                },
+                {
+                  "Value": 0.078082,
+                  "Type": "LUX"
+                },
+                {
+                  "Value": 0,
+                  "Type": "LVA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MAC"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MAR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MDA"
+                },
+                {
+                  "Value": 0.502058,
+                  "Type": "MEX"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MKD"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MLT"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MNE"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MNG"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MOZ"
+                },
+                {
+                  "Value": 0,
+                  "Type": "MUS"
+                },
+                {
+                  "Value": 0.071723,
+                  "Type": "MYS"
+                },
+                {
+                  "Value": 0,
+                  "Type": "NAM"
+                },
+                {
+                  "Value": 0,
+                  "Type": "NGA"
+                },
+                {
+                  "Value": 0.00212,
+                  "Type": "NLD"
+                },
+                {
+                  "Value": 0.003533,
+                  "Type": "NOR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "NZL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "OMN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PAK"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PAN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PER"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PHL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PNG"
+                },
+                {
+                  "Value": 0.28689,
+                  "Type": "POL"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PRI"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PRT"
+                },
+                {
+                  "Value": 0,
+                  "Type": "PRY"
+                },
+                {
+                  "Value": 0,
+                  "Type": "QAT"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ROU"
+                },
+                {
+                  "Value": 0,
+                  "Type": "RUS"
+                },
+                {
+                  "Value": 0,
+                  "Type": "RWA"
+                },
+                {
+                  "Value": 0.103167,
+                  "Type": "SAU"
+                },
+                {
+                  "Value": 0,
+                  "Type": "SEN"
+                },
+                {
+                  "Value": 0.177363,
+                  "Type": "SGP"
+                },
+                {
+                  "Value": 0,
+                  "Type": "SLV"
+                },
+                {
+                  "Value": 0,
+                  "Type": "SMR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "SRB"
+                },
+                {
+                  "Value": 0,
+                  "Type": "SUR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "SVK"
+                },
+                {
+                  "Value": 0,
+                  "Type": "SVN"
+                },
+                {
+                  "Value": 0.011306,
+                  "Type": "SWE"
+                },
+                {
+                  "Value": 0,
+                  "Type": "TGO"
+                },
+                {
+                  "Value": 0.212341,
+                  "Type": "THA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "TJK"
+                },
+                {
+                  "Value": 0,
+                  "Type": "TTO"
+                },
+                {
+                  "Value": 0,
+                  "Type": "TUN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "TUR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "TWN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "TZA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "UGA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "UKR"
+                },
+                {
+                  "Value": 0,
+                  "Type": "URY"
+                },
+                {
+                  "Value": 36.019927,
+                  "Type": "USA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "UZB"
+                },
+                {
+                  "Value": 0,
+                  "Type": "VEN"
+                },
+                {
+                  "Value": 0,
+                  "Type": "VGB"
+                },
+                {
+                  "Value": 0,
+                  "Type": "VNM"
+                },
+                {
+                  "Value": 0,
+                  "Type": "XSN"
+                },
+                {
+                  "Value": 0.164291,
+                  "Type": "ZAF"
+                },
+                {
+                  "Value": 0,
+                  "Type": "ZMB"
+                }
+              ]
+            },
+            {
+              "Type": "Bond",
+              "SalePosition": "L",
+              "NotClassified": 70.81186,
+              "BreakdownValues": [
+                {
+                  "Value": 0.051254,
+                  "Type": "AGO"
+                },
+                {
+                  "Value": 0.009011,
+                  "Type": "ALB"
+                },
+                {
+                  "Value": 0.00579,
+                  "Type": "AND"
+                },
+                {
+                  "Value": 0.142763,
+                  "Type": "ARE"
+                },
+                {
+                  "Value": 0.180519,
+                  "Type": "ARG"
+                },
+                {
+                  "Value": 0.004283,
+                  "Type": "ARM"
+                },
+                {
+                  "Value": 1.712648,
+                  "Type": "AUS"
+                },
+                {
+                  "Value": 0.940382,
+                  "Type": "AUT"
+                },
+                {
+                  "Value": 0.015314,
+                  "Type": "AZE"
+                },
+                {
+                  "Value": 1.282302,
+                  "Type": "BEL"
+                },
+                {
+                  "Value": 0.011066,
+                  "Type": "BEN"
+                },
+                {
+                  "Value": 0.060504,
+                  "Type": "BGR"
+                },
+                {
+                  "Value": 0.029738,
+                  "Type": "BHR"
+                },
+                {
+                  "Value": 0.002981,
+                  "Type": "BHS"
+                },
+                {
+                  "Value": 0.006133,
+                  "Type": "BIH"
+                },
+                {
+                  "Value": 0.209777,
+                  "Type": "BLZ"
+                },
+                {
+                  "Value": 0.006647,
+                  "Type": "BMU"
+                },
+                {
+                  "Value": 0.004934,
+                  "Type": "BOL"
+                },
+                {
+                  "Value": 0.86196,
+                  "Type": "BRA"
+                },
+                {
+                  "Value": 0.002158,
+                  "Type": "BRB"
+                },
+                {
+                  "Value": 2.365892,
+                  "Type": "CAN"
+                },
+                {
+                  "Value": 0.569341,
+                  "Type": "CHE"
+                },
+                {
+                  "Value": 0.191242,
+                  "Type": "CHL"
+                },
+                {
+                  "Value": 0.179799,
+                  "Type": "CHN"
+                },
+                {
+                  "Value": 0.068727,
+                  "Type": "CIV"
+                },
+                {
+                  "Value": 0.012882,
+                  "Type": "CMR"
+                },
+                {
+                  "Value": 0.000548,
+                  "Type": "COD"
+                },
+                {
+                  "Value": 0.016514,
+                  "Type": "COG"
+                },
+                {
+                  "Value": 0.34884,
+                  "Type": "COL"
+                },
+                {
+                  "Value": 0.039913,
+                  "Type": "CRI"
+                },
+                {
+                  "Value": 0.042072,
+                  "Type": "CYM"
+                },
+                {
+                  "Value": 0.004248,
+                  "Type": "CYP"
+                },
+                {
+                  "Value": 0.282375,
+                  "Type": "CZE"
+                },
+                {
+                  "Value": 16.535141,
+                  "Type": "DEU"
+                },
+                {
+                  "Value": 2.004547,
+                  "Type": "DNK"
+                },
+                {
+                  "Value": 0.098362,
+                  "Type": "DOM"
+                },
+                {
+                  "Value": 0.045429,
+                  "Type": "ECU"
+                },
+                {
+                  "Value": 0.079005,
+                  "Type": "EGY"
+                },
+                {
+                  "Value": 5.603338,
+                  "Type": "ESP"
+                },
+                {
+                  "Value": 0.020145,
+                  "Type": "EST"
+                },
+                {
+                  "Value": 0.839622,
+                  "Type": "FIN"
+                },
+                {
+                  "Value": 11.090738,
+                  "Type": "FRA"
+                },
+                {
+                  "Value": 0.001439,
+                  "Type": "FRO"
+                },
+                {
+                  "Value": 0.007332,
+                  "Type": "GAB"
+                },
+                {
+                  "Value": 4.507721,
+                  "Type": "GBR"
+                },
+                {
+                  "Value": 0.006407,
+                  "Type": "GEO"
+                },
+                {
+                  "Value": 0.002398,
+                  "Type": "GGY"
+                },
+                {
+                  "Value": 0.045601,
+                  "Type": "GHA"
+                },
+                {
+                  "Value": 0,
+                  "Type": "GLP"
+                },
+                {
+                  "Value": 0.262641,
+                  "Type": "GRC"
+                },
+                {
+                  "Value": 0.037481,
+                  "Type": "GTM"
+                },
+                {
+                  "Value": 0.107098,
+                  "Type": "HKG"
+                },
+                {
+                  "Value": 0.004796,
+                  "Type": "HND"
+                },
+                {
+                  "Value": 0.033952,
+                  "Type": "HRV"
+                },
+                {
+                  "Value": 0.343633,
+                  "Type": "HUN"
+                },
+                {
+                  "Value": 0.248834,
+                  "Type": "IDN"
+                },
+                {
+                  "Value": 0.002946,
+                  "Type": "IMN"
+                },
+                {
+                  "Value": 0.129916,
+                  "Type": "IND"
+                },
+                {
+                  "Value": 0.833249,
+                  "Type": "IRL"
+                },
+                {
+                  "Value": 0.000137,
+                  "Type": "IRN"
+                },
+                {
+                  "Value": 0.000445,
+                  "Type": "IRQ"
+                },
+                {
+                  "Value": 0.049678,
+                  "Type": "ISL"
+                },
+                {
+                  "Value": 0.040119,
+                  "Type": "ISR"
+                },
+                {
+                  "Value": 9.595267,
+                  "Type": "ITA"
+                },
+                {
+                  "Value": 0.02131,
+                  "Type": "JAM"
+                },
+                {
+                  "Value": 0.080204,
+                  "Type": "JEY"
+                },
+                {
+                  "Value": 0.004728,
+                  "Type": "JOR"
+                },
+                {
+                  "Value": 1.589378,
+                  "Type": "JPN"
+                },
+                {
+                  "Value": 0.036556,
+                  "Type": "KAZ"
+                },
+                {
+                  "Value": 0.041044,
+                  "Type": "KEN"
+                },
+                {
+                  "Value": 0.003597,
+                  "Type": "KGZ"
+                },
+                {
+                  "Value": 0.225914,
+                  "Type": "KOR"
+                },
+                {
+                  "Value": 0.028984,
+                  "Type": "KWT"
+                },
+                {
+                  "Value": 0.004796,
+                  "Type": "LAO"
+                },
+                {
+                  "Value": 0.003358,
+                  "Type": "LBN"
+                },
+                {
+                  "Value": 0.004043,
+                  "Type": "LIE"
+                },
+                {
+                  "Value": 0.038098,
+                  "Type": "LKA"
+                },
+                {
+                  "Value": 0.033438,
+                  "Type": "LTU"
+                },
+                {
+                  "Value": 0.453883,
+                  "Type": "LUX"
+                },
+                {
+                  "Value": 0.021721,
+                  "Type": "LVA"
+                },
+                {
+                  "Value": 0.017952,
+                  "Type": "MAC"
+                },
+                {
+                  "Value": 0.03498,
+                  "Type": "MAR"
+                },
+                {
+                  "Value": 0.000857,
+                  "Type": "MDA"
+                },
+                {
+                  "Value": 0.963645,
+                  "Type": "MEX"
+                },
+                {
+                  "Value": 0.012779,
+                  "Type": "MKD"
+                },
+                {
+                  "Value": 0.004351,
+                  "Type": "MLT"
+                },
+                {
+                  "Value": 0.007023,
+                  "Type": "MNE"
+                },
+                {
+                  "Value": 0.016239,
+                  "Type": "MNG"
+                },
+                {
+                  "Value": 0.004762,
+                  "Type": "MOZ"
+                },
+                {
+                  "Value": 0.002261,
+                  "Type": "MUS"
+                },
+                {
+                  "Value": 0.055091,
+                  "Type": "MYS"
+                },
+                {
+                  "Value": 0.002946,
+                  "Type": "NAM"
+                },
+                {
+                  "Value": 0.085685,
+                  "Type": "NGA"
+                },
+                {
+                  "Value": 3.351944,
+                  "Type": "NLD"
+                },
+                {
+                  "Value": 0.307145,
+                  "Type": "NOR"
+                },
+                {
+                  "Value": 0.088632,
+                  "Type": "NZL"
+                },
+                {
+                  "Value": 0.020967,
+                  "Type": "OMN"
+                },
+                {
+                  "Value": 0.027374,
+                  "Type": "PAK"
+                },
+                {
+                  "Value": 0.063279,
+                  "Type": "PAN"
+                },
+                {
+                  "Value": 0.121693,
+                  "Type": "PER"
+                },
+                {
+                  "Value": 0.033267,
+                  "Type": "PHL"
+                },
+                {
+                  "Value": 0.006544,
+                  "Type": "PNG"
+                },
+                {
+                  "Value": 0.560536,
+                  "Type": "POL"
+                },
+                {
+                  "Value": 0.000171,
+                  "Type": "PRI"
+                },
+                {
+                  "Value": 0.339967,
+                  "Type": "PRT"
+                },
+                {
+                  "Value": 0.035597,
+                  "Type": "PRY"
+                },
+                {
+                  "Value": 0.037241,
+                  "Type": "QAT"
+                },
+                {
+                  "Value": 0.406706,
+                  "Type": "ROU"
+                },
+                {
+                  "Value": 0.001268,
+                  "Type": "RUS"
+                },
+                {
+                  "Value": 0.002227,
+                  "Type": "RWA"
+                },
+                {
+                  "Value": 0.141256,
+                  "Type": "SAU"
+                },
+                {
+                  "Value": 0.01785,
+                  "Type": "SEN"
+                },
+                {
+                  "Value": 0.031862,
+                  "Type": "SGP"
+                },
+                {
+                  "Value": 0.02083,
+                  "Type": "SLV"
+                },
+                {
+                  "Value": 0.000822,
+                  "Type": "SMR"
+                },
+                {
+                  "Value": 0.046697,
+                  "Type": "SRB"
+                },
+                {
+                  "Value": 0.004831,
+                  "Type": "SUR"
+                },
+                {
+                  "Value": 0.088803,
+                  "Type": "SVK"
+                },
+                {
+                  "Value": 0.033404,
+                  "Type": "SVN"
+                },
+                {
+                  "Value": 1.124498,
+                  "Type": "SWE"
+                },
+                {
+                  "Value": 0.000651,
+                  "Type": "TGO"
+                },
+                {
+                  "Value": 0.048067,
+                  "Type": "THA"
+                },
+                {
+                  "Value": 0.001507,
+                  "Type": "TJK"
+                },
+                {
+                  "Value": 0.004008,
+                  "Type": "TTO"
+                },
+                {
+                  "Value": 0.000171,
+                  "Type": "TUN"
+                },
+                {
+                  "Value": 0.228106,
+                  "Type": "TUR"
+                },
+                {
+                  "Value": 0.00209,
+                  "Type": "TWN"
+                },
+                {
+                  "Value": 0.000994,
+                  "Type": "TZA"
+                },
+                {
+                  "Value": 0.019186,
+                  "Type": "UGA"
+                },
+                {
+                  "Value": 0.040496,
+                  "Type": "UKR"
+                },
+                {
+                  "Value": 0.041421,
+                  "Type": "URY"
+                },
+                {
+                  "Value": 24.158991,
+                  "Type": "USA"
+                },
+                {
+                  "Value": 0.065643,
+                  "Type": "UZB"
+                },
+                {
+                  "Value": 0.029601,
+                  "Type": "VEN"
+                },
+                {
+                  "Value": 0.005173,
+                  "Type": "VGB"
+                },
+                {
+                  "Value": 0.001336,
+                  "Type": "VNM"
+                },
+                {
+                  "Value": 1.933319,
+                  "Type": "XSN"
+                },
+                {
+                  "Value": 0.452307,
+                  "Type": "ZAF"
+                },
+                {
+                  "Value": 0.011923,
+                  "Type": "ZMB"
+                }
+              ]
+            }
+          ],
+          "EquityStatistics": {
+            "StyleBox": 2,
+            "StyleScore": 146.37026,
+            "SizeScore": 282.59259,
+            "ProspectiveEarningsYield": 14.01164,
+            "ProspectiveBookValueYield": 2.72594,
+            "ProspectiveRevenueYield": 1.66025,
+            "ProspectiveCashFlowYield": 8.9,
+            "ProspectiveDividendYield": 2.04627,
+            "Forecasted5YearEarningsGrowth": 16.56355,
+            "ForecastedEarningsGrowth": 12.17942,
+            "ForecastedBookValueGrowth": 8.92319,
+            "ForecastedRevenueGrowth": 8.39702,
+            "ForecastedCashFlowGrowth": 12.97273,
+            "MarketCapital": 153372.8419,
+            "DTC": 40.58494,
+            "ROA": 14.28335,
+            "ROE": 29.0962,
+            "NetMargin": 23.24784,
+            "EarningsYield": 0.06041,
+            "BookValueYield": 0.33668,
+            "RevenueYield": 0.44116,
+            "CashFlowYield": 0.09082,
+            "Past3YearEarningsGrowth": 17.44775,
+            "EconomicMoatScore": 3.649,
+            "FreeCashFlowYield": 0.04788,
+            "ROIC": 25.24116,
+            "FinancialHealthGrade": 41.54978,
+            "ProfitabilityGrade": 36.5856,
+            "GrowthGrade": 37.54161,
+            "CashReturn": -6.50551
+          },
+          "BondStatistics": None,
+          "PortfolioHoldings": [
+            {
+              "Id": "E0USA00A05",
+              "ExternalId": None,
+              "DetailHoldingTypeId": "E",
+              "ExternalName": "Microsoft Corp",
+              "PerformanceId": "0P000003MH",
+              "ISIN": "US5949181045",
+              "CurrencyId": "EUR",
+              "CUSIP": "594918104",
+              "CountryId": "USA",
+              "SecurityName": "Microsoft Corp",
+              "Weighting": 2.11572,
+              "IndustryId": 31110030,
+              "MarketValue": 17456665,
+              "GlobalSectorId": "311",
+              "NumberOfShare": 38948,
+              "ShareChange": -1419,
+              "MaturityDate": None,
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": None,
+              "GICSIndustryId": "45103020"
+            },
+            {
+              "Id": "B1000L5YMU",
+              "ExternalId": None,
+              "DetailHoldingTypeId": "GS",
+              "ExternalName": "Italy (Republic Of)",
+              "PerformanceId": None,
+              "ISIN": "IT0005695256",
+              "CurrencyId": "EUR",
+              "CUSIP": "T6031QFB2",
+              "CountryId": "ITA",
+              "SecurityName": "Italy (Republic Of)",
+              "Weighting": 1.74829,
+              "IndustryId": None,
+              "MarketValue": 14425044,
+              "GlobalSectorId": None,
+              "NumberOfShare": 14536074,
+              "ShareChange": 984693,
+              "MaturityDate": "2027-02-12",
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": "101010",
+              "GICSIndustryId": None
+            },
+            {
+              "Id": None,
+              "ExternalId": None,
+              "DetailHoldingTypeId": "TF",
+              "ExternalName": "2 Year Treasury Note Future Dec 26",
+              "PerformanceId": None,
+              "ISIN": None,
+              "CurrencyId": "EUR",
+              "CUSIP": None,
+              "CountryId": "USA",
+              "SecurityName": "2 Year Treasury Note Future Dec 26",
+              "Weighting": 1.69136,
+              "IndustryId": None,
+              "MarketValue": 13955245,
+              "GlobalSectorId": None,
+              "NumberOfShare": 12981106,
+              "ShareChange": 681069,
+              "MaturityDate": "2026-12-31",
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": "102040",
+              "GICSIndustryId": None
+            },
+            {
+              "Id": "E0USA01191",
+              "ExternalId": None,
+              "DetailHoldingTypeId": "E",
+              "ExternalName": "NVIDIA Corp",
+              "PerformanceId": "0P000003RE",
+              "ISIN": "US67066G1040",
+              "CurrencyId": "EUR",
+              "CUSIP": "67066G104",
+              "CountryId": "USA",
+              "SecurityName": "NVIDIA Corp",
+              "Weighting": 1.63375,
+              "IndustryId": 31130020,
+              "MarketValue": 13479916,
+              "GlobalSectorId": "311",
+              "NumberOfShare": 76547,
+              "ShareChange": 1825,
+              "MaturityDate": None,
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": None,
+              "GICSIndustryId": "45301020"
+            },
+            {
+              "Id": "F00001FKF3",
+              "ExternalId": None,
+              "DetailHoldingTypeId": "FO",
+              "ExternalName": "GS Enh Ind Sust Glob Eq Fund I NL Z Dis",
+              "PerformanceId": None,
+              "ISIN": "NL0015001BM0",
+              "CurrencyId": "EUR",
+              "CUSIP": None,
+              "CountryId": "NLD",
+              "SecurityName": "GS Enh Ind Sust Glob Eq Fund I NL Z Dis",
+              "Weighting": 1.55188,
+              "IndustryId": None,
+              "MarketValue": 12804427,
+              "GlobalSectorId": None,
+              "NumberOfShare": 1583,
+              "ShareChange": 19,
+              "MaturityDate": None,
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": None,
+              "GICSIndustryId": None
+            },
+            {
+              "Id": "F000014A1A",
+              "ExternalId": None,
+              "DetailHoldingTypeId": "FO",
+              "ExternalName": "Danske Invest Global PS Opportunity X",
+              "PerformanceId": None,
+              "ISIN": "LU2025548905",
+              "CurrencyId": "EUR",
+              "CUSIP": None,
+              "CountryId": "LUX",
+              "SecurityName": "Danske Invest Global PS Opportunity X",
+              "Weighting": 1.4431,
+              "IndustryId": None,
+              "MarketValue": 11906914,
+              "GlobalSectorId": None,
+              "NumberOfShare": 64301,
+              "ShareChange": 769,
+              "MaturityDate": None,
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": None,
+              "GICSIndustryId": None
+            },
+            {
+              "Id": None,
+              "ExternalId": None,
+              "DetailHoldingTypeId": "EL",
+              "ExternalName": "E-mini S&P 500 Future Dec 26",
+              "PerformanceId": None,
+              "ISIN": None,
+              "CurrencyId": "EUR",
+              "CUSIP": None,
+              "CountryId": "USA",
+              "SecurityName": "E-mini S&P 500 Future Dec 26",
+              "Weighting": 1.41572,
+              "IndustryId": None,
+              "MarketValue": 11681010,
+              "GlobalSectorId": None,
+              "NumberOfShare": 43,
+              "ShareChange": -1,
+              "MaturityDate": "2026-12-18",
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": None,
+              "GICSIndustryId": None
+            },
+            {
+              "Id": "F00000QSL0",
+              "ExternalId": None,
+              "DetailHoldingTypeId": "FE",
+              "ExternalName": "Xtrackers MSCI AC World Scr ETF 1C",
+              "PerformanceId": None,
+              "ISIN": "IE00BGHQ0G80",
+              "CurrencyId": "EUR",
+              "CUSIP": None,
+              "CountryId": "IRL",
+              "SecurityName": "Xtrackers MSCI AC World Scr ETF 1C",
+              "Weighting": 1.29714,
+              "IndustryId": None,
+              "MarketValue": 10702617,
+              "GlobalSectorId": None,
+              "NumberOfShare": 210402,
+              "ShareChange": 3470,
+              "MaturityDate": None,
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": None,
+              "GICSIndustryId": None
+            },
+            {
+              "Id": "F00001R4TC",
+              "ExternalId": None,
+              "DetailHoldingTypeId": "FO",
+              "ExternalName": "Enhanced Index Emerging Markets Eq - Z",
+              "PerformanceId": None,
+              "ISIN": "NL0015001BK4",
+              "CurrencyId": "EUR",
+              "CUSIP": None,
+              "CountryId": "NLD",
+              "SecurityName": "Enhanced Index Emerging Markets Eq - Z",
+              "Weighting": 1.20781,
+              "IndustryId": None,
+              "MarketValue": 9965573,
+              "GlobalSectorId": None,
+              "NumberOfShare": 1009,
+              "ShareChange": 12,
+              "MaturityDate": None,
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": None,
+              "GICSIndustryId": None
+            },
+            {
+              "Id": "E0USA04B8G",
+              "ExternalId": None,
+              "DetailHoldingTypeId": "E",
+              "ExternalName": "Alphabet Inc Class A",
+              "PerformanceId": "0P000002HD",
+              "ISIN": "US02079K3059",
+              "CurrencyId": "EUR",
+              "CUSIP": "02079K305",
+              "CountryId": "USA",
+              "SecurityName": "Alphabet Inc Class A",
+              "Weighting": 1.05377,
+              "IndustryId": 30830010,
+              "MarketValue": 8694590,
+              "GlobalSectorId": "308",
+              "NumberOfShare": 32474,
+              "ShareChange": 1850,
+              "MaturityDate": None,
+              "LocalCurrencyCode": None,
+              "SecondarySectorId": None,
+              "GICSIndustryId": "50203010"
+            }
+          ],
+          "HoldingAggregates": [
+            {
+              "NumberOfHolding": 1008,
+              "SalePosition": "N",
+              "HoldingsType": None
+            },
+            {
+              "NumberOfHolding": 926,
+              "SalePosition": "L",
+              "HoldingsType": None
+            },
+            {
+              "NumberOfHolding": 82,
+              "SalePosition": "S",
+              "HoldingsType": None
+            },
+            {
+              "NumberOfHolding": 1008,
+              "SalePosition": "N",
+              "HoldingsType": None
+            },
+            {
+              "NumberOfHolding": 292,
+              "SalePosition": "N",
+              "HoldingsType": "Stock"
+            },
+            {
+              "NumberOfHolding": 281,
+              "SalePosition": "L",
+              "HoldingsType": "Stock"
+            },
+            {
+              "NumberOfHolding": 11,
+              "SalePosition": "S",
+              "HoldingsType": "Stock"
+            },
+            {
+              "NumberOfHolding": 292,
+              "SalePosition": "N",
+              "HoldingsType": "Stock"
+            },
+            {
+              "NumberOfHolding": 250,
+              "SalePosition": "N",
+              "HoldingsType": "Bond"
+            },
+            {
+              "NumberOfHolding": 239,
+              "SalePosition": "L",
+              "HoldingsType": "Bond"
+            },
+            {
+              "NumberOfHolding": 11,
+              "SalePosition": "S",
+              "HoldingsType": "Bond"
+            },
+            {
+              "NumberOfHolding": 250,
+              "SalePosition": "N",
+              "HoldingsType": "Bond"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "F000015CBQ",
+      "GlobalAssetClassId": None,
+      "Type": "CategoryPrimaryIndex",
+      "Name": "Morningstar EU Mod Gbl Tgt Alloc NR EUR",
+      "TrailingPerformance": [
+        {
+          "CurrencyId": "EUR",
+          "Date": "2026-12-23T00:00:00",
+          "StartDate": None,
+          "Type": "DayEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 3516.9743,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 1.00283,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D0"
+            },
+            {
+              "Value": 0.43066,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D1"
+            },
+            {
+              "Value": 8.46156,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 2.08632,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "W1"
+            },
+            {
+              "Value": 2.18829,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": 1.64944,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.0285,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 8.43116,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 8.43116,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 8.76318,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.60535,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.4912,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 3516.9743,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 1.00283,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D0"
+            },
+            {
+              "Value": 0.43066,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D1"
+            },
+            {
+              "Value": 8.46156,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 2.08632,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "W1"
+            },
+            {
+              "Value": 2.18829,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": 1.64944,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.0285,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 8.43116,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 8.43116,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 8.76318,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.60535,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.4912,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "GBP",
+          "Date": "2026-12-23T00:00:00",
+          "StartDate": None,
+          "Type": "DayEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 2945.965387,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 1.345835,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D0"
+            },
+            {
+              "Value": 0.549138,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D1"
+            },
+            {
+              "Value": 4.0483,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 1.971401,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "W1"
+            },
+            {
+              "Value": 2.266671,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -0.944833,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.879297,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 4.004963,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 4.004963,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 7.5617,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.460151,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.293414,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "EUR",
+          "Date": "2026-11-30T00:00:00",
+          "StartDate": None,
+          "Type": "MonthEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 3482.05511,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 7.38467,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 0.11783,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": 0.41235,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.36514,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 7.40264,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 7.40264,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 9.48234,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.65713,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.61268,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 3482.05511,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 7.38467,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 0.11783,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": 0.41235,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.36514,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 7.40264,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 7.40264,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 9.48234,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.65713,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.61268,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "GBP",
+          "Date": "2026-11-30T00:00:00",
+          "StartDate": None,
+          "Type": "MonthEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 2906.84398,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 2.666573,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 0.302501,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -2.160886,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.25552,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 2.364878,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 2.364878,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 8.32387,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.260898,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.434198,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "EUR",
+          "Date": "2026-09-30T00:00:00",
+          "StartDate": None,
+          "Type": "QuarterEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 3441.96174,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 6.14821,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -0.74382,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -0.73587,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 6.87743,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 8.38675,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 8.38675,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 9.94547,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.90126,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.53026,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            },
+            {
+              "Value": 3441.96174,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 6.14821,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -0.74382,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -0.73587,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 6.87743,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 8.38675,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 8.38675,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 9.94547,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.90126,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.53026,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "GBP",
+          "Date": "2026-09-30T00:00:00",
+          "StartDate": None,
+          "Type": "QuarterEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 2942.946127,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 3.941659,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -0.945747,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -1.472104,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 4.587447,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 6.17951,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 6.17951,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 9.418465,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.790822,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.40638,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "USD",
+          "Date": "2026-12-23T00:00:00",
+          "StartDate": None,
+          "Type": "DayEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 3752.439904,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": -0.932631,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D0"
+            },
+            {
+              "Value": 0.125269,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "D1"
+            },
+            {
+              "Value": -1.466332,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": 1.94799,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "W1"
+            },
+            {
+              "Value": 0.060026,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -4.876297,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -4.362637,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": -1.74847,
+              "Annualized": None,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -1.74847,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 7.62239,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 3.395363,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.699175,
+              "Annualized": True,
+              "Date": "2026-12-23T00:00:00",
+              "TimePeriod": "M120"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "USD",
+          "Date": "2026-11-30T00:00:00",
+          "StartDate": None,
+          "Type": "MonthEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 3787.765678,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": -0.53873,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -2.438236,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -5.967666,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -5.51096,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 0.669602,
+              "Annualized": None,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 0.669602,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 9.371868,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 3.944611,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.878368,
+              "Annualized": True,
+              "Date": "2026-11-30T00:00:00",
+              "TimePeriod": "M120"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "USD",
+          "Date": "2026-09-30T00:00:00",
+          "StartDate": None,
+          "Type": "QuarterEnd",
+          "Frequency": None,
+          "TimePeriod": None,
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 3909.543094,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "ClosePrice"
+            },
+            {
+              "Value": 2.658967,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M0"
+            },
+            {
+              "Value": -2.944502,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M1"
+            },
+            {
+              "Value": -1.383049,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 5.359974,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M6"
+            },
+            {
+              "Value": 4.774679,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 4.774679,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 12.551905,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M36"
+            },
+            {
+              "Value": 4.479662,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M60"
+            },
+            {
+              "Value": 5.642871,
+              "Annualized": True,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M120"
+            }
+          ]
+        }
+      ],
+      "HistoricalPerformanceSeries": [
+        {
+          "CurrencyId": "EUR",
+          "Date": None,
+          "StartDate": "2008-01-01T00:00:00",
+          "Type": None,
+          "Frequency": "Q",
+          "TimePeriod": "M3",
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": -0.73587,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 7.66974,
+              "Annualized": None,
+              "Date": "2026-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.68229,
+              "Annualized": None,
+              "Date": "2026-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.10888,
+              "Annualized": None,
+              "Date": "2025-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.42224,
+              "Annualized": None,
+              "Date": "2025-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.06552,
+              "Annualized": None,
+              "Date": "2025-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.20575,
+              "Annualized": None,
+              "Date": "2025-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.7859,
+              "Annualized": None,
+              "Date": "2024-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.92464,
+              "Annualized": None,
+              "Date": "2024-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.3479,
+              "Annualized": None,
+              "Date": "2024-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 4.70457,
+              "Annualized": None,
+              "Date": "2024-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 5.76543,
+              "Annualized": None,
+              "Date": "2023-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.21914,
+              "Annualized": None,
+              "Date": "2023-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.33835,
+              "Annualized": None,
+              "Date": "2023-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.80341,
+              "Annualized": None,
+              "Date": "2023-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.61249,
+              "Annualized": None,
+              "Date": "2022-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.56247,
+              "Annualized": None,
+              "Date": "2022-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -7.47137,
+              "Annualized": None,
+              "Date": "2022-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -4.25316,
+              "Annualized": None,
+              "Date": "2022-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.84243,
+              "Annualized": None,
+              "Date": "2021-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 0.5795,
+              "Annualized": None,
+              "Date": "2021-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.32594,
+              "Annualized": None,
+              "Date": "2021-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.332,
+              "Annualized": None,
+              "Date": "2021-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 5.75057,
+              "Annualized": None,
+              "Date": "2020-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.72382,
+              "Annualized": None,
+              "Date": "2020-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 8.64914,
+              "Annualized": None,
+              "Date": "2020-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -10.82304,
+              "Annualized": None,
+              "Date": "2020-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.35591,
+              "Annualized": None,
+              "Date": "2019-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.759,
+              "Annualized": None,
+              "Date": "2019-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.24626,
+              "Annualized": None,
+              "Date": "2019-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 7.72553,
+              "Annualized": None,
+              "Date": "2019-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -5.53384,
+              "Annualized": None,
+              "Date": "2018-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.37617,
+              "Annualized": None,
+              "Date": "2018-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.58062,
+              "Annualized": None,
+              "Date": "2018-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.76014,
+              "Annualized": None,
+              "Date": "2018-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.63273,
+              "Annualized": None,
+              "Date": "2017-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.13856,
+              "Annualized": None,
+              "Date": "2017-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.26704,
+              "Annualized": None,
+              "Date": "2017-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.60315,
+              "Annualized": None,
+              "Date": "2017-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.4507,
+              "Annualized": None,
+              "Date": "2016-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.35008,
+              "Annualized": None,
+              "Date": "2016-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.02233,
+              "Annualized": None,
+              "Date": "2016-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.35218,
+              "Annualized": None,
+              "Date": "2016-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.60442,
+              "Annualized": None,
+              "Date": "2015-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -4.05509,
+              "Annualized": None,
+              "Date": "2015-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -2.70038,
+              "Annualized": None,
+              "Date": "2015-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 8.85014,
+              "Annualized": None,
+              "Date": "2015-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.52269,
+              "Annualized": None,
+              "Date": "2014-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.57146,
+              "Annualized": None,
+              "Date": "2014-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.53475,
+              "Annualized": None,
+              "Date": "2014-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.88555,
+              "Annualized": None,
+              "Date": "2014-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 2.92111,
+              "Annualized": None,
+              "Date": "2013-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.05761,
+              "Annualized": None,
+              "Date": "2013-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.20111,
+              "Annualized": None,
+              "Date": "2013-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 4.38953,
+              "Annualized": None,
+              "Date": "2013-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 1.6475,
+              "Annualized": None,
+              "Date": "2012-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 4.16607,
+              "Annualized": None,
+              "Date": "2012-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.27909,
+              "Annualized": None,
+              "Date": "2012-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 5.50664,
+              "Annualized": None,
+              "Date": "2012-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 5.24455,
+              "Annualized": None,
+              "Date": "2011-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -5.31767,
+              "Annualized": None,
+              "Date": "2011-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 0.21389,
+              "Annualized": None,
+              "Date": "2011-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -0.42685,
+              "Annualized": None,
+              "Date": "2011-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 4.06903,
+              "Annualized": None,
+              "Date": "2010-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.02035,
+              "Annualized": None,
+              "Date": "2010-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.1331,
+              "Annualized": None,
+              "Date": "2010-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 4.97566,
+              "Annualized": None,
+              "Date": "2010-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 3.21903,
+              "Annualized": None,
+              "Date": "2009-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 8.73095,
+              "Annualized": None,
+              "Date": "2009-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": 9.4224,
+              "Annualized": None,
+              "Date": "2009-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -3.1044,
+              "Annualized": None,
+              "Date": "2009-03-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -9.51638,
+              "Annualized": None,
+              "Date": "2008-12-31T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -3.06569,
+              "Annualized": None,
+              "Date": "2008-09-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -1.18358,
+              "Annualized": None,
+              "Date": "2008-06-30T00:00:00",
+              "TimePeriod": "M3"
+            },
+            {
+              "Value": -7.17935,
+              "Annualized": None,
+              "Date": "2008-03-31T00:00:00",
+              "TimePeriod": "M3"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "EUR",
+          "Date": None,
+          "StartDate": "2008-01-01T00:00:00",
+          "Type": None,
+          "Frequency": "Y",
+          "TimePeriod": "M12",
+          "ReturnType": "ItPostTax",
+          "Return": [
+            {
+              "Value": 6.48492,
+              "Annualized": None,
+              "Date": "2025-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 11.16994,
+              "Annualized": None,
+              "Date": "2024-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 10.98559,
+              "Annualized": None,
+              "Date": "2023-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -12.28499,
+              "Annualized": None,
+              "Date": "2022-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 11.51377,
+              "Annualized": None,
+              "Date": "2021-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 4.22798,
+              "Annualized": None,
+              "Date": "2020-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 15.85075,
+              "Annualized": None,
+              "Date": "2019-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -3.49158,
+              "Annualized": None,
+              "Date": "2018-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.18402,
+              "Annualized": None,
+              "Date": "2017-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.53241,
+              "Annualized": None,
+              "Date": "2016-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 5.27866,
+              "Annualized": None,
+              "Date": "2015-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 10.92906,
+              "Annualized": None,
+              "Date": "2014-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 9.394,
+              "Annualized": None,
+              "Date": "2013-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 11.40098,
+              "Annualized": None,
+              "Date": "2012-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -0.56512,
+              "Annualized": None,
+              "Date": "2011-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 11.27152,
+              "Annualized": None,
+              "Date": "2010-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 18.99351,
+              "Annualized": None,
+              "Date": "2009-12-31T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -19.5509,
+              "Annualized": None,
+              "Date": "2008-12-31T00:00:00",
+              "TimePeriod": "M12"
+            }
+          ]
+        },
+        {
+          "CurrencyId": "EUR",
+          "Date": None,
+          "StartDate": "2016-01-01T00:00:00",
+          "Type": None,
+          "Frequency": "Q",
+          "TimePeriod": "M12",
+          "ReturnType": "GbPostTax",
+          "Return": [
+            {
+              "Value": 8.38676,
+              "Annualized": None,
+              "Date": "2026-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 6.14811,
+              "Annualized": None,
+              "Date": "2025-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 15.51636,
+              "Annualized": None,
+              "Date": "2024-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 6.62767,
+              "Annualized": None,
+              "Date": "2023-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": -10.36003,
+              "Annualized": None,
+              "Date": "2022-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 13.56287,
+              "Annualized": None,
+              "Date": "2021-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 0.88219,
+              "Annualized": None,
+              "Date": "2020-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 6.9208,
+              "Annualized": None,
+              "Date": "2019-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 3.82992,
+              "Annualized": None,
+              "Date": "2018-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 6.03057,
+              "Annualized": None,
+              "Date": "2017-09-30T00:00:00",
+              "TimePeriod": "M12"
+            },
+            {
+              "Value": 6.72083,
+              "Annualized": None,
+              "Date": "2016-09-30T00:00:00",
+              "TimePeriod": "M12"
+            }
+          ]
+        }
+      ],
+      "GrowthOf10K": [
+        {
+          "CurrencyId": "EUR",
+          "NumberOfYears": 10,
+          "StartValue": 1000,
+          "HistoryDetails": [
+            {
+              "EndDate": "2016-12-31T00:00:00",
+              "Value": 1000
+            },
+            {
+              "EndDate": "2017-01-31T00:00:00",
+              "Value": 996.3136
+            },
+            {
+              "EndDate": "2017-02-28T00:00:00",
+              "Value": 1019.393503
+            },
+            {
+              "EndDate": "2017-03-31T00:00:00",
+              "Value": 1026.031488
+            },
+            {
+              "EndDate": "2017-04-30T00:00:00",
+              "Value": 1031.459502
+            },
+            {
+              "EndDate": "2017-05-31T00:00:00",
+              "Value": 1032.846609
+            },
+            {
+              "EndDate": "2017-06-30T00:00:00",
+              "Value": 1023.291539
+            },
+            {
+              "EndDate": "2017-07-31T00:00:00",
+              "Value": 1021.389751
+            },
+            {
+              "EndDate": "2017-08-31T00:00:00",
+              "Value": 1021.365442
+            },
+            {
+              "EndDate": "2017-09-30T00:00:00",
+              "Value": 1034.942351
+            },
+            {
+              "EndDate": "2017-10-31T00:00:00",
+              "Value": 1052.717589
+            },
+            {
+              "EndDate": "2017-11-30T00:00:00",
+              "Value": 1048.255751
+            },
+            {
+              "EndDate": "2017-12-31T00:00:00",
+              "Value": 1051.840157
+            },
+            {
+              "EndDate": "2018-01-31T00:00:00",
+              "Value": 1057.21506
+            },
+            {
+              "EndDate": "2018-02-28T00:00:00",
+              "Value": 1042.49186
+            },
+            {
+              "EndDate": "2018-03-31T00:00:00",
+              "Value": 1033.326272
+            },
+            {
+              "EndDate": "2018-04-30T00:00:00",
+              "Value": 1049.047918
+            },
+            {
+              "EndDate": "2018-05-31T00:00:00",
+              "Value": 1062.607806
+            },
+            {
+              "EndDate": "2018-06-30T00:00:00",
+              "Value": 1059.992516
+            },
+            {
+              "EndDate": "2018-07-31T00:00:00",
+              "Value": 1073.487069
+            },
+            {
+              "EndDate": "2018-08-31T00:00:00",
+              "Value": 1074.773643
+            },
+            {
+              "EndDate": "2018-09-30T00:00:00",
+              "Value": 1074.579861
+            },
+            {
+              "EndDate": "2018-10-31T00:00:00",
+              "Value": 1044.035251
+            },
+            {
+              "EndDate": "2018-11-30T00:00:00",
+              "Value": 1048.424897
+            },
+            {
+              "EndDate": "2018-12-31T00:00:00",
+              "Value": 1015.114341
+            },
+            {
+              "EndDate": "2019-01-31T00:00:00",
+              "Value": 1055.143244
+            },
+            {
+              "EndDate": "2019-02-28T00:00:00",
+              "Value": 1074.1909
+            },
+            {
+              "EndDate": "2019-03-31T00:00:00",
+              "Value": 1093.537293
+            },
+            {
+              "EndDate": "2019-04-30T00:00:00",
+              "Value": 1113.239227
+            },
+            {
+              "EndDate": "2019-05-31T00:00:00",
+              "Value": 1089.521554
+            },
+            {
+              "EndDate": "2019-06-30T00:00:00",
+              "Value": 1118.101012
+            },
+            {
+              "EndDate": "2019-07-31T00:00:00",
+              "Value": 1131.950482
+            },
+            {
+              "EndDate": "2019-08-31T00:00:00",
+              "Value": 1133.191439
+            },
+            {
+              "EndDate": "2019-09-30T00:00:00",
+              "Value": 1148.949372
+            },
+            {
+              "EndDate": "2019-10-31T00:00:00",
+              "Value": 1150.140488
+            },
+            {
+              "EndDate": "2019-11-30T00:00:00",
+              "Value": 1167.787899
+            },
+            {
+              "EndDate": "2019-12-31T00:00:00",
+              "Value": 1176.017534
+            },
+            {
+              "EndDate": "2020-01-31T00:00:00",
+              "Value": 1182.079669
+            },
+            {
+              "EndDate": "2020-02-29T00:00:00",
+              "Value": 1140.314548
+            },
+            {
+              "EndDate": "2020-03-31T00:00:00",
+              "Value": 1048.736685
+            },
+            {
+              "EndDate": "2020-04-30T00:00:00",
+              "Value": 1104.683012
+            },
+            {
+              "EndDate": "2020-05-31T00:00:00",
+              "Value": 1123.209761
+            },
+            {
+              "EndDate": "2020-06-30T00:00:00",
+              "Value": 1139.443399
+            },
+            {
+              "EndDate": "2020-07-31T00:00:00",
+              "Value": 1141.624066
+            },
+            {
+              "EndDate": "2020-08-31T00:00:00",
+              "Value": 1163.300082
+            },
+            {
+              "EndDate": "2020-09-30T00:00:00",
+              "Value": 1159.08533
+            },
+            {
+              "EndDate": "2020-10-31T00:00:00",
+              "Value": 1144.779783
+            },
+            {
+              "EndDate": "2020-11-30T00:00:00",
+              "Value": 1209.515133
+            },
+            {
+              "EndDate": "2020-12-31T00:00:00",
+              "Value": 1225.739327
+            },
+            {
+              "EndDate": "2021-01-31T00:00:00",
+              "Value": 1222.889483
+            },
+            {
+              "EndDate": "2021-02-28T00:00:00",
+              "Value": 1230.406218
+            },
+            {
+              "EndDate": "2021-03-31T00:00:00",
+              "Value": 1266.581022
+            },
+            {
+              "EndDate": "2021-04-30T00:00:00",
+              "Value": 1279.203009
+            },
+            {
+              "EndDate": "2021-05-31T00:00:00",
+              "Value": 1284.284259
+            },
+            {
+              "EndDate": "2021-06-30T00:00:00",
+              "Value": 1308.706722
+            },
+            {
+              "EndDate": "2021-07-31T00:00:00",
+              "Value": 1322.403516
+            },
+            {
+              "EndDate": "2021-08-31T00:00:00",
+              "Value": 1338.864266
+            },
+            {
+              "EndDate": "2021-09-30T00:00:00",
+              "Value": 1316.290613
+            },
+            {
+              "EndDate": "2021-10-31T00:00:00",
+              "Value": 1346.76353
+            },
+            {
+              "EndDate": "2021-11-30T00:00:00",
+              "Value": 1347.227221
+            },
+            {
+              "EndDate": "2021-12-31T00:00:00",
+              "Value": 1366.868177
+            },
+            {
+              "EndDate": "2022-01-31T00:00:00",
+              "Value": 1331.318943
+            },
+            {
+              "EndDate": "2022-02-28T00:00:00",
+              "Value": 1304.743287
+            },
+            {
+              "EndDate": "2022-03-31T00:00:00",
+              "Value": 1308.733062
+            },
+            {
+              "EndDate": "2022-04-30T00:00:00",
+              "Value": 1276.162229
+            },
+            {
+              "EndDate": "2022-05-31T00:00:00",
+              "Value": 1264.102752
+            },
+            {
+              "EndDate": "2022-06-30T00:00:00",
+              "Value": 1210.952793
+            },
+            {
+              "EndDate": "2022-07-31T00:00:00",
+              "Value": 1282.471423
+            },
+            {
+              "EndDate": "2022-08-31T00:00:00",
+              "Value": 1244.006514
+            },
+            {
+              "EndDate": "2022-09-30T00:00:00",
+              "Value": 1179.922513
+            },
+            {
+              "EndDate": "2022-10-31T00:00:00",
+              "Value": 1210.419853
+            },
+            {
+              "EndDate": "2022-11-30T00:00:00",
+              "Value": 1248.451729
+            },
+            {
+              "EndDate": "2022-12-31T00:00:00",
+              "Value": 1198.94862
+            },
+            {
+              "EndDate": "2023-01-31T00:00:00",
+              "Value": 1242.946078
+            },
+            {
+              "EndDate": "2023-02-28T00:00:00",
+              "Value": 1234.015759
+            },
+            {
+              "EndDate": "2023-03-31T00:00:00",
+              "Value": 1244.549564
+            },
+            {
+              "EndDate": "2023-04-30T00:00:00",
+              "Value": 1249.012892
+            },
+            {
+              "EndDate": "2023-05-31T00:00:00",
+              "Value": 1255.175147
+            },
+            {
+              "EndDate": "2023-06-30T00:00:00",
+              "Value": 1273.651451
+            },
+            {
+              "EndDate": "2023-07-31T00:00:00",
+              "Value": 1289.619347
+            },
+            {
+              "EndDate": "2023-08-31T00:00:00",
+              "Value": 1279.494287
+            },
+            {
+              "EndDate": "2023-09-30T00:00:00",
+              "Value": 1258.123918
+            },
+            {
+              "EndDate": "2023-10-31T00:00:00",
+              "Value": 1235.865441
+            },
+            {
+              "EndDate": "2023-11-30T00:00:00",
+              "Value": 1288.999622
+            },
+            {
+              "EndDate": "2023-12-31T00:00:00",
+              "Value": 1330.660218
+            },
+            {
+              "EndDate": "2024-01-31T00:00:00",
+              "Value": 1342.504957
+            },
+            {
+              "EndDate": "2024-02-29T00:00:00",
+              "Value": 1363.886899
+            },
+            {
+              "EndDate": "2024-03-31T00:00:00",
+              "Value": 1393.262023
+            },
+            {
+              "EndDate": "2024-04-30T00:00:00",
+              "Value": 1370.723502
+            },
+            {
+              "EndDate": "2024-05-31T00:00:00",
+              "Value": 1393.311654
+            },
+            {
+              "EndDate": "2024-06-30T00:00:00",
+              "Value": 1412.041803
+            },
+            {
+              "EndDate": "2024-07-31T00:00:00",
+              "Value": 1431.675962
+            },
+            {
+              "EndDate": "2024-08-31T00:00:00",
+              "Value": 1439.784259
+            },
+            {
+              "EndDate": "2024-09-30T00:00:00",
+              "Value": 1453.338964
+            },
+            {
+              "EndDate": "2024-10-31T00:00:00",
+              "Value": 1442.133139
+            },
+            {
+              "EndDate": "2024-11-30T00:00:00",
+              "Value": 1490.293608
+            },
+            {
+              "EndDate": "2024-12-31T00:00:00",
+              "Value": 1479.294198
+            },
+            {
+              "EndDate": "2025-01-31T00:00:00",
+              "Value": 1508.694579
+            },
+            {
+              "EndDate": "2025-02-28T00:00:00",
+              "Value": 1516.426186
+            },
+            {
+              "EndDate": "2025-03-31T00:00:00",
+              "Value": 1461.457556
+            },
+            {
+              "EndDate": "2025-04-30T00:00:00",
+              "Value": 1445.165666
+            },
+            {
+              "EndDate": "2025-05-31T00:00:00",
+              "Value": 1484.684154
+            },
+            {
+              "EndDate": "2025-06-30T00:00:00",
+              "Value": 1491.644205
+            },
+            {
+              "EndDate": "2025-07-31T00:00:00",
+              "Value": 1514.625669
+            },
+            {
+              "EndDate": "2025-08-31T00:00:00",
+              "Value": 1519.764188
+            },
+            {
+              "EndDate": "2025-09-30T00:00:00",
+              "Value": 1542.691807
+            },
+            {
+              "EndDate": "2025-10-31T00:00:00",
+              "Value": 1574.70513
+            },
+            {
+              "EndDate": "2025-11-30T00:00:00",
+              "Value": 1574.961807
+            },
+            {
+              "EndDate": "2025-12-31T00:00:00",
+              "Value": 1575.225298
+            },
+            {
+              "EndDate": "2026-01-31T00:00:00",
+              "Value": 1593.81658
+            },
+            {
+              "EndDate": "2026-02-28T00:00:00",
+              "Value": 1623.148224
+            },
+            {
+              "EndDate": "2026-03-31T00:00:00",
+              "Value": 1564.477746
+            },
+            {
+              "EndDate": "2026-04-30T00:00:00",
+              "Value": 1624.236572
+            },
+            {
+              "EndDate": "2026-05-31T00:00:00",
+              "Value": 1668.769565
+            },
+            {
+              "EndDate": "2026-06-30T00:00:00",
+              "Value": 1684.469182
+            },
+            {
+              "EndDate": "2026-07-31T00:00:00",
+              "Value": 1673.320523
+            },
+            {
+              "EndDate": "2026-08-31T00:00:00",
+              "Value": 1684.604058
+            },
+            {
+              "EndDate": "2026-09-30T00:00:00",
+              "Value": 1672.073636
+            },
+            {
+              "EndDate": "2026-10-31T00:00:00",
+              "Value": 1689.559848
+            },
+            {
+              "EndDate": "2026-11-30T00:00:00",
+              "Value": 1691.550656
+            }
+          ],
+          "PeriodCalculation": "Calendar"
+        },
+        {
+          "CurrencyId": "GBP",
+          "NumberOfYears": 10,
+          "StartValue": 1000,
+          "HistoryDetails": [
+            {
+              "EndDate": "2016-12-31T00:00:00",
+              "Value": 1000
+            },
+            {
+              "EndDate": "2017-01-31T00:00:00",
+              "Value": 1002.605923
+            },
+            {
+              "EndDate": "2017-02-28T00:00:00",
+              "Value": 1019.755355
+            },
+            {
+              "EndDate": "2017-03-31T00:00:00",
+              "Value": 1028.113361
+            },
+            {
+              "EndDate": "2017-04-30T00:00:00",
+              "Value": 1017.079971
+            },
+            {
+              "EndDate": "2017-05-31T00:00:00",
+              "Value": 1053.977857
+            },
+            {
+              "EndDate": "2017-06-30T00:00:00",
+              "Value": 1052.604478
+            },
+            {
+              "EndDate": "2017-07-31T00:00:00",
+              "Value": 1070.079267
+            },
+            {
+              "EndDate": "2017-08-31T00:00:00",
+              "Value": 1104.015157
+            },
+            {
+              "EndDate": "2017-09-30T00:00:00",
+              "Value": 1068.348825
+            },
+            {
+              "EndDate": "2017-10-31T00:00:00",
+              "Value": 1081.884378
+            },
+            {
+              "EndDate": "2017-11-30T00:00:00",
+              "Value": 1081.703902
+            },
+            {
+              "EndDate": "2017-12-31T00:00:00",
+              "Value": 1093.816416
+            },
+            {
+              "EndDate": "2018-01-31T00:00:00",
+              "Value": 1084.986772
+            },
+            {
+              "EndDate": "2018-02-28T00:00:00",
+              "Value": 1081.063815
+            },
+            {
+              "EndDate": "2018-03-31T00:00:00",
+              "Value": 1061.299683
+            },
+            {
+              "EndDate": "2018-04-30T00:00:00",
+              "Value": 1078.035609
+            },
+            {
+              "EndDate": "2018-05-31T00:00:00",
+              "Value": 1092.029942
+            },
+            {
+              "EndDate": "2018-06-30T00:00:00",
+              "Value": 1098.167645
+            },
+            {
+              "EndDate": "2018-07-31T00:00:00",
+              "Value": 1121.753743
+            },
+            {
+              "EndDate": "2018-08-31T00:00:00",
+              "Value": 1127.113457
+            },
+            {
+              "EndDate": "2018-09-30T00:00:00",
+              "Value": 1121.259127
+            },
+            {
+              "EndDate": "2018-10-31T00:00:00",
+              "Value": 1084.596803
+            },
+            {
+              "EndDate": "2018-11-30T00:00:00",
+              "Value": 1089.950433
+            },
+            {
+              "EndDate": "2018-12-31T00:00:00",
+              "Value": 1067.408903
+            },
+            {
+              "EndDate": "2019-01-31T00:00:00",
+              "Value": 1078.244898
+            },
+            {
+              "EndDate": "2019-02-28T00:00:00",
+              "Value": 1077.339478
+            },
+            {
+              "EndDate": "2019-03-31T00:00:00",
+              "Value": 1103.926923
+            },
+            {
+              "EndDate": "2019-04-30T00:00:00",
+              "Value": 1121.15032
+            },
+            {
+              "EndDate": "2019-05-31T00:00:00",
+              "Value": 1128.488287
+            },
+            {
+              "EndDate": "2019-06-30T00:00:00",
+              "Value": 1172.050433
+            },
+            {
+              "EndDate": "2019-07-31T00:00:00",
+              "Value": 1205.81635
+            },
+            {
+              "EndDate": "2019-08-31T00:00:00",
+              "Value": 1200.440828
+            },
+            {
+              "EndDate": "2019-09-30T00:00:00",
+              "Value": 1190.795304
+            },
+            {
+              "EndDate": "2019-10-31T00:00:00",
+              "Value": 1161.691747
+            },
+            {
+              "EndDate": "2019-11-30T00:00:00",
+              "Value": 1166.169467
+            },
+            {
+              "EndDate": "2019-12-31T00:00:00",
+              "Value": 1167.377883
+            },
+            {
+              "EndDate": "2020-01-31T00:00:00",
+              "Value": 1164.209992
+            },
+            {
+              "EndDate": "2020-02-29T00:00:00",
+              "Value": 1148.837518
+            },
+            {
+              "EndDate": "2020-03-31T00:00:00",
+              "Value": 1087.204288
+            },
+            {
+              "EndDate": "2020-04-30T00:00:00",
+              "Value": 1123.77943
+            },
+            {
+              "EndDate": "2020-05-31T00:00:00",
+              "Value": 1183.928354
+            },
+            {
+              "EndDate": "2020-06-30T00:00:00",
+              "Value": 1213.383078
+            },
+            {
+              "EndDate": "2020-07-31T00:00:00",
+              "Value": 1204.940334
+            },
+            {
+              "EndDate": "2020-08-31T00:00:00",
+              "Value": 1217.253984
+            },
+            {
+              "EndDate": "2020-09-30T00:00:00",
+              "Value": 1231.672098
+            },
+            {
+              "EndDate": "2020-10-31T00:00:00",
+              "Value": 1208.208039
+            },
+            {
+              "EndDate": "2020-11-30T00:00:00",
+              "Value": 1269.596976
+            },
+            {
+              "EndDate": "2020-12-31T00:00:00",
+              "Value": 1285.339035
+            },
+            {
+              "EndDate": "2021-01-31T00:00:00",
+              "Value": 1267.487128
+            },
+            {
+              "EndDate": "2021-02-28T00:00:00",
+              "Value": 1251.423736
+            },
+            {
+              "EndDate": "2021-03-31T00:00:00",
+              "Value": 1263.990288
+            },
+            {
+              "EndDate": "2021-04-30T00:00:00",
+              "Value": 1302.96927
+            },
+            {
+              "EndDate": "2021-05-31T00:00:00",
+              "Value": 1294.07136
+            },
+            {
+              "EndDate": "2021-06-30T00:00:00",
+              "Value": 1316.144089
+            },
+            {
+              "EndDate": "2021-07-31T00:00:00",
+              "Value": 1321.283439
+            },
+            {
+              "EndDate": "2021-08-31T00:00:00",
+              "Value": 1345.343704
+            },
+            {
+              "EndDate": "2021-09-30T00:00:00",
+              "Value": 1325.442657
+            },
+            {
+              "EndDate": "2021-10-31T00:00:00",
+              "Value": 1332.005299
+            },
+            {
+              "EndDate": "2021-11-30T00:00:00",
+              "Value": 1342.793808
+            },
+            {
+              "EndDate": "2021-12-31T00:00:00",
+              "Value": 1344.464413
+            },
+            {
+              "EndDate": "2022-01-31T00:00:00",
+              "Value": 1303.148509
+            },
+            {
+              "EndDate": "2022-02-28T00:00:00",
+              "Value": 1279.559418
+            },
+            {
+              "EndDate": "2022-03-31T00:00:00",
+              "Value": 1295.628866
+            },
+            {
+              "EndDate": "2022-04-30T00:00:00",
+              "Value": 1256.233407
+            },
+            {
+              "EndDate": "2022-05-31T00:00:00",
+              "Value": 1258.761118
+            },
+            {
+              "EndDate": "2022-06-30T00:00:00",
+              "Value": 1221.22518
+            },
+            {
+              "EndDate": "2022-07-31T00:00:00",
+              "Value": 1258.892338
+            },
+            {
+              "EndDate": "2022-08-31T00:00:00",
+              "Value": 1259.410859
+            },
+            {
+              "EndDate": "2022-09-30T00:00:00",
+              "Value": 1213.086409
+            },
+            {
+              "EndDate": "2022-10-31T00:00:00",
+              "Value": 1217.26746
+            },
+            {
+              "EndDate": "2022-11-30T00:00:00",
+              "Value": 1264.540024
+            },
+            {
+              "EndDate": "2022-12-31T00:00:00",
+              "Value": 1246.176184
+            },
+            {
+              "EndDate": "2023-01-31T00:00:00",
+              "Value": 1284.554775
+            },
+            {
+              "EndDate": "2023-02-28T00:00:00",
+              "Value": 1266.360966
+            },
+            {
+              "EndDate": "2023-03-31T00:00:00",
+              "Value": 1281.126433
+            },
+            {
+              "EndDate": "2023-04-30T00:00:00",
+              "Value": 1285.229291
+            },
+            {
+              "EndDate": "2023-05-31T00:00:00",
+              "Value": 1264.837467
+            },
+            {
+              "EndDate": "2023-06-30T00:00:00",
+              "Value": 1280.437495
+            },
+            {
+              "EndDate": "2023-07-31T00:00:00",
+              "Value": 1294.621607
+            },
+            {
+              "EndDate": "2023-08-31T00:00:00",
+              "Value": 1283.881681
+            },
+            {
+              "EndDate": "2023-09-30T00:00:00",
+              "Value": 1278.513897
+            },
+            {
+              "EndDate": "2023-10-31T00:00:00",
+              "Value": 1261.16912
+            },
+            {
+              "EndDate": "2023-11-30T00:00:00",
+              "Value": 1301.500019
+            },
+            {
+              "EndDate": "2023-12-31T00:00:00",
+              "Value": 1350.825894
+            },
+            {
+              "EndDate": "2024-01-31T00:00:00",
+              "Value": 1341.558158
+            },
+            {
+              "EndDate": "2024-02-29T00:00:00",
+              "Value": 1366.906752
+            },
+            {
+              "EndDate": "2024-03-31T00:00:00",
+              "Value": 1395.441035
+            },
+            {
+              "EndDate": "2024-04-30T00:00:00",
+              "Value": 1371.269479
+            },
+            {
+              "EndDate": "2024-05-31T00:00:00",
+              "Value": 1391.764256
+            },
+            {
+              "EndDate": "2024-06-30T00:00:00",
+              "Value": 1402.518462
+            },
+            {
+              "EndDate": "2024-07-31T00:00:00",
+              "Value": 1412.986687
+            },
+            {
+              "EndDate": "2024-08-31T00:00:00",
+              "Value": 1420.611312
+            },
+            {
+              "EndDate": "2024-09-30T00:00:00",
+              "Value": 1416.622405
+            },
+            {
+              "EndDate": "2024-10-31T00:00:00",
+              "Value": 1426.654199
+            },
+            {
+              "EndDate": "2024-11-30T00:00:00",
+              "Value": 1450.777083
+            },
+            {
+              "EndDate": "2024-12-31T00:00:00",
+              "Value": 1432.872158
+            },
+            {
+              "EndDate": "2025-01-31T00:00:00",
+              "Value": 1478.708037
+            },
+            {
+              "EndDate": "2025-02-28T00:00:00",
+              "Value": 1467.316432
+            },
+            {
+              "EndDate": "2025-03-31T00:00:00",
+              "Value": 1432.827644
+            },
+            {
+              "EndDate": "2025-04-30T00:00:00",
+              "Value": 1440.850146
+            },
+            {
+              "EndDate": "2025-05-31T00:00:00",
+              "Value": 1464.222786
+            },
+            {
+              "EndDate": "2025-06-30T00:00:00",
+              "Value": 1496.891871
+            },
+            {
+              "EndDate": "2025-07-31T00:00:00",
+              "Value": 1534.653293
+            },
+            {
+              "EndDate": "2025-08-31T00:00:00",
+              "Value": 1542.491215
+            },
+            {
+              "EndDate": "2025-09-30T00:00:00",
+              "Value": 1577.380685
+            },
+            {
+              "EndDate": "2025-10-31T00:00:00",
+              "Value": 1620.614352
+            },
+            {
+              "EndDate": "2025-11-30T00:00:00",
+              "Value": 1616.090525
+            },
+            {
+              "EndDate": "2025-12-31T00:00:00",
+              "Value": 1611.341435
+            },
+            {
+              "EndDate": "2026-01-31T00:00:00",
+              "Value": 1618.71903
+            },
+            {
+              "EndDate": "2026-02-28T00:00:00",
+              "Value": 1669.925926
+            },
+            {
+              "EndDate": "2026-03-31T00:00:00",
+              "Value": 1601.392163
+            },
+            {
+              "EndDate": "2026-04-30T00:00:00",
+              "Value": 1642.636721
+            },
+            {
+              "EndDate": "2026-05-31T00:00:00",
+              "Value": 1692.483453
+            },
+            {
+              "EndDate": "2026-06-30T00:00:00",
+              "Value": 1699.879234
+            },
+            {
+              "EndDate": "2026-07-31T00:00:00",
+              "Value": 1675.966941
+            },
+            {
+              "EndDate": "2026-08-31T00:00:00",
+              "Value": 1690.846329
+            },
+            {
+              "EndDate": "2026-09-30T00:00:00",
+              "Value": 1674.855202
+            },
+            {
+              "EndDate": "2026-10-31T00:00:00",
+              "Value": 1649.319979
+            },
+            {
+              "EndDate": "2026-11-30T00:00:00",
+              "Value": 1654.309195
+            }
+          ],
+          "PeriodCalculation": "Calendar"
+        },
+        {
+          "CurrencyId": "USD",
+          "NumberOfYears": 10,
+          "StartValue": 1000,
+          "HistoryDetails": [
+            {
+              "EndDate": "2016-12-31T00:00:00",
+              "Value": 1000
+            },
+            {
+              "EndDate": "2017-01-31T00:00:00",
+              "Value": 1020.819557
+            },
+            {
+              "EndDate": "2017-02-28T00:00:00",
+              "Value": 1026.975939
+            },
+            {
+              "EndDate": "2017-03-31T00:00:00",
+              "Value": 1040.429312
+            },
+            {
+              "EndDate": "2017-04-30T00:00:00",
+              "Value": 1064.897247
+            },
+            {
+              "EndDate": "2017-05-31T00:00:00",
+              "Value": 1101.150978
+            },
+            {
+              "EndDate": "2017-06-30T00:00:00",
+              "Value": 1106.53019
+            },
+            {
+              "EndDate": "2017-07-31T00:00:00",
+              "Value": 1141.702716
+            },
+            {
+              "EndDate": "2017-08-31T00:00:00",
+              "Value": 1151.271965
+            },
+            {
+              "EndDate": "2017-09-30T00:00:00",
+              "Value": 1159.997273
+            },
+            {
+              "EndDate": "2017-10-31T00:00:00",
+              "Value": 1162.697335
+            },
+            {
+              "EndDate": "2017-11-30T00:00:00",
+              "Value": 1185.005956
+            },
+            {
+              "EndDate": "2017-12-31T00:00:00",
+              "Value": 1197.482089
+            },
+            {
+              "EndDate": "2018-01-31T00:00:00",
+              "Value": 1248.657738
+            },
+            {
+              "EndDate": "2018-02-28T00:00:00",
+              "Value": 1205.469024
+            },
+            {
+              "EndDate": "2018-03-31T00:00:00",
+              "Value": 1204.863186
+            },
+            {
+              "EndDate": "2018-04-30T00:00:00",
+              "Value": 1201.662285
+            },
+            {
+              "EndDate": "2018-05-31T00:00:00",
+              "Value": 1175.990842
+            },
+            {
+              "EndDate": "2018-06-30T00:00:00",
+              "Value": 1173.356728
+            },
+            {
+              "EndDate": "2018-07-31T00:00:00",
+              "Value": 1190.838877
+            },
+            {
+              "EndDate": "2018-08-31T00:00:00",
+              "Value": 1185.579819
+            },
+            {
+              "EndDate": "2018-09-30T00:00:00",
+              "Value": 1183.328401
+            },
+            {
+              "EndDate": "2018-10-31T00:00:00",
+              "Value": 1121.542066
+            },
+            {
+              "EndDate": "2018-11-30T00:00:00",
+              "Value": 1125.454213
+            },
+            {
+              "EndDate": "2018-12-31T00:00:00",
+              "Value": 1100.18491
+            },
+            {
+              "EndDate": "2019-01-31T00:00:00",
+              "Value": 1147.872356
+            },
+            {
+              "EndDate": "2019-02-28T00:00:00",
+              "Value": 1159.691696
+            },
+            {
+              "EndDate": "2019-03-31T00:00:00",
+              "Value": 1164.14037
+            },
+            {
+              "EndDate": "2019-04-30T00:00:00",
+              "Value": 1182.84319
+            },
+            {
+              "EndDate": "2019-05-31T00:00:00",
+              "Value": 1151.089271
+            },
+            {
+              "EndDate": "2019-06-30T00:00:00",
+              "Value": 1207.193081
+            },
+            {
+              "EndDate": "2019-07-31T00:00:00",
+              "Value": 1194.890533
+            },
+            {
+              "EndDate": "2019-08-31T00:00:00",
+              "Value": 1183.145906
+            },
+            {
+              "EndDate": "2019-09-30T00:00:00",
+              "Value": 1187.566677
+            },
+            {
+              "EndDate": "2019-10-31T00:00:00",
+              "Value": 1216.543606
+            },
+            {
+              "EndDate": "2019-11-30T00:00:00",
+              "Value": 1220.759721
+            },
+            {
+              "EndDate": "2019-12-31T00:00:00",
+              "Value": 1251.552374
+            },
+            {
+              "EndDate": "2020-01-31T00:00:00",
+              "Value": 1241.985364
+            },
+            {
+              "EndDate": "2020-02-29T00:00:00",
+              "Value": 1187.562002
+            },
+            {
+              "EndDate": "2020-03-31T00:00:00",
+              "Value": 1090.991325
+            },
+            {
+              "EndDate": "2020-04-30T00:00:00",
+              "Value": 1147.15267
+            },
+            {
+              "EndDate": "2020-05-31T00:00:00",
+              "Value": 1184.542761
+            },
+            {
+              "EndDate": "2020-06-30T00:00:00",
+              "Value": 1213.337331
+            },
+            {
+              "EndDate": "2020-07-31T00:00:00",
+              "Value": 1279.88738
+            },
+            {
+              "EndDate": "2020-08-31T00:00:00",
+              "Value": 1319.021688
+            },
+            {
+              "EndDate": "2020-09-30T00:00:00",
+              "Value": 1288.644312
+            },
+            {
+              "EndDate": "2020-10-31T00:00:00",
+              "Value": 1264.274373
+            },
+            {
+              "EndDate": "2020-11-30T00:00:00",
+              "Value": 1371.718465
+            },
+            {
+              "EndDate": "2020-12-31T00:00:00",
+              "Value": 1421.908012
+            },
+            {
+              "EndDate": "2021-01-31T00:00:00",
+              "Value": 1408.571504
+            },
+            {
+              "EndDate": "2021-02-28T00:00:00",
+              "Value": 1415.939397
+            },
+            {
+              "EndDate": "2021-03-31T00:00:00",
+              "Value": 1411.333139
+            },
+            {
+              "EndDate": "2021-04-30T00:00:00",
+              "Value": 1459.973011
+            },
+            {
+              "EndDate": "2021-05-31T00:00:00",
+              "Value": 1488.711411
+            },
+            {
+              "EndDate": "2021-06-30T00:00:00",
+              "Value": 1471.433704
+            },
+            {
+              "EndDate": "2021-07-31T00:00:00",
+              "Value": 1486.710165
+            },
+            {
+              "EndDate": "2021-08-31T00:00:00",
+              "Value": 1498.428602
+            },
+            {
+              "EndDate": "2021-09-30T00:00:00",
+              "Value": 1446.325511
+            },
+            {
+              "EndDate": "2021-10-31T00:00:00",
+              "Value": 1477.633934
+            },
+            {
+              "EndDate": "2021-11-30T00:00:00",
+              "Value": 1437.712631
+            },
+            {
+              "EndDate": "2021-12-31T00:00:00",
+              "Value": 1473.718144
+            },
+            {
+              "EndDate": "2022-01-31T00:00:00",
+              "Value": 1414.938655
+            },
+            {
+              "EndDate": "2022-02-28T00:00:00",
+              "Value": 1389.419487
+            },
+            {
+              "EndDate": "2022-03-31T00:00:00",
+              "Value": 1380.565144
+            },
+            {
+              "EndDate": "2022-04-30T00:00:00",
+              "Value": 1276.404562
+            },
+            {
+              "EndDate": "2022-05-31T00:00:00",
+              "Value": 1283.873612
+            },
+            {
+              "EndDate": "2022-06-30T00:00:00",
+              "Value": 1200.267878
+            },
+            {
+              "EndDate": "2022-07-31T00:00:00",
+              "Value": 1239.789066
+            },
+            {
+              "EndDate": "2022-08-31T00:00:00",
+              "Value": 1185.976727
+            },
+            {
+              "EndDate": "2022-09-30T00:00:00",
+              "Value": 1095.910671
+            },
+            {
+              "EndDate": "2022-10-31T00:00:00",
+              "Value": 1134.214568
+            },
+            {
+              "EndDate": "2022-11-30T00:00:00",
+              "Value": 1218.744439
+            },
+            {
+              "EndDate": "2022-12-31T00:00:00",
+              "Value": 1213.151898
+            },
+            {
+              "EndDate": "2023-01-31T00:00:00",
+              "Value": 1279.825306
+            },
+            {
+              "EndDate": "2023-02-28T00:00:00",
+              "Value": 1240.742352
+            },
+            {
+              "EndDate": "2023-03-31T00:00:00",
+              "Value": 1281.949737
+            },
+            {
+              "EndDate": "2023-04-30T00:00:00",
+              "Value": 1307.326819
+            },
+            {
+              "EndDate": "2023-05-31T00:00:00",
+              "Value": 1268.676978
+            },
+            {
+              "EndDate": "2023-06-30T00:00:00",
+              "Value": 1317.422407
+            },
+            {
+              "EndDate": "2023-07-31T00:00:00",
+              "Value": 1348.058089
+            },
+            {
+              "EndDate": "2023-08-31T00:00:00",
+              "Value": 1316.614286
+            },
+            {
+              "EndDate": "2023-09-30T00:00:00",
+              "Value": 1262.892616
+            },
+            {
+              "EndDate": "2023-10-31T00:00:00",
+              "Value": 1238.504197
+            },
+            {
+              "EndDate": "2023-11-30T00:00:00",
+              "Value": 1333.414421
+            },
+            {
+              "EndDate": "2023-12-31T00:00:00",
+              "Value": 1393.616913
+            },
+            {
+              "EndDate": "2024-01-31T00:00:00",
+              "Value": 1382.593444
+            },
+            {
+              "EndDate": "2024-02-29T00:00:00",
+              "Value": 1399.309083
+            },
+            {
+              "EndDate": "2024-03-31T00:00:00",
+              "Value": 1426.606537
+            },
+            {
+              "EndDate": "2024-04-30T00:00:00",
+              "Value": 1389.571811
+            },
+            {
+              "EndDate": "2024-05-31T00:00:00",
+              "Value": 1434.060518
+            },
+            {
+              "EndDate": "2024-06-30T00:00:00",
+              "Value": 1434.802758
+            },
+            {
+              "EndDate": "2024-07-31T00:00:00",
+              "Value": 1468.795151
+            },
+            {
+              "EndDate": "2024-08-31T00:00:00",
+              "Value": 1510.975026
+            },
+            {
+              "EndDate": "2024-09-30T00:00:00",
+              "Value": 1537.796186
+            },
+            {
+              "EndDate": "2024-10-31T00:00:00",
+              "Value": 1484.374296
+            },
+            {
+              "EndDate": "2024-11-30T00:00:00",
+              "Value": 1492.339872
+            },
+            {
+              "EndDate": "2024-12-31T00:00:00",
+              "Value": 1452.288486
+            },
+            {
+              "EndDate": "2025-01-31T00:00:00",
+              "Value": 1486.956955
+            },
+            {
+              "EndDate": "2025-02-28T00:00:00",
+              "Value": 1495.21445
+            },
+            {
+              "EndDate": "2025-03-31T00:00:00",
+              "Value": 1496.725136
+            },
+            {
+              "EndDate": "2025-04-30T00:00:00",
+              "Value": 1557.516331
+            },
+            {
+              "EndDate": "2025-05-31T00:00:00",
+              "Value": 1597.999909
+            },
+            {
+              "EndDate": "2025-06-30T00:00:00",
+              "Value": 1660.069204
+            },
+            {
+              "EndDate": "2025-07-31T00:00:00",
+              "Value": 1643.567603
+            },
+            {
+              "EndDate": "2025-08-31T00:00:00",
+              "Value": 1686.533733
+            },
+            {
+              "EndDate": "2025-09-30T00:00:00",
+              "Value": 1718.575277
+            },
+            {
+              "EndDate": "2025-10-31T00:00:00",
+              "Value": 1723.178886
+            },
+            {
+              "EndDate": "2025-11-30T00:00:00",
+              "Value": 1732.940533
+            },
+            {
+              "EndDate": "2025-12-31T00:00:00",
+              "Value": 1753.993556
+            },
+            {
+              "EndDate": "2026-01-31T00:00:00",
+              "Value": 1797.665375
+            },
+            {
+              "EndDate": "2026-02-28T00:00:00",
+              "Value": 1816.957825
+            },
+            {
+              "EndDate": "2026-03-31T00:00:00",
+              "Value": 1709.028351
+            },
+            {
+              "EndDate": "2026-04-30T00:00:00",
+              "Value": 1806.403025
+            },
+            {
+              "EndDate": "2026-05-31T00:00:00",
+              "Value": 1846.292856
+            },
+            {
+              "EndDate": "2026-06-30T00:00:00",
+              "Value": 1825.884786
+            },
+            {
+              "EndDate": "2026-07-31T00:00:00",
+              "Value": 1825.298803
+            },
+            {
+              "EndDate": "2026-08-31T00:00:00",
+              "Value": 1855.260038
+            },
+            {
+              "EndDate": "2026-09-30T00:00:00",
+              "Value": 1800.631864
+            },
+            {
+              "EndDate": "2026-10-31T00:00:00",
+              "Value": 1788.143596
+            },
+            {
+              "EndDate": "2026-11-30T00:00:00",
+              "Value": 1744.544443
+            }
+          ],
+          "PeriodCalculation": "Calendar"
+        },
+        {
+          "CurrencyId": "EUR",
+          "NumberOfYears": 10,
+          "StartValue": 1000,
+          "HistoryDetails": [
+            {
+              "EndDate": "2016-12-31T00:00:00",
+              "Value": 1000
+            },
+            {
+              "EndDate": "2017-01-31T00:00:00",
+              "Value": 996.3136
+            },
+            {
+              "EndDate": "2017-02-28T00:00:00",
+              "Value": 1019.393503
+            },
+            {
+              "EndDate": "2017-03-31T00:00:00",
+              "Value": 1026.031488
+            },
+            {
+              "EndDate": "2017-04-30T00:00:00",
+              "Value": 1031.459502
+            },
+            {
+              "EndDate": "2017-05-31T00:00:00",
+              "Value": 1032.846609
+            },
+            {
+              "EndDate": "2017-06-30T00:00:00",
+              "Value": 1023.291539
+            },
+            {
+              "EndDate": "2017-07-31T00:00:00",
+              "Value": 1021.389751
+            },
+            {
+              "EndDate": "2017-08-31T00:00:00",
+              "Value": 1021.365442
+            },
+            {
+              "EndDate": "2017-09-30T00:00:00",
+              "Value": 1034.942351
+            },
+            {
+              "EndDate": "2017-10-31T00:00:00",
+              "Value": 1052.717589
+            },
+            {
+              "EndDate": "2017-11-30T00:00:00",
+              "Value": 1048.255751
+            },
+            {
+              "EndDate": "2017-12-31T00:00:00",
+              "Value": 1051.840157
+            },
+            {
+              "EndDate": "2018-01-31T00:00:00",
+              "Value": 1057.21506
+            },
+            {
+              "EndDate": "2018-02-28T00:00:00",
+              "Value": 1042.49186
+            },
+            {
+              "EndDate": "2018-03-31T00:00:00",
+              "Value": 1033.326272
+            },
+            {
+              "EndDate": "2018-04-30T00:00:00",
+              "Value": 1049.047918
+            },
+            {
+              "EndDate": "2018-05-31T00:00:00",
+              "Value": 1062.607806
+            },
+            {
+              "EndDate": "2018-06-30T00:00:00",
+              "Value": 1059.992516
+            },
+            {
+              "EndDate": "2018-07-31T00:00:00",
+              "Value": 1073.487069
+            },
+            {
+              "EndDate": "2018-08-31T00:00:00",
+              "Value": 1074.773643
+            },
+            {
+              "EndDate": "2018-09-30T00:00:00",
+              "Value": 1074.579861
+            },
+            {
+              "EndDate": "2018-10-31T00:00:00",
+              "Value": 1044.035251
+            },
+            {
+              "EndDate": "2018-11-30T00:00:00",
+              "Value": 1048.424897
+            },
+            {
+              "EndDate": "2018-12-31T00:00:00",
+              "Value": 1015.114341
+            },
+            {
+              "EndDate": "2019-01-31T00:00:00",
+              "Value": 1055.143244
+            },
+            {
+              "EndDate": "2019-02-28T00:00:00",
+              "Value": 1074.1909
+            },
+            {
+              "EndDate": "2019-03-31T00:00:00",
+              "Value": 1093.537293
+            },
+            {
+              "EndDate": "2019-04-30T00:00:00",
+              "Value": 1113.239227
+            },
+            {
+              "EndDate": "2019-05-31T00:00:00",
+              "Value": 1089.521554
+            },
+            {
+              "EndDate": "2019-06-30T00:00:00",
+              "Value": 1118.101012
+            },
+            {
+              "EndDate": "2019-07-31T00:00:00",
+              "Value": 1131.950482
+            },
+            {
+              "EndDate": "2019-08-31T00:00:00",
+              "Value": 1133.191439
+            },
+            {
+              "EndDate": "2019-09-30T00:00:00",
+              "Value": 1148.949372
+            },
+            {
+              "EndDate": "2019-10-31T00:00:00",
+              "Value": 1150.140488
+            },
+            {
+              "EndDate": "2019-11-30T00:00:00",
+              "Value": 1167.787899
+            },
+            {
+              "EndDate": "2019-12-31T00:00:00",
+              "Value": 1176.017534
+            },
+            {
+              "EndDate": "2020-01-31T00:00:00",
+              "Value": 1182.079669
+            },
+            {
+              "EndDate": "2020-02-29T00:00:00",
+              "Value": 1140.314548
+            },
+            {
+              "EndDate": "2020-03-31T00:00:00",
+              "Value": 1048.736685
+            },
+            {
+              "EndDate": "2020-04-30T00:00:00",
+              "Value": 1104.683012
+            },
+            {
+              "EndDate": "2020-05-31T00:00:00",
+              "Value": 1123.209761
+            },
+            {
+              "EndDate": "2020-06-30T00:00:00",
+              "Value": 1139.443399
+            },
+            {
+              "EndDate": "2020-07-31T00:00:00",
+              "Value": 1141.624066
+            },
+            {
+              "EndDate": "2020-08-31T00:00:00",
+              "Value": 1163.300082
+            },
+            {
+              "EndDate": "2020-09-30T00:00:00",
+              "Value": 1159.08533
+            },
+            {
+              "EndDate": "2020-10-31T00:00:00",
+              "Value": 1144.779783
+            },
+            {
+              "EndDate": "2020-11-30T00:00:00",
+              "Value": 1209.515133
+            },
+            {
+              "EndDate": "2020-12-31T00:00:00",
+              "Value": 1225.739327
+            },
+            {
+              "EndDate": "2021-01-31T00:00:00",
+              "Value": 1222.889483
+            },
+            {
+              "EndDate": "2021-02-28T00:00:00",
+              "Value": 1230.406218
+            },
+            {
+              "EndDate": "2021-03-31T00:00:00",
+              "Value": 1266.581022
+            },
+            {
+              "EndDate": "2021-04-30T00:00:00",
+              "Value": 1279.203009
+            },
+            {
+              "EndDate": "2021-05-31T00:00:00",
+              "Value": 1284.284259
+            },
+            {
+              "EndDate": "2021-06-30T00:00:00",
+              "Value": 1308.706722
+            },
+            {
+              "EndDate": "2021-07-31T00:00:00",
+              "Value": 1322.403516
+            },
+            {
+              "EndDate": "2021-08-31T00:00:00",
+              "Value": 1338.864266
+            },
+            {
+              "EndDate": "2021-09-30T00:00:00",
+              "Value": 1316.290613
+            },
+            {
+              "EndDate": "2021-10-31T00:00:00",
+              "Value": 1346.76353
+            },
+            {
+              "EndDate": "2021-11-30T00:00:00",
+              "Value": 1347.227221
+            },
+            {
+              "EndDate": "2021-12-31T00:00:00",
+              "Value": 1366.868177
+            },
+            {
+              "EndDate": "2022-01-31T00:00:00",
+              "Value": 1331.318943
+            },
+            {
+              "EndDate": "2022-02-28T00:00:00",
+              "Value": 1304.743287
+            },
+            {
+              "EndDate": "2022-03-31T00:00:00",
+              "Value": 1308.733062
+            },
+            {
+              "EndDate": "2022-04-30T00:00:00",
+              "Value": 1276.162229
+            },
+            {
+              "EndDate": "2022-05-31T00:00:00",
+              "Value": 1264.102752
+            },
+            {
+              "EndDate": "2022-06-30T00:00:00",
+              "Value": 1210.952793
+            },
+            {
+              "EndDate": "2022-07-31T00:00:00",
+              "Value": 1282.471423
+            },
+            {
+              "EndDate": "2022-08-31T00:00:00",
+              "Value": 1244.006514
+            },
+            {
+              "EndDate": "2022-09-30T00:00:00",
+              "Value": 1179.922513
+            },
+            {
+              "EndDate": "2022-10-31T00:00:00",
+              "Value": 1210.419853
+            },
+            {
+              "EndDate": "2022-11-30T00:00:00",
+              "Value": 1248.451729
+            },
+            {
+              "EndDate": "2022-12-31T00:00:00",
+              "Value": 1198.94862
+            },
+            {
+              "EndDate": "2023-01-31T00:00:00",
+              "Value": 1242.946078
+            },
+            {
+              "EndDate": "2023-02-28T00:00:00",
+              "Value": 1234.015759
+            },
+            {
+              "EndDate": "2023-03-31T00:00:00",
+              "Value": 1244.549564
+            },
+            {
+              "EndDate": "2023-04-30T00:00:00",
+              "Value": 1249.012892
+            },
+            {
+              "EndDate": "2023-05-31T00:00:00",
+              "Value": 1255.175147
+            },
+            {
+              "EndDate": "2023-06-30T00:00:00",
+              "Value": 1273.651451
+            },
+            {
+              "EndDate": "2023-07-31T00:00:00",
+              "Value": 1289.619347
+            },
+            {
+              "EndDate": "2023-08-31T00:00:00",
+              "Value": 1279.494287
+            },
+            {
+              "EndDate": "2023-09-30T00:00:00",
+              "Value": 1258.123918
+            },
+            {
+              "EndDate": "2023-10-31T00:00:00",
+              "Value": 1235.865441
+            },
+            {
+              "EndDate": "2023-11-30T00:00:00",
+              "Value": 1288.999622
+            },
+            {
+              "EndDate": "2023-12-31T00:00:00",
+              "Value": 1330.660218
+            },
+            {
+              "EndDate": "2024-01-31T00:00:00",
+              "Value": 1342.504957
+            },
+            {
+              "EndDate": "2024-02-29T00:00:00",
+              "Value": 1363.886899
+            },
+            {
+              "EndDate": "2024-03-31T00:00:00",
+              "Value": 1393.262023
+            },
+            {
+              "EndDate": "2024-04-30T00:00:00",
+              "Value": 1370.723502
+            },
+            {
+              "EndDate": "2024-05-31T00:00:00",
+              "Value": 1393.311654
+            },
+            {
+              "EndDate": "2024-06-30T00:00:00",
+              "Value": 1412.041803
+            },
+            {
+              "EndDate": "2024-07-31T00:00:00",
+              "Value": 1431.675962
+            },
+            {
+              "EndDate": "2024-08-31T00:00:00",
+              "Value": 1439.784259
+            },
+            {
+              "EndDate": "2024-09-30T00:00:00",
+              "Value": 1453.338964
+            },
+            {
+              "EndDate": "2024-10-31T00:00:00",
+              "Value": 1442.133139
+            },
+            {
+              "EndDate": "2024-11-30T00:00:00",
+              "Value": 1490.293608
+            },
+            {
+              "EndDate": "2024-12-31T00:00:00",
+              "Value": 1479.294198
+            },
+            {
+              "EndDate": "2025-01-31T00:00:00",
+              "Value": 1508.694579
+            },
+            {
+              "EndDate": "2025-02-28T00:00:00",
+              "Value": 1516.426186
+            },
+            {
+              "EndDate": "2025-03-31T00:00:00",
+              "Value": 1461.457556
+            },
+            {
+              "EndDate": "2025-04-30T00:00:00",
+              "Value": 1445.165666
+            },
+            {
+              "EndDate": "2025-05-31T00:00:00",
+              "Value": 1484.684154
+            },
+            {
+              "EndDate": "2025-06-30T00:00:00",
+              "Value": 1491.644205
+            },
+            {
+              "EndDate": "2025-07-31T00:00:00",
+              "Value": 1514.625669
+            },
+            {
+              "EndDate": "2025-08-31T00:00:00",
+              "Value": 1519.764188
+            },
+            {
+              "EndDate": "2025-09-30T00:00:00",
+              "Value": 1542.691807
+            },
+            {
+              "EndDate": "2025-10-31T00:00:00",
+              "Value": 1574.70513
+            },
+            {
+              "EndDate": "2025-11-30T00:00:00",
+              "Value": 1574.961807
+            },
+            {
+              "EndDate": "2025-12-31T00:00:00",
+              "Value": 1575.225298
+            },
+            {
+              "EndDate": "2026-01-31T00:00:00",
+              "Value": 1593.81658
+            },
+            {
+              "EndDate": "2026-02-28T00:00:00",
+              "Value": 1623.148224
+            },
+            {
+              "EndDate": "2026-03-31T00:00:00",
+              "Value": 1564.477746
+            },
+            {
+              "EndDate": "2026-04-30T00:00:00",
+              "Value": 1624.236572
+            },
+            {
+              "EndDate": "2026-05-31T00:00:00",
+              "Value": 1668.769565
+            },
+            {
+              "EndDate": "2026-06-30T00:00:00",
+              "Value": 1684.469182
+            },
+            {
+              "EndDate": "2026-07-31T00:00:00",
+              "Value": 1673.320523
+            },
+            {
+              "EndDate": "2026-08-31T00:00:00",
+              "Value": 1684.604058
+            },
+            {
+              "EndDate": "2026-09-30T00:00:00",
+              "Value": 1672.073636
+            },
+            {
+              "EndDate": "2026-10-31T00:00:00",
+              "Value": 1689.559848
+            },
+            {
+              "EndDate": "2026-11-30T00:00:00",
+              "Value": 1691.550656
+            }
+          ],
+          "PeriodCalculation": "Calendar"
+        }
+      ],
+      "Portfolios": []
+    }
+  ],
+  "FundBenchmark": [
+    {
+      "Id": "F00000M0V6",
+      "Name": "FTSE Eurozone Govt Bond 3-5Y TR EUR",
+      "Weighting": 25
+    },
+    {
+      "Id": "F00000URFF",
+      "Name": "S&P 500",
+      "Weighting": 15
+    },
+    {
+      "Id": "FOUSA05ZXC",
+      "Name": "STOXX Europe 600 NR EUR",
+      "Weighting": 60
+    }
+  ],
+  "Portfolios": [
+    {
+      "Date": "2025-03-31T00:00:00",
+      "SuppressionExpiration": "2025-04-30T00:00:00",
+      "ReleaseStatisticsDate": "2025-04-30T00:00:00",
+      "ReleaseTopHoldingDate": "2025-04-30T00:00:00",
+      "TopNcount": 10,
+      "CurrencyId": "EUR",
+      "Statistics": "Latest",
+      "Holdings": "Unsuppressed",
+      "Id": 158479,
+      "TotalMarketValues": [
+        {
+          "Value": 26991668,
+          "CurrencyId": "EUR",
+          "SalePosition": "N"
+        },
+        {
+          "Value": 30313491,
+          "CurrencyId": "EUR",
+          "SalePosition": "L"
+        },
+        {
+          "Value": 3321823,
+          "CurrencyId": "EUR",
+          "SalePosition": "S"
+        },
+        {
+          "Value": 26991668,
+          "CurrencyId": "EUR",
+          "SalePosition": "N"
+        }
+      ],
+      "AssetAllocations": [
+        {
+          "Type": "MorningStarDefault",
+          "SalePosition": "N",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 72.85473,
+              "Type": "1"
+            },
+            {
+              "Value": 25.08667,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 2.00526,
+              "Type": "7"
+            },
+            {
+              "Value": 0.05334,
+              "Type": "8"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        },
+        {
+          "Type": "MorningStarDefault",
+          "SalePosition": "S",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 0.44077,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 12.31594,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "8"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        },
+        {
+          "Type": "MorningStarDefault",
+          "SalePosition": "L",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 72.85473,
+              "Type": "1"
+            },
+            {
+              "Value": 25.52744,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 14.3212,
+              "Type": "7"
+            },
+            {
+              "Value": 0.05334,
+              "Type": "8"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        },
+        {
+          "Type": "MorningStarDefault",
+          "SalePosition": "N",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 72.85473,
+              "Type": "1"
+            },
+            {
+              "Value": 25.08667,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 2.00526,
+              "Type": "7"
+            },
+            {
+              "Value": 0.05334,
+              "Type": "8"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        },
+        {
+          "Type": "MorningstarUK6",
+          "SalePosition": "N",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 59.95644,
+              "Type": "1"
+            },
+            {
+              "Value": 9.1591,
+              "Type": "2"
+            },
+            {
+              "Value": 3.73919,
+              "Type": "3"
+            },
+            {
+              "Value": 25.08667,
+              "Type": "4"
+            },
+            {
+              "Value": 2.00526,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0.05334,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        },
+        {
+          "Type": "MorningstarUK6",
+          "SalePosition": "L",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 59.95644,
+              "Type": "1"
+            },
+            {
+              "Value": 9.1591,
+              "Type": "2"
+            },
+            {
+              "Value": 3.73919,
+              "Type": "3"
+            },
+            {
+              "Value": 25.52744,
+              "Type": "4"
+            },
+            {
+              "Value": 14.3212,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0.05334,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        },
+        {
+          "Type": "MorningstarUK6",
+          "SalePosition": "S",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 0,
+              "Type": "2"
+            },
+            {
+              "Value": 0,
+              "Type": "3"
+            },
+            {
+              "Value": 0.44077,
+              "Type": "4"
+            },
+            {
+              "Value": 12.31594,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        },
+        {
+          "Type": "MorningstarEUR3",
+          "SalePosition": "N",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 72.85473,
+              "Type": "1"
+            },
+            {
+              "Value": 25.08667,
+              "Type": "2"
+            },
+            {
+              "Value": 2.00526,
+              "Type": "3"
+            },
+            {
+              "Value": 0.05334,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        },
+        {
+          "Type": "MorningstarEUR3",
+          "SalePosition": "L",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 72.85473,
+              "Type": "1"
+            },
+            {
+              "Value": 25.52744,
+              "Type": "2"
+            },
+            {
+              "Value": 14.3212,
+              "Type": "3"
+            },
+            {
+              "Value": 0.05334,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        },
+        {
+          "Type": "MorningstarEUR3",
+          "SalePosition": "S",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 0.44077,
+              "Type": "2"
+            },
+            {
+              "Value": 12.31594,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "99"
+            }
+          ]
+        }
+      ],
+      "AssetAllocationBreakdown": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 0,
+          "BreakdownValues": [
+            {
+              "Value": 0.03632,
+              "Type": "2"
+            },
+            {
+              "Value": 0.01773,
+              "Type": "4"
+            },
+            {
+              "Value": 0.03211,
+              "Type": "5"
+            },
+            {
+              "Value": 0.0084,
+              "Type": "6"
+            },
+            {
+              "Value": 0.01475,
+              "Type": "7"
+            },
+            {
+              "Value": 0.44772,
+              "Type": "8"
+            },
+            {
+              "Value": 0.0238,
+              "Type": "9"
+            },
+            {
+              "Value": 0.00859,
+              "Type": "10"
+            },
+            {
+              "Value": 0.03158,
+              "Type": "11"
+            },
+            {
+              "Value": 0.02173,
+              "Type": "12"
+            },
+            {
+              "Value": 9.1591,
+              "Type": "27"
+            },
+            {
+              "Value": 59.95644,
+              "Type": "28"
+            },
+            {
+              "Value": 0.04028,
+              "Type": "29"
+            },
+            {
+              "Value": 0.0786,
+              "Type": "30"
+            },
+            {
+              "Value": 0.96702,
+              "Type": "31"
+            },
+            {
+              "Value": 2.01056,
+              "Type": "32"
+            },
+            {
+              "Value": 0.00728,
+              "Type": "34"
+            },
+            {
+              "Value": 1.10691,
+              "Type": "44"
+            },
+            {
+              "Value": 23.96774,
+              "Type": "45"
+            },
+            {
+              "Value": 0.00462,
+              "Type": "47"
+            },
+            {
+              "Value": 0.00012,
+              "Type": "50"
+            },
+            {
+              "Value": 2.00526,
+              "Type": "56"
+            },
+            {
+              "Value": 0.05334,
+              "Type": "57"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 0.032211,
+              "Type": "2"
+            },
+            {
+              "Value": 0.015724,
+              "Type": "4"
+            },
+            {
+              "Value": 0.028477,
+              "Type": "5"
+            },
+            {
+              "Value": 0.00745,
+              "Type": "6"
+            },
+            {
+              "Value": 0.013081,
+              "Type": "7"
+            },
+            {
+              "Value": 0.397067,
+              "Type": "8"
+            },
+            {
+              "Value": 0.021107,
+              "Type": "9"
+            },
+            {
+              "Value": 0.007618,
+              "Type": "10"
+            },
+            {
+              "Value": 0.028007,
+              "Type": "11"
+            },
+            {
+              "Value": 0.019272,
+              "Type": "12"
+            },
+            {
+              "Value": 8.122887,
+              "Type": "27"
+            },
+            {
+              "Value": 53.173279,
+              "Type": "28"
+            },
+            {
+              "Value": 0.035723,
+              "Type": "29"
+            },
+            {
+              "Value": 0.069708,
+              "Type": "30"
+            },
+            {
+              "Value": 0.857616,
+              "Type": "31"
+            },
+            {
+              "Value": 1.783096,
+              "Type": "32"
+            },
+            {
+              "Value": 0.006456,
+              "Type": "34"
+            },
+            {
+              "Value": 1.372584,
+              "Type": "44"
+            },
+            {
+              "Value": 21.256154,
+              "Type": "45"
+            },
+            {
+              "Value": 0.004097,
+              "Type": "47"
+            },
+            {
+              "Value": 0.000106,
+              "Type": "50"
+            },
+            {
+              "Value": 12.700974,
+              "Type": "56"
+            },
+            {
+              "Value": 0.047305,
+              "Type": "57"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 87.24329,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "2"
+            },
+            {
+              "Value": 0,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "8"
+            },
+            {
+              "Value": 0,
+              "Type": "9"
+            },
+            {
+              "Value": 0,
+              "Type": "10"
+            },
+            {
+              "Value": 0,
+              "Type": "11"
+            },
+            {
+              "Value": 0,
+              "Type": "12"
+            },
+            {
+              "Value": 0,
+              "Type": "27"
+            },
+            {
+              "Value": 0,
+              "Type": "28"
+            },
+            {
+              "Value": 0,
+              "Type": "29"
+            },
+            {
+              "Value": 0,
+              "Type": "30"
+            },
+            {
+              "Value": 0,
+              "Type": "31"
+            },
+            {
+              "Value": 0,
+              "Type": "32"
+            },
+            {
+              "Value": 0,
+              "Type": "34"
+            },
+            {
+              "Value": 3.455201,
+              "Type": "44"
+            },
+            {
+              "Value": 0,
+              "Type": "45"
+            },
+            {
+              "Value": 0,
+              "Type": "47"
+            },
+            {
+              "Value": 0,
+              "Type": "50"
+            },
+            {
+              "Value": 96.544799,
+              "Type": "56"
+            },
+            {
+              "Value": 0,
+              "Type": "57"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 0.01813,
+              "Type": "1"
+            },
+            {
+              "Value": 5.046939,
+              "Type": "4"
+            },
+            {
+              "Value": 0.02009,
+              "Type": "5"
+            },
+            {
+              "Value": 0.68891,
+              "Type": "6"
+            },
+            {
+              "Value": 0.14047,
+              "Type": "12"
+            },
+            {
+              "Value": 45.517275,
+              "Type": "13"
+            },
+            {
+              "Value": 7.797759,
+              "Type": "14"
+            },
+            {
+              "Value": 0.76327,
+              "Type": "15"
+            },
+            {
+              "Value": 9.801829,
+              "Type": "16"
+            },
+            {
+              "Value": 0.04028,
+              "Type": "17"
+            },
+            {
+              "Value": 1.04562,
+              "Type": "18"
+            },
+            {
+              "Value": 1.96703,
+              "Type": "19"
+            },
+            {
+              "Value": 0.00713,
+              "Type": "20"
+            },
+            {
+              "Value": 0.02654,
+              "Type": "23"
+            },
+            {
+              "Value": 23.941198,
+              "Type": "26"
+            },
+            {
+              "Value": 1.11419,
+              "Type": "27"
+            },
+            {
+              "Value": 0.00462,
+              "Type": "29"
+            },
+            {
+              "Value": 0.00012,
+              "Type": "31"
+            },
+            {
+              "Value": 2.00526,
+              "Type": "37"
+            },
+            {
+              "Value": 0.05334,
+              "Type": "38"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": None,
+          "BreakdownValues": [
+            {
+              "Value": 0.016079,
+              "Type": "1"
+            },
+            {
+              "Value": 4.475955,
+              "Type": "4"
+            },
+            {
+              "Value": 0.017817,
+              "Type": "5"
+            },
+            {
+              "Value": 0.61097,
+              "Type": "6"
+            },
+            {
+              "Value": 0.124578,
+              "Type": "12"
+            },
+            {
+              "Value": 40.367687,
+              "Type": "13"
+            },
+            {
+              "Value": 6.915561,
+              "Type": "14"
+            },
+            {
+              "Value": 0.676918,
+              "Type": "15"
+            },
+            {
+              "Value": 8.692901,
+              "Type": "16"
+            },
+            {
+              "Value": 0.035723,
+              "Type": "17"
+            },
+            {
+              "Value": 0.927324,
+              "Type": "18"
+            },
+            {
+              "Value": 1.74449,
+              "Type": "19"
+            },
+            {
+              "Value": 0.006323,
+              "Type": "20"
+            },
+            {
+              "Value": 0.023537,
+              "Type": "23"
+            },
+            {
+              "Value": 21.232615,
+              "Type": "26"
+            },
+            {
+              "Value": 1.37904,
+              "Type": "27"
+            },
+            {
+              "Value": 0.004097,
+              "Type": "29"
+            },
+            {
+              "Value": 0.000106,
+              "Type": "31"
+            },
+            {
+              "Value": 12.700973,
+              "Type": "37"
+            },
+            {
+              "Value": 0.047305,
+              "Type": "38"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 87.24329,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 0,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0,
+              "Type": "12"
+            },
+            {
+              "Value": 0,
+              "Type": "13"
+            },
+            {
+              "Value": 0,
+              "Type": "14"
+            },
+            {
+              "Value": 0,
+              "Type": "15"
+            },
+            {
+              "Value": 0,
+              "Type": "16"
+            },
+            {
+              "Value": 0,
+              "Type": "17"
+            },
+            {
+              "Value": 0,
+              "Type": "18"
+            },
+            {
+              "Value": 0,
+              "Type": "19"
+            },
+            {
+              "Value": 0,
+              "Type": "20"
+            },
+            {
+              "Value": 0,
+              "Type": "23"
+            },
+            {
+              "Value": 0,
+              "Type": "26"
+            },
+            {
+              "Value": 3.455201,
+              "Type": "27"
+            },
+            {
+              "Value": 0,
+              "Type": "29"
+            },
+            {
+              "Value": 0,
+              "Type": "31"
+            },
+            {
+              "Value": 96.544799,
+              "Type": "37"
+            },
+            {
+              "Value": 0,
+              "Type": "38"
+            }
+          ]
+        }
+      ],
+      "SpecialBreakdown": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 99.13084,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 99.781398,
+              "Type": "2"
+            },
+            {
+              "Value": 0.218602,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 99.13084,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 99.781398,
+              "Type": "2"
+            },
+            {
+              "Value": 0.218602,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 100,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 0,
+              "Type": "2"
+            },
+            {
+              "Value": 0,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            }
+          ]
+        }
+      ],
+      "RegionalExposure": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 27.14527,
+          "BreakdownValues": [
+            {
+              "Value": 12.57173,
+              "Type": "1"
+            },
+            {
+              "Value": 0.882208,
+              "Type": "2"
+            },
+            {
+              "Value": 0.175623,
+              "Type": "3"
+            },
+            {
+              "Value": 8.118251,
+              "Type": "4"
+            },
+            {
+              "Value": 61.186638,
+              "Type": "5"
+            },
+            {
+              "Value": 12.990989,
+              "Type": "6"
+            },
+            {
+              "Value": 0.049962,
+              "Type": "7"
+            },
+            {
+              "Value": 0.096795,
+              "Type": "8"
+            },
+            {
+              "Value": 2.437302,
+              "Type": "9"
+            },
+            {
+              "Value": 0.055288,
+              "Type": "10"
+            },
+            {
+              "Value": 0.107886,
+              "Type": "11"
+            },
+            {
+              "Value": 0.466408,
+              "Type": "12"
+            },
+            {
+              "Value": 0.860919,
+              "Type": "13"
+            },
+            {
+              "Value": 1.1833,
+              "Type": "14"
+            },
+            {
+              "Value": 98.8167,
+              "Type": "15"
+            },
+            {
+              "Value": 0,
+              "Type": "16"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 27.14527,
+          "BreakdownValues": [
+            {
+              "Value": 12.57173,
+              "Type": "1"
+            },
+            {
+              "Value": 0.882208,
+              "Type": "2"
+            },
+            {
+              "Value": 0.175623,
+              "Type": "3"
+            },
+            {
+              "Value": 8.118251,
+              "Type": "4"
+            },
+            {
+              "Value": 61.186638,
+              "Type": "5"
+            },
+            {
+              "Value": 12.990989,
+              "Type": "6"
+            },
+            {
+              "Value": 0.049962,
+              "Type": "7"
+            },
+            {
+              "Value": 0.096795,
+              "Type": "8"
+            },
+            {
+              "Value": 2.437302,
+              "Type": "9"
+            },
+            {
+              "Value": 0.055288,
+              "Type": "10"
+            },
+            {
+              "Value": 0.107886,
+              "Type": "11"
+            },
+            {
+              "Value": 0.466408,
+              "Type": "12"
+            },
+            {
+              "Value": 0.860919,
+              "Type": "13"
+            },
+            {
+              "Value": 1.1833,
+              "Type": "14"
+            },
+            {
+              "Value": 98.8167,
+              "Type": "15"
+            },
+            {
+              "Value": 0,
+              "Type": "16"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 100,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 0,
+              "Type": "2"
+            },
+            {
+              "Value": 0,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "8"
+            },
+            {
+              "Value": 0,
+              "Type": "9"
+            },
+            {
+              "Value": 0,
+              "Type": "10"
+            },
+            {
+              "Value": 0,
+              "Type": "11"
+            },
+            {
+              "Value": 0,
+              "Type": "12"
+            },
+            {
+              "Value": 0,
+              "Type": "13"
+            },
+            {
+              "Value": 0,
+              "Type": "14"
+            },
+            {
+              "Value": 0,
+              "Type": "15"
+            },
+            {
+              "Value": 0,
+              "Type": "16"
+            }
+          ]
+        }
+      ],
+      "MarketCapitalBreakdown": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 27.15938,
+          "BreakdownValues": [
+            {
+              "Value": 52.37082,
+              "Type": "1"
+            },
+            {
+              "Value": 27.257113,
+              "Type": "2"
+            },
+            {
+              "Value": 14.027201,
+              "Type": "3"
+            },
+            {
+              "Value": 4.943945,
+              "Type": "4"
+            },
+            {
+              "Value": 1.400922,
+              "Type": "5"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 27.15938,
+          "BreakdownValues": [
+            {
+              "Value": 52.37082,
+              "Type": "1"
+            },
+            {
+              "Value": 27.257113,
+              "Type": "2"
+            },
+            {
+              "Value": 14.027201,
+              "Type": "3"
+            },
+            {
+              "Value": 4.943945,
+              "Type": "4"
+            },
+            {
+              "Value": 1.400922,
+              "Type": "5"
+            }
+          ]
+        }
+      ],
+      "StyleBoxBreakdown": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 27.15937,
+          "BreakdownValues": [
+            {
+              "Value": 22.055932,
+              "Type": "1"
+            },
+            {
+              "Value": 31.246325,
+              "Type": "2"
+            },
+            {
+              "Value": 26.325665,
+              "Type": "3"
+            },
+            {
+              "Value": 4.079221,
+              "Type": "4"
+            },
+            {
+              "Value": 5.26183,
+              "Type": "5"
+            },
+            {
+              "Value": 4.686148,
+              "Type": "6"
+            },
+            {
+              "Value": 3.039581,
+              "Type": "7"
+            },
+            {
+              "Value": 2.498139,
+              "Type": "8"
+            },
+            {
+              "Value": 0.807159,
+              "Type": "9"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 27.15937,
+          "BreakdownValues": [
+            {
+              "Value": 22.055932,
+              "Type": "1"
+            },
+            {
+              "Value": 31.246325,
+              "Type": "2"
+            },
+            {
+              "Value": 26.325665,
+              "Type": "3"
+            },
+            {
+              "Value": 4.079221,
+              "Type": "4"
+            },
+            {
+              "Value": 5.26183,
+              "Type": "5"
+            },
+            {
+              "Value": 4.686148,
+              "Type": "6"
+            },
+            {
+              "Value": 3.039581,
+              "Type": "7"
+            },
+            {
+              "Value": 2.498139,
+              "Type": "8"
+            },
+            {
+              "Value": 0.807159,
+              "Type": "9"
+            }
+          ]
+        }
+      ],
+      "GlobalStockSectorBreakdown": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 27.14526,
+          "BreakdownValues": [
+            {
+              "Value": 6.262791,
+              "Type": "101"
+            },
+            {
+              "Value": 8.075617,
+              "Type": "102"
+            },
+            {
+              "Value": 20.26457,
+              "Type": "103"
+            },
+            {
+              "Value": 0.177065,
+              "Type": "104"
+            },
+            {
+              "Value": 6.646911,
+              "Type": "205"
+            },
+            {
+              "Value": 14.171473,
+              "Type": "206"
+            },
+            {
+              "Value": 4.439368,
+              "Type": "207"
+            },
+            {
+              "Value": 5.260536,
+              "Type": "308"
+            },
+            {
+              "Value": 2.568069,
+              "Type": "309"
+            },
+            {
+              "Value": 18.596045,
+              "Type": "310"
+            },
+            {
+              "Value": 13.537554,
+              "Type": "311"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 27.14526,
+          "BreakdownValues": [
+            {
+              "Value": 6.262791,
+              "Type": "101"
+            },
+            {
+              "Value": 8.075617,
+              "Type": "102"
+            },
+            {
+              "Value": 20.26457,
+              "Type": "103"
+            },
+            {
+              "Value": 0.177065,
+              "Type": "104"
+            },
+            {
+              "Value": 6.646911,
+              "Type": "205"
+            },
+            {
+              "Value": 14.171473,
+              "Type": "206"
+            },
+            {
+              "Value": 4.439368,
+              "Type": "207"
+            },
+            {
+              "Value": 5.260536,
+              "Type": "308"
+            },
+            {
+              "Value": 2.568069,
+              "Type": "309"
+            },
+            {
+              "Value": 18.596045,
+              "Type": "310"
+            },
+            {
+              "Value": 13.537554,
+              "Type": "311"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 100,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "101"
+            },
+            {
+              "Value": 0,
+              "Type": "102"
+            },
+            {
+              "Value": 0,
+              "Type": "103"
+            },
+            {
+              "Value": 0,
+              "Type": "104"
+            },
+            {
+              "Value": 0,
+              "Type": "205"
+            },
+            {
+              "Value": 0,
+              "Type": "206"
+            },
+            {
+              "Value": 0,
+              "Type": "207"
+            },
+            {
+              "Value": 0,
+              "Type": "308"
+            },
+            {
+              "Value": 0,
+              "Type": "309"
+            },
+            {
+              "Value": 0,
+              "Type": "310"
+            },
+            {
+              "Value": 0,
+              "Type": "311"
+            }
+          ]
+        }
+      ],
+      "IndustryGroupBreakdown": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 27.14528,
+          "BreakdownValues": [
+            {
+              "Value": 0.004914,
+              "Type": "10120"
+            },
+            {
+              "Value": 4.825425,
+              "Type": "10130"
+            },
+            {
+              "Value": 0.297345,
+              "Type": "10140"
+            },
+            {
+              "Value": 0.743878,
+              "Type": "10150"
+            },
+            {
+              "Value": 0.391231,
+              "Type": "10160"
+            },
+            {
+              "Value": 1.354408,
+              "Type": "10200"
+            },
+            {
+              "Value": 0.009869,
+              "Type": "10220"
+            },
+            {
+              "Value": 0.079556,
+              "Type": "10230"
+            },
+            {
+              "Value": 0.010445,
+              "Type": "10240"
+            },
+            {
+              "Value": 0.115147,
+              "Type": "10250"
+            },
+            {
+              "Value": 0.020026,
+              "Type": "10270"
+            },
+            {
+              "Value": 4.917554,
+              "Type": "10280"
+            },
+            {
+              "Value": 1.568629,
+              "Type": "10290"
+            },
+            {
+              "Value": 1.319544,
+              "Type": "10310"
+            },
+            {
+              "Value": 12.842215,
+              "Type": "10320"
+            },
+            {
+              "Value": 2.887102,
+              "Type": "10330"
+            },
+            {
+              "Value": 3.161744,
+              "Type": "10340"
+            },
+            {
+              "Value": 0.02133,
+              "Type": "10350"
+            },
+            {
+              "Value": 0.03264,
+              "Type": "10360"
+            },
+            {
+              "Value": 0.024405,
+              "Type": "10410"
+            },
+            {
+              "Value": 0.15266,
+              "Type": "10420"
+            },
+            {
+              "Value": 0.001935,
+              "Type": "20520"
+            },
+            {
+              "Value": 6.644964,
+              "Type": "20525"
+            },
+            {
+              "Value": 0.009787,
+              "Type": "20610"
+            },
+            {
+              "Value": 13.606092,
+              "Type": "20620"
+            },
+            {
+              "Value": 0.53969,
+              "Type": "20650"
+            },
+            {
+              "Value": 0.009622,
+              "Type": "20660"
+            },
+            {
+              "Value": 0.006286,
+              "Type": "20670"
+            },
+            {
+              "Value": 4.439369,
+              "Type": "20720"
+            },
+            {
+              "Value": 3.837528,
+              "Type": "30810"
+            },
+            {
+              "Value": 1.42301,
+              "Type": "30830"
+            },
+            {
+              "Value": 1.997029,
+              "Type": "30910"
+            },
+            {
+              "Value": 0.571041,
+              "Type": "30920"
+            },
+            {
+              "Value": 5.014363,
+              "Type": "31010"
+            },
+            {
+              "Value": 2.551695,
+              "Type": "31020"
+            },
+            {
+              "Value": 0.017899,
+              "Type": "31030"
+            },
+            {
+              "Value": 2.376373,
+              "Type": "31040"
+            },
+            {
+              "Value": 0.006904,
+              "Type": "31050"
+            },
+            {
+              "Value": 0.008208,
+              "Type": "31060"
+            },
+            {
+              "Value": 6.488982,
+              "Type": "31070"
+            },
+            {
+              "Value": 1.327381,
+              "Type": "31080"
+            },
+            {
+              "Value": 0.804231,
+              "Type": "31090"
+            },
+            {
+              "Value": 7.773855,
+              "Type": "31110"
+            },
+            {
+              "Value": 0.705418,
+              "Type": "31120"
+            },
+            {
+              "Value": 5.058272,
+              "Type": "31130"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 27.14528,
+          "BreakdownValues": [
+            {
+              "Value": 0.004914,
+              "Type": "10120"
+            },
+            {
+              "Value": 4.825425,
+              "Type": "10130"
+            },
+            {
+              "Value": 0.297345,
+              "Type": "10140"
+            },
+            {
+              "Value": 0.743878,
+              "Type": "10150"
+            },
+            {
+              "Value": 0.391231,
+              "Type": "10160"
+            },
+            {
+              "Value": 1.354408,
+              "Type": "10200"
+            },
+            {
+              "Value": 0.009869,
+              "Type": "10220"
+            },
+            {
+              "Value": 0.079556,
+              "Type": "10230"
+            },
+            {
+              "Value": 0.010445,
+              "Type": "10240"
+            },
+            {
+              "Value": 0.115147,
+              "Type": "10250"
+            },
+            {
+              "Value": 0.020026,
+              "Type": "10270"
+            },
+            {
+              "Value": 4.917554,
+              "Type": "10280"
+            },
+            {
+              "Value": 1.568629,
+              "Type": "10290"
+            },
+            {
+              "Value": 1.319544,
+              "Type": "10310"
+            },
+            {
+              "Value": 12.842215,
+              "Type": "10320"
+            },
+            {
+              "Value": 2.887102,
+              "Type": "10330"
+            },
+            {
+              "Value": 3.161744,
+              "Type": "10340"
+            },
+            {
+              "Value": 0.02133,
+              "Type": "10350"
+            },
+            {
+              "Value": 0.03264,
+              "Type": "10360"
+            },
+            {
+              "Value": 0.024405,
+              "Type": "10410"
+            },
+            {
+              "Value": 0.15266,
+              "Type": "10420"
+            },
+            {
+              "Value": 0.001935,
+              "Type": "20520"
+            },
+            {
+              "Value": 6.644964,
+              "Type": "20525"
+            },
+            {
+              "Value": 0.009787,
+              "Type": "20610"
+            },
+            {
+              "Value": 13.606092,
+              "Type": "20620"
+            },
+            {
+              "Value": 0.53969,
+              "Type": "20650"
+            },
+            {
+              "Value": 0.009622,
+              "Type": "20660"
+            },
+            {
+              "Value": 0.006286,
+              "Type": "20670"
+            },
+            {
+              "Value": 4.439369,
+              "Type": "20720"
+            },
+            {
+              "Value": 3.837528,
+              "Type": "30810"
+            },
+            {
+              "Value": 1.42301,
+              "Type": "30830"
+            },
+            {
+              "Value": 1.997029,
+              "Type": "30910"
+            },
+            {
+              "Value": 0.571041,
+              "Type": "30920"
+            },
+            {
+              "Value": 5.014363,
+              "Type": "31010"
+            },
+            {
+              "Value": 2.551695,
+              "Type": "31020"
+            },
+            {
+              "Value": 0.017899,
+              "Type": "31030"
+            },
+            {
+              "Value": 2.376373,
+              "Type": "31040"
+            },
+            {
+              "Value": 0.006904,
+              "Type": "31050"
+            },
+            {
+              "Value": 0.008208,
+              "Type": "31060"
+            },
+            {
+              "Value": 6.488982,
+              "Type": "31070"
+            },
+            {
+              "Value": 1.327381,
+              "Type": "31080"
+            },
+            {
+              "Value": 0.804231,
+              "Type": "31090"
+            },
+            {
+              "Value": 7.773855,
+              "Type": "31110"
+            },
+            {
+              "Value": 0.705418,
+              "Type": "31120"
+            },
+            {
+              "Value": 5.058272,
+              "Type": "31130"
+            }
+          ]
+        }
+      ],
+      "CashBreakdown": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 97.99475,
+          "BreakdownValues": [
+            {
+              "Value": 0.182022,
+              "Type": "1"
+            },
+            {
+              "Value": 1.568882,
+              "Type": "4"
+            },
+            {
+              "Value": 32.210946,
+              "Type": "9"
+            },
+            {
+              "Value": 0.311183,
+              "Type": "10"
+            },
+            {
+              "Value": 104.694178,
+              "Type": "11"
+            },
+            {
+              "Value": 526.180775,
+              "Type": "13"
+            },
+            {
+              "Value": -48.700162,
+              "Type": "14"
+            },
+            {
+              "Value": -516.447824,
+              "Type": "15"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 85.67881,
+          "BreakdownValues": [
+            {
+              "Value": 0.025487,
+              "Type": "1"
+            },
+            {
+              "Value": 0.219674,
+              "Type": "4"
+            },
+            {
+              "Value": 4.51017,
+              "Type": "9"
+            },
+            {
+              "Value": 0.043572,
+              "Type": "10"
+            },
+            {
+              "Value": 16.046222,
+              "Type": "11"
+            },
+            {
+              "Value": 73.723133,
+              "Type": "13"
+            },
+            {
+              "Value": 5.431741,
+              "Type": "14"
+            },
+            {
+              "Value": 0,
+              "Type": "15"
+            }
+          ]
+        }
+      ],
+      "GlobalBondSectorBreakdownLevel1": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 72.90807,
+          "BreakdownValues": [
+            {
+              "Value": 86.874025,
+              "Type": "10"
+            },
+            {
+              "Value": 5.73776,
+              "Type": "30"
+            },
+            {
+              "Value": -31.516913,
+              "Type": "50"
+            },
+            {
+              "Value": 38.905128,
+              "Type": "60"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 87.24329,
+          "BreakdownValues": [
+            {
+              "Value": 3.455201,
+              "Type": "10"
+            },
+            {
+              "Value": 0,
+              "Type": "30"
+            },
+            {
+              "Value": 96.491572,
+              "Type": "50"
+            },
+            {
+              "Value": 0.053227,
+              "Type": "60"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 60.15136,
+          "BreakdownValues": [
+            {
+              "Value": 60.16923,
+              "Type": "10"
+            },
+            {
+              "Value": 3.900936,
+              "Type": "30"
+            },
+            {
+              "Value": 9.46233,
+              "Type": "50"
+            },
+            {
+              "Value": 26.467503,
+              "Type": "60"
+            }
+          ]
+        }
+      ],
+      "GlobalBondSectorBreakdownLevel2": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 72.90807,
+          "BreakdownValues": [
+            {
+              "Value": 82.242535,
+              "Type": "1010"
+            },
+            {
+              "Value": 4.63149,
+              "Type": "1020"
+            },
+            {
+              "Value": 5.73776,
+              "Type": "3030"
+            },
+            {
+              "Value": -31.516913,
+              "Type": "5010"
+            },
+            {
+              "Value": 38.905128,
+              "Type": "6020"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 87.24329,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1010"
+            },
+            {
+              "Value": 3.455201,
+              "Type": "1020"
+            },
+            {
+              "Value": 0,
+              "Type": "3030"
+            },
+            {
+              "Value": 96.491572,
+              "Type": "5010"
+            },
+            {
+              "Value": 0.053227,
+              "Type": "6020"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 60.15136,
+          "BreakdownValues": [
+            {
+              "Value": 55.914305,
+              "Type": "1010"
+            },
+            {
+              "Value": 4.254926,
+              "Type": "1020"
+            },
+            {
+              "Value": 3.900936,
+              "Type": "3030"
+            },
+            {
+              "Value": 9.46233,
+              "Type": "5010"
+            },
+            {
+              "Value": 26.467503,
+              "Type": "6020"
+            }
+          ]
+        }
+      ],
+      "GlobalBondSectorBreakdownLevel3": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 72.90807,
+          "BreakdownValues": [
+            {
+              "Value": 82.242535,
+              "Type": "101010"
+            },
+            {
+              "Value": 4.630383,
+              "Type": "102010"
+            },
+            {
+              "Value": 0.000443,
+              "Type": "102020"
+            },
+            {
+              "Value": 0.000701,
+              "Type": "102030"
+            },
+            {
+              "Value": 0.043039,
+              "Type": "303002"
+            },
+            {
+              "Value": 1.565079,
+              "Type": "303003"
+            },
+            {
+              "Value": 4.059438,
+              "Type": "303006"
+            },
+            {
+              "Value": 0.070205,
+              "Type": "303010"
+            },
+            {
+              "Value": -3.604616,
+              "Type": "501011"
+            },
+            {
+              "Value": 0.116123,
+              "Type": "501012"
+            },
+            {
+              "Value": 0.040935,
+              "Type": "501013"
+            },
+            {
+              "Value": -38.225664,
+              "Type": "501014"
+            },
+            {
+              "Value": 2.384142,
+              "Type": "501021"
+            },
+            {
+              "Value": 0.023033,
+              "Type": "501022"
+            },
+            {
+              "Value": 7.749097,
+              "Type": "501023"
+            },
+            {
+              "Value": 38.905128,
+              "Type": "602030"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 87.24329,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "101010"
+            },
+            {
+              "Value": 0,
+              "Type": "102010"
+            },
+            {
+              "Value": 0,
+              "Type": "102020"
+            },
+            {
+              "Value": 3.455201,
+              "Type": "102030"
+            },
+            {
+              "Value": 0,
+              "Type": "303002"
+            },
+            {
+              "Value": 0,
+              "Type": "303003"
+            },
+            {
+              "Value": 0,
+              "Type": "303006"
+            },
+            {
+              "Value": 0,
+              "Type": "303010"
+            },
+            {
+              "Value": 13.753154,
+              "Type": "501011"
+            },
+            {
+              "Value": 0,
+              "Type": "501012"
+            },
+            {
+              "Value": 0,
+              "Type": "501013"
+            },
+            {
+              "Value": 81.181355,
+              "Type": "501014"
+            },
+            {
+              "Value": 0,
+              "Type": "501021"
+            },
+            {
+              "Value": 0,
+              "Type": "501022"
+            },
+            {
+              "Value": 1.557063,
+              "Type": "501023"
+            },
+            {
+              "Value": 0.053227,
+              "Type": "602030"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 60.15136,
+          "BreakdownValues": [
+            {
+              "Value": 55.914305,
+              "Type": "101010"
+            },
+            {
+              "Value": 3.148062,
+              "Type": "102010"
+            },
+            {
+              "Value": 0.000301,
+              "Type": "102020"
+            },
+            {
+              "Value": 1.106587,
+              "Type": "102030"
+            },
+            {
+              "Value": 0.029261,
+              "Type": "303002"
+            },
+            {
+              "Value": 1.064051,
+              "Type": "303003"
+            },
+            {
+              "Value": 2.759893,
+              "Type": "303006"
+            },
+            {
+              "Value": 0.047731,
+              "Type": "303010"
+            },
+            {
+              "Value": 1.952112,
+              "Type": "501011"
+            },
+            {
+              "Value": 0.078949,
+              "Type": "501012"
+            },
+            {
+              "Value": 0.02783,
+              "Type": "501013"
+            },
+            {
+              "Value": 0,
+              "Type": "501014"
+            },
+            {
+              "Value": 1.620909,
+              "Type": "501021"
+            },
+            {
+              "Value": 0.015659,
+              "Type": "501022"
+            },
+            {
+              "Value": 5.766847,
+              "Type": "501023"
+            },
+            {
+              "Value": 26.467503,
+              "Type": "602030"
+            }
+          ]
+        }
+      ],
+      "MaturityRange": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 74.91335,
+          "BreakdownValues": [
+            {
+              "Value": 15.73857,
+              "Type": "1"
+            },
+            {
+              "Value": 59.673093,
+              "Type": "2"
+            },
+            {
+              "Value": 19.352046,
+              "Type": "3"
+            },
+            {
+              "Value": 0.85691,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "8"
+            },
+            {
+              "Value": -0.00004,
+              "Type": "9"
+            },
+            {
+              "Value": -0.00012,
+              "Type": "10"
+            },
+            {
+              "Value": -0.001036,
+              "Type": "11"
+            },
+            {
+              "Value": 0.023957,
+              "Type": "12"
+            },
+            {
+              "Value": 4.35662,
+              "Type": "13"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 74.51686,
+          "BreakdownValues": [
+            {
+              "Value": 15.493695,
+              "Type": "1"
+            },
+            {
+              "Value": 58.744644,
+              "Type": "2"
+            },
+            {
+              "Value": 19.050949,
+              "Type": "3"
+            },
+            {
+              "Value": 0.843577,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "8"
+            },
+            {
+              "Value": 0.036769,
+              "Type": "9"
+            },
+            {
+              "Value": 0.112231,
+              "Type": "10"
+            },
+            {
+              "Value": 0.305496,
+              "Type": "11"
+            },
+            {
+              "Value": 0.313187,
+              "Type": "12"
+            },
+            {
+              "Value": 5.09945,
+              "Type": "13"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 99.60351,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 0,
+              "Type": "2"
+            },
+            {
+              "Value": 0,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "8"
+            },
+            {
+              "Value": 2.36576,
+              "Type": "9"
+            },
+            {
+              "Value": 7.220863,
+              "Type": "10"
+            },
+            {
+              "Value": 19.700371,
+              "Type": "11"
+            },
+            {
+              "Value": 18.613332,
+              "Type": "12"
+            },
+            {
+              "Value": 52.099675,
+              "Type": "13"
+            }
+          ]
+        }
+      ],
+      "CouponRange": [
+        {
+          "Type": None,
+          "SalePosition": "N",
+          "NotClassified": 74.91358,
+          "BreakdownValues": [
+            {
+              "Value": 7.686509,
+              "Type": "1"
+            },
+            {
+              "Value": 2.06825,
+              "Type": "2"
+            },
+            {
+              "Value": 13.988006,
+              "Type": "3"
+            },
+            {
+              "Value": 10.003181,
+              "Type": "4"
+            },
+            {
+              "Value": 4.142241,
+              "Type": "5"
+            },
+            {
+              "Value": 19.412814,
+              "Type": "6"
+            },
+            {
+              "Value": 1.807273,
+              "Type": "7"
+            },
+            {
+              "Value": 0.215176,
+              "Type": "8"
+            },
+            {
+              "Value": 1.985616,
+              "Type": "9"
+            },
+            {
+              "Value": 11.4961,
+              "Type": "10"
+            },
+            {
+              "Value": 0,
+              "Type": "11"
+            },
+            {
+              "Value": 6.724674,
+              "Type": "12"
+            },
+            {
+              "Value": 20.470159,
+              "Type": "13"
+            },
+            {
+              "Value": 0,
+              "Type": "14"
+            },
+            {
+              "Value": 0,
+              "Type": "15"
+            },
+            {
+              "Value": 0,
+              "Type": "16"
+            },
+            {
+              "Value": 0,
+              "Type": "17"
+            },
+            {
+              "Value": 0,
+              "Type": "18"
+            },
+            {
+              "Value": 0,
+              "Type": "19"
+            },
+            {
+              "Value": 0,
+              "Type": "20"
+            },
+            {
+              "Value": 0,
+              "Type": "21"
+            },
+            {
+              "Value": 0,
+              "Type": "22"
+            },
+            {
+              "Value": 0,
+              "Type": "23"
+            },
+            {
+              "Value": 0,
+              "Type": "24"
+            },
+            {
+              "Value": 0,
+              "Type": "25"
+            },
+            {
+              "Value": 0,
+              "Type": "26"
+            },
+            {
+              "Value": 0,
+              "Type": "27"
+            },
+            {
+              "Value": 0,
+              "Type": "28"
+            },
+            {
+              "Value": 0,
+              "Type": "29"
+            },
+            {
+              "Value": 0,
+              "Type": "30"
+            },
+            {
+              "Value": 0,
+              "Type": "31"
+            },
+            {
+              "Value": 0,
+              "Type": "32"
+            },
+            {
+              "Value": 0,
+              "Type": "33"
+            },
+            {
+              "Value": 0,
+              "Type": "34"
+            },
+            {
+              "Value": 0,
+              "Type": "35"
+            },
+            {
+              "Value": 0,
+              "Type": "36"
+            },
+            {
+              "Value": 0,
+              "Type": "37"
+            },
+            {
+              "Value": 0,
+              "Type": "38"
+            },
+            {
+              "Value": 0,
+              "Type": "39"
+            },
+            {
+              "Value": 0,
+              "Type": "40"
+            },
+            {
+              "Value": 0,
+              "Type": "41"
+            },
+            {
+              "Value": 0,
+              "Type": "42"
+            },
+            {
+              "Value": 0,
+              "Type": "43"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "L",
+          "NotClassified": 74.91358,
+          "BreakdownValues": [
+            {
+              "Value": 7.686509,
+              "Type": "1"
+            },
+            {
+              "Value": 2.06825,
+              "Type": "2"
+            },
+            {
+              "Value": 13.988006,
+              "Type": "3"
+            },
+            {
+              "Value": 10.003181,
+              "Type": "4"
+            },
+            {
+              "Value": 4.142241,
+              "Type": "5"
+            },
+            {
+              "Value": 19.412814,
+              "Type": "6"
+            },
+            {
+              "Value": 1.807273,
+              "Type": "7"
+            },
+            {
+              "Value": 0.215176,
+              "Type": "8"
+            },
+            {
+              "Value": 1.985616,
+              "Type": "9"
+            },
+            {
+              "Value": 11.4961,
+              "Type": "10"
+            },
+            {
+              "Value": 0,
+              "Type": "11"
+            },
+            {
+              "Value": 6.724674,
+              "Type": "12"
+            },
+            {
+              "Value": 20.470159,
+              "Type": "13"
+            },
+            {
+              "Value": 0,
+              "Type": "14"
+            },
+            {
+              "Value": 0,
+              "Type": "15"
+            },
+            {
+              "Value": 0,
+              "Type": "16"
+            },
+            {
+              "Value": 0,
+              "Type": "17"
+            },
+            {
+              "Value": 0,
+              "Type": "18"
+            },
+            {
+              "Value": 0,
+              "Type": "19"
+            },
+            {
+              "Value": 0,
+              "Type": "20"
+            },
+            {
+              "Value": 0,
+              "Type": "21"
+            },
+            {
+              "Value": 0,
+              "Type": "22"
+            },
+            {
+              "Value": 0,
+              "Type": "23"
+            },
+            {
+              "Value": 0,
+              "Type": "24"
+            },
+            {
+              "Value": 0,
+              "Type": "25"
+            },
+            {
+              "Value": 0,
+              "Type": "26"
+            },
+            {
+              "Value": 0,
+              "Type": "27"
+            },
+            {
+              "Value": 0,
+              "Type": "28"
+            },
+            {
+              "Value": 0,
+              "Type": "29"
+            },
+            {
+              "Value": 0,
+              "Type": "30"
+            },
+            {
+              "Value": 0,
+              "Type": "31"
+            },
+            {
+              "Value": 0,
+              "Type": "32"
+            },
+            {
+              "Value": 0,
+              "Type": "33"
+            },
+            {
+              "Value": 0,
+              "Type": "34"
+            },
+            {
+              "Value": 0,
+              "Type": "35"
+            },
+            {
+              "Value": 0,
+              "Type": "36"
+            },
+            {
+              "Value": 0,
+              "Type": "37"
+            },
+            {
+              "Value": 0,
+              "Type": "38"
+            },
+            {
+              "Value": 0,
+              "Type": "39"
+            },
+            {
+              "Value": 0,
+              "Type": "40"
+            },
+            {
+              "Value": 0,
+              "Type": "41"
+            },
+            {
+              "Value": 0,
+              "Type": "42"
+            },
+            {
+              "Value": 0,
+              "Type": "43"
+            }
+          ]
+        },
+        {
+          "Type": None,
+          "SalePosition": "S",
+          "NotClassified": 100,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "1"
+            },
+            {
+              "Value": 0,
+              "Type": "2"
+            },
+            {
+              "Value": 0,
+              "Type": "3"
+            },
+            {
+              "Value": 0,
+              "Type": "4"
+            },
+            {
+              "Value": 0,
+              "Type": "5"
+            },
+            {
+              "Value": 0,
+              "Type": "6"
+            },
+            {
+              "Value": 0,
+              "Type": "7"
+            },
+            {
+              "Value": 0,
+              "Type": "8"
+            },
+            {
+              "Value": 0,
+              "Type": "9"
+            },
+            {
+              "Value": 0,
+              "Type": "10"
+            },
+            {
+              "Value": 0,
+              "Type": "11"
+            },
+            {
+              "Value": 0,
+              "Type": "12"
+            },
+            {
+              "Value": 0,
+              "Type": "13"
+            },
+            {
+              "Value": 0,
+              "Type": "14"
+            },
+            {
+              "Value": 0,
+              "Type": "15"
+            },
+            {
+              "Value": 0,
+              "Type": "16"
+            },
+            {
+              "Value": 0,
+              "Type": "17"
+            },
+            {
+              "Value": 0,
+              "Type": "18"
+            },
+            {
+              "Value": 0,
+              "Type": "19"
+            },
+            {
+              "Value": 0,
+              "Type": "20"
+            },
+            {
+              "Value": 0,
+              "Type": "21"
+            },
+            {
+              "Value": 0,
+              "Type": "22"
+            },
+            {
+              "Value": 0,
+              "Type": "23"
+            },
+            {
+              "Value": 0,
+              "Type": "24"
+            },
+            {
+              "Value": 0,
+              "Type": "25"
+            },
+            {
+              "Value": 0,
+              "Type": "26"
+            },
+            {
+              "Value": 0,
+              "Type": "27"
+            },
+            {
+              "Value": 0,
+              "Type": "28"
+            },
+            {
+              "Value": 0,
+              "Type": "29"
+            },
+            {
+              "Value": 0,
+              "Type": "30"
+            },
+            {
+              "Value": 0,
+              "Type": "31"
+            },
+            {
+              "Value": 0,
+              "Type": "32"
+            },
+            {
+              "Value": 0,
+              "Type": "33"
+            },
+            {
+              "Value": 0,
+              "Type": "34"
+            },
+            {
+              "Value": 0,
+              "Type": "35"
+            },
+            {
+              "Value": 0,
+              "Type": "36"
+            },
+            {
+              "Value": 0,
+              "Type": "37"
+            },
+            {
+              "Value": 0,
+              "Type": "38"
+            },
+            {
+              "Value": 0,
+              "Type": "39"
+            },
+            {
+              "Value": 0,
+              "Type": "40"
+            },
+            {
+              "Value": 0,
+              "Type": "41"
+            },
+            {
+              "Value": 0,
+              "Type": "42"
+            },
+            {
+              "Value": 0,
+              "Type": "43"
+            }
+          ]
+        }
+      ],
+      "CreditQualityBreakdown": [],
+      "CountryExposure": [
+        {
+          "Type": "Equity",
+          "SalePosition": "N",
+          "NotClassified": 27.14526,
+          "BreakdownValues": [
+            {
+              "Value": 0.013451,
+              "Type": "ARE"
+            },
+            {
+              "Value": 0.107886,
+              "Type": "AUS"
+            },
+            {
+              "Value": 0.010253,
+              "Type": "AUT"
+            },
+            {
+              "Value": 0.614071,
+              "Type": "BEL"
+            },
+            {
+              "Value": 0.078814,
+              "Type": "BRA"
+            },
+            {
+              "Value": 0.882208,
+              "Type": "CAN"
+            },
+            {
+              "Value": 9.98167,
+              "Type": "CHE"
+            },
+            {
+              "Value": 0.029085,
+              "Type": "CHL"
+            },
+            {
+              "Value": 0.546869,
+              "Type": "CHN"
+            },
+            {
+              "Value": 0.023815,
+              "Type": "COL"
+            },
+            {
+              "Value": 0.003665,
+              "Type": "CZE"
+            },
+            {
+              "Value": 12.225052,
+              "Type": "DEU"
+            },
+            {
+              "Value": 2.122758,
+              "Type": "DNK"
+            },
+            {
+              "Value": 7.230593,
+              "Type": "ESP"
+            },
+            {
+              "Value": 0.05537,
+              "Type": "FIN"
+            },
+            {
+              "Value": 25.969402,
+              "Type": "FRA"
+            },
+            {
+              "Value": 8.11825,
+              "Type": "GBR"
+            },
+            {
+              "Value": 0.023211,
+              "Type": "GRC"
+            },
+            {
+              "Value": 0.007179,
+              "Type": "HKG"
+            },
+            {
+              "Value": 0.002704,
+              "Type": "HUN"
+            },
+            {
+              "Value": 0.00151,
+              "Type": "IDN"
+            },
+            {
+              "Value": 0.273723,
+              "Type": "IND"
+            },
+            {
+              "Value": 0.024624,
+              "Type": "IRL"
+            },
+            {
+              "Value": 2.423851,
+              "Type": "ISR"
+            },
+            {
+              "Value": 6.978873,
+              "Type": "ITA"
+            },
+            {
+              "Value": 0.055288,
+              "Type": "JPN"
+            },
+            {
+              "Value": 0.171423,
+              "Type": "KOR"
+            },
+            {
+              "Value": 0.031048,
+              "Type": "MEX"
+            },
+            {
+              "Value": 0.012367,
+              "Type": "MYS"
+            },
+            {
+              "Value": 6.840571,
+              "Type": "NLD"
+            },
+            {
+              "Value": 0.808787,
+              "Type": "NOR"
+            },
+            {
+              "Value": 0.012861,
+              "Type": "PER"
+            },
+            {
+              "Value": 0.000782,
+              "Type": "PHL"
+            },
+            {
+              "Value": 0.024583,
+              "Type": "POL"
+            },
+            {
+              "Value": 1.214622,
+              "Type": "PRT"
+            },
+            {
+              "Value": 0.006849,
+              "Type": "ROU"
+            },
+            {
+              "Value": 0.00199,
+              "Type": "SGP"
+            },
+            {
+              "Value": 0.077771,
+              "Type": "SWE"
+            },
+            {
+              "Value": 0.025668,
+              "Type": "THA"
+            },
+            {
+              "Value": 0.012161,
+              "Type": "TUR"
+            },
+            {
+              "Value": 0.285815,
+              "Type": "TWN"
+            },
+            {
+              "Value": 12.571728,
+              "Type": "USA"
+            },
+            {
+              "Value": 0.096795,
+              "Type": "ZAF"
+            }
+          ]
+        },
+        {
+          "Type": "Equity",
+          "SalePosition": "S",
+          "NotClassified": 100,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "ARE"
+            },
+            {
+              "Value": 0,
+              "Type": "AUS"
+            },
+            {
+              "Value": 0,
+              "Type": "AUT"
+            },
+            {
+              "Value": 0,
+              "Type": "BEL"
+            },
+            {
+              "Value": 0,
+              "Type": "BRA"
+            },
+            {
+              "Value": 0,
+              "Type": "CAN"
+            },
+            {
+              "Value": 0,
+              "Type": "CHE"
+            },
+            {
+              "Value": 0,
+              "Type": "CHL"
+            },
+            {
+              "Value": 0,
+              "Type": "CHN"
+            },
+            {
+              "Value": 0,
+              "Type": "COL"
+            },
+            {
+              "Value": 0,
+              "Type": "CZE"
+            },
+            {
+              "Value": 0,
+              "Type": "DEU"
+            },
+            {
+              "Value": 0,
+              "Type": "DNK"
+            },
+            {
+              "Value": 0,
+              "Type": "ESP"
+            },
+            {
+              "Value": 0,
+              "Type": "FIN"
+            },
+            {
+              "Value": 0,
+              "Type": "FRA"
+            },
+            {
+              "Value": 0,
+              "Type": "GBR"
+            },
+            {
+              "Value": 0,
+              "Type": "GRC"
+            },
+            {
+              "Value": 0,
+              "Type": "HKG"
+            },
+            {
+              "Value": 0,
+              "Type": "HUN"
+            },
+            {
+              "Value": 0,
+              "Type": "IDN"
+            },
+            {
+              "Value": 0,
+              "Type": "IND"
+            },
+            {
+              "Value": 0,
+              "Type": "IRL"
+            },
+            {
+              "Value": 0,
+              "Type": "ISR"
+            },
+            {
+              "Value": 0,
+              "Type": "ITA"
+            },
+            {
+              "Value": 0,
+              "Type": "JPN"
+            },
+            {
+              "Value": 0,
+              "Type": "KOR"
+            },
+            {
+              "Value": 0,
+              "Type": "MEX"
+            },
+            {
+              "Value": 0,
+              "Type": "MYS"
+            },
+            {
+              "Value": 0,
+              "Type": "NLD"
+            },
+            {
+              "Value": 0,
+              "Type": "NOR"
+            },
+            {
+              "Value": 0,
+              "Type": "PER"
+            },
+            {
+              "Value": 0,
+              "Type": "PHL"
+            },
+            {
+              "Value": 0,
+              "Type": "POL"
+            },
+            {
+              "Value": 0,
+              "Type": "PRT"
+            },
+            {
+              "Value": 0,
+              "Type": "ROU"
+            },
+            {
+              "Value": 0,
+              "Type": "SGP"
+            },
+            {
+              "Value": 0,
+              "Type": "SWE"
+            },
+            {
+              "Value": 0,
+              "Type": "THA"
+            },
+            {
+              "Value": 0,
+              "Type": "TUR"
+            },
+            {
+              "Value": 0,
+              "Type": "TWN"
+            },
+            {
+              "Value": 0,
+              "Type": "USA"
+            },
+            {
+              "Value": 0,
+              "Type": "ZAF"
+            }
+          ]
+        },
+        {
+          "Type": "Equity",
+          "SalePosition": "L",
+          "NotClassified": 27.14526,
+          "BreakdownValues": [
+            {
+              "Value": 0.013451,
+              "Type": "ARE"
+            },
+            {
+              "Value": 0.107886,
+              "Type": "AUS"
+            },
+            {
+              "Value": 0.010253,
+              "Type": "AUT"
+            },
+            {
+              "Value": 0.614071,
+              "Type": "BEL"
+            },
+            {
+              "Value": 0.078814,
+              "Type": "BRA"
+            },
+            {
+              "Value": 0.882208,
+              "Type": "CAN"
+            },
+            {
+              "Value": 9.98167,
+              "Type": "CHE"
+            },
+            {
+              "Value": 0.029085,
+              "Type": "CHL"
+            },
+            {
+              "Value": 0.546869,
+              "Type": "CHN"
+            },
+            {
+              "Value": 0.023815,
+              "Type": "COL"
+            },
+            {
+              "Value": 0.003665,
+              "Type": "CZE"
+            },
+            {
+              "Value": 12.225052,
+              "Type": "DEU"
+            },
+            {
+              "Value": 2.122758,
+              "Type": "DNK"
+            },
+            {
+              "Value": 7.230593,
+              "Type": "ESP"
+            },
+            {
+              "Value": 0.05537,
+              "Type": "FIN"
+            },
+            {
+              "Value": 25.969402,
+              "Type": "FRA"
+            },
+            {
+              "Value": 8.11825,
+              "Type": "GBR"
+            },
+            {
+              "Value": 0.023211,
+              "Type": "GRC"
+            },
+            {
+              "Value": 0.007179,
+              "Type": "HKG"
+            },
+            {
+              "Value": 0.002704,
+              "Type": "HUN"
+            },
+            {
+              "Value": 0.00151,
+              "Type": "IDN"
+            },
+            {
+              "Value": 0.273723,
+              "Type": "IND"
+            },
+            {
+              "Value": 0.024624,
+              "Type": "IRL"
+            },
+            {
+              "Value": 2.423851,
+              "Type": "ISR"
+            },
+            {
+              "Value": 6.978873,
+              "Type": "ITA"
+            },
+            {
+              "Value": 0.055288,
+              "Type": "JPN"
+            },
+            {
+              "Value": 0.171423,
+              "Type": "KOR"
+            },
+            {
+              "Value": 0.031048,
+              "Type": "MEX"
+            },
+            {
+              "Value": 0.012367,
+              "Type": "MYS"
+            },
+            {
+              "Value": 6.840571,
+              "Type": "NLD"
+            },
+            {
+              "Value": 0.808787,
+              "Type": "NOR"
+            },
+            {
+              "Value": 0.012861,
+              "Type": "PER"
+            },
+            {
+              "Value": 0.000782,
+              "Type": "PHL"
+            },
+            {
+              "Value": 0.024583,
+              "Type": "POL"
+            },
+            {
+              "Value": 1.214622,
+              "Type": "PRT"
+            },
+            {
+              "Value": 0.006849,
+              "Type": "ROU"
+            },
+            {
+              "Value": 0.00199,
+              "Type": "SGP"
+            },
+            {
+              "Value": 0.077771,
+              "Type": "SWE"
+            },
+            {
+              "Value": 0.025668,
+              "Type": "THA"
+            },
+            {
+              "Value": 0.012161,
+              "Type": "TUR"
+            },
+            {
+              "Value": 0.285815,
+              "Type": "TWN"
+            },
+            {
+              "Value": 12.571728,
+              "Type": "USA"
+            },
+            {
+              "Value": 0.096795,
+              "Type": "ZAF"
+            }
+          ]
+        },
+        {
+          "Type": "Bond",
+          "SalePosition": "N",
+          "NotClassified": 74.91333,
+          "BreakdownValues": [
+            {
+              "Value": 0.018416,
+              "Type": "AUS"
+            },
+            {
+              "Value": 4.164881,
+              "Type": "AUT"
+            },
+            {
+              "Value": 7.629669,
+              "Type": "BEL"
+            },
+            {
+              "Value": 0.029019,
+              "Type": "CAN"
+            },
+            {
+              "Value": 0.000359,
+              "Type": "CHE"
+            },
+            {
+              "Value": 19.47604,
+              "Type": "DEU"
+            },
+            {
+              "Value": 21.132338,
+              "Type": "ESP"
+            },
+            {
+              "Value": 1.670489,
+              "Type": "FIN"
+            },
+            {
+              "Value": 6.255035,
+              "Type": "FRA"
+            },
+            {
+              "Value": 0.105793,
+              "Type": "GBR"
+            },
+            {
+              "Value": 1.985596,
+              "Type": "GRC"
+            },
+            {
+              "Value": 26.704899,
+              "Type": "ITA"
+            },
+            {
+              "Value": 6.367724,
+              "Type": "NLD"
+            },
+            {
+              "Value": 0.046917,
+              "Type": "SWE"
+            },
+            {
+              "Value": 4.412343,
+              "Type": "USA"
+            },
+            {
+              "Value": 0.000478,
+              "Type": "XSN"
+            }
+          ]
+        },
+        {
+          "Type": "Bond",
+          "SalePosition": "S",
+          "NotClassified": 99.55923,
+          "BreakdownValues": [
+            {
+              "Value": 0,
+              "Type": "AUS"
+            },
+            {
+              "Value": 0,
+              "Type": "AUT"
+            },
+            {
+              "Value": 0,
+              "Type": "BEL"
+            },
+            {
+              "Value": 0,
+              "Type": "CAN"
+            },
+            {
+              "Value": 0,
+              "Type": "CHE"
+            },
+            {
+              "Value": 0,
+              "Type": "DEU"
+            },
+            {
+              "Value": 0,
+              "Type": "ESP"
+            },
+            {
+              "Value": 0,
+              "Type": "FIN"
+            },
+            {
+              "Value": 0,
+              "Type": "FRA"
+            },
+            {
+              "Value": 0,
+              "Type": "GBR"
+            },
+            {
+              "Value": 0,
+              "Type": "GRC"
+            },
+            {
+              "Value": 0,
+              "Type": "ITA"
+            },
+            {
+              "Value": 0,
+              "Type": "NLD"
+            },
+            {
+              "Value": 0,
+              "Type": "SWE"
+            },
+            {
+              "Value": 100,
+              "Type": "USA"
+            },
+            {
+              "Value": 0,
+              "Type": "XSN"
+            }
+          ]
+        },
+        {
+          "Type": "Bond",
+          "SalePosition": "L",
+          "NotClassified": 74.47256,
+          "BreakdownValues": [
+            {
+              "Value": 0.018098,
+              "Type": "AUS"
+            },
+            {
+              "Value": 4.092968,
+              "Type": "AUT"
+            },
+            {
+              "Value": 7.497932,
+              "Type": "BEL"
+            },
+            {
+              "Value": 0.028518,
+              "Type": "CAN"
+            },
+            {
+              "Value": 0.000353,
+              "Type": "CHE"
+            },
+            {
+              "Value": 19.139757,
+              "Type": "DEU"
+            },
+            {
+              "Value": 20.767457,
+              "Type": "ESP"
+            },
+            {
+              "Value": 1.641645,
+              "Type": "FIN"
+            },
+            {
+              "Value": 6.147032,
+              "Type": "FRA"
+            },
+            {
+              "Value": 0.103967,
+              "Type": "GBR"
+            },
+            {
+              "Value": 1.951312,
+              "Type": "GRC"
+            },
+            {
+              "Value": 26.243799,
+              "Type": "ITA"
+            },
+            {
+              "Value": 6.257776,
+              "Type": "NLD"
+            },
+            {
+              "Value": 0.046107,
+              "Type": "SWE"
+            },
+            {
+              "Value": 6.062809,
+              "Type": "USA"
+            },
+            {
+              "Value": 0.00047,
+              "Type": "XSN"
+            }
+          ]
+        }
+      ],
+      "EquityStatistics": {
+        "StyleBox": 2,
+        "StyleScore": 148.30956,
+        "SizeScore": 265.67569,
+        "ProspectiveEarningsYield": 14.05095,
+        "ProspectiveBookValueYield": 2.03776,
+        "ProspectiveRevenueYield": 1.4294,
+        "ProspectiveCashFlowYield": 8.68757,
+        "ProspectiveDividendYield": 3.31913,
+        "Forecasted5YearEarningsGrowth": 8.69076,
+        "ForecastedEarningsGrowth": 12.55027,
+        "ForecastedBookValueGrowth": 2.10403,
+        "ForecastedRevenueGrowth": 3.17224,
+        "ForecastedCashFlowGrowth": 10.57108,
+        "MarketCapital": 56171.48495,
+        "DTC": 39.84009,
+        "ROA": 7.15036,
+        "ROE": 20.77658,
+        "NetMargin": 14.54026,
+        "EarningsYield": 0.06062,
+        "BookValueYield": 0.47844,
+        "RevenueYield": 0.66002,
+        "CashFlowYield": 0.10565,
+        "Past3YearEarningsGrowth": 9.31125,
+        "EconomicMoatScore": 3.61717,
+        "FreeCashFlowYield": 0.04796,
+        "ROIC": 14.64397,
+        "FinancialHealthGrade": 43.52545,
+        "ProfitabilityGrade": 32.99267,
+        "GrowthGrade": 31.97307,
+        "CashReturn": 24.8202
+      },
+      "BondStatistics": {
+        "AverageCoupon": 3.15977,
+        "AveragePrice": 102.92317,
+        "CurrentYield": 2.89545
+      },
+      "PortfolioHoldings": [
+        {
+          "Id": "B1000591RL",
+          "ExternalId": "DE000BU25026",
+          "DetailHoldingTypeId": "BT",
+          "ExternalName": "OBL 2.1 Gov",
+          "PerformanceId": None,
+          "ISIN": "DE000BU25026",
+          "CurrencyId": "EUR",
+          "CUSIP": "D2R8H4KE8",
+          "CountryId": "DEU",
+          "SecurityName": "Germany (Federal Republic Of)",
+          "Weighting": 4.86998,
+          "IndustryId": None,
+          "MarketValue": 1314490,
+          "GlobalSectorId": None,
+          "NumberOfShare": 1288600,
+          "ShareChange": 1288600,
+          "MaturityDate": "2029-04-12",
+          "LocalCurrencyCode": "EUR",
+          "SecondarySectorId": "101010",
+          "GICSIndustryId": None
+        },
+        {
+          "Id": "B00002DJN9",
+          "ExternalId": "IT0001444378",
+          "DetailHoldingTypeId": "BT",
+          "ExternalName": "BTPS 6 Gov",
+          "PerformanceId": None,
+          "ISIN": "IT0001444378",
+          "CurrencyId": "EUR",
+          "CUSIP": "T6247ANR3",
+          "CountryId": "ITA",
+          "SecurityName": "Italy (Republic Of)",
+          "Weighting": 3.81564,
+          "IndustryId": None,
+          "MarketValue": 1029905,
+          "GlobalSectorId": None,
+          "NumberOfShare": 870000,
+          "ShareChange": 870000,
+          "MaturityDate": "2031-05-01",
+          "LocalCurrencyCode": "EUR",
+          "SecondarySectorId": "101010",
+          "GICSIndustryId": None
+        },
+        {
+          "Id": "B10004P21Y",
+          "ExternalId": "IT0005566408",
+          "DetailHoldingTypeId": "BT",
+          "ExternalName": "BTPS 4.1 Gov",
+          "PerformanceId": None,
+          "ISIN": "IT0005566408",
+          "CurrencyId": "EUR",
+          "CUSIP": "T6052B5X2",
+          "CountryId": "ITA",
+          "SecurityName": "Italy (Republic Of)",
+          "Weighting": 2.88373,
+          "IndustryId": None,
+          "MarketValue": 778368,
+          "GlobalSectorId": None,
+          "NumberOfShare": 736000,
+          "ShareChange": 736000,
+          "MaturityDate": "2029-02-01",
+          "LocalCurrencyCode": "EUR",
+          "SecondarySectorId": "101010",
+          "GICSIndustryId": None
+        },
+        {
+          "Id": "E0DEU01AMC",
+          "ExternalId": "DE0007164600",
+          "DetailHoldingTypeId": "E",
+          "ExternalName": "SAP SE",
+          "PerformanceId": "0P00009QRW",
+          "ISIN": "DE0007164600",
+          "CurrencyId": "EUR",
+          "CUSIP": None,
+          "CountryId": "DEU",
+          "SecurityName": "SAP SE",
+          "Weighting": 2.32342,
+          "IndustryId": 31110020,
+          "MarketValue": 627130,
+          "GlobalSectorId": "311",
+          "NumberOfShare": 2566,
+          "ShareChange": 66,
+          "MaturityDate": None,
+          "LocalCurrencyCode": "EUR",
+          "SecondarySectorId": None,
+          "GICSIndustryId": "45103010"
+        },
+        {
+          "Id": "E0CHL00GOB",
+          "ExternalId": "ES0113900J37",
+          "DetailHoldingTypeId": "E",
+          "ExternalName": "BANCO SANTANDER",
+          "PerformanceId": "0P0000A5JA",
+          "ISIN": "ES0113900J37",
+          "CurrencyId": "EUR",
+          "CUSIP": None,
+          "CountryId": "ESP",
+          "SecurityName": "Banco Santander SA",
+          "Weighting": 2.14363,
+          "IndustryId": 10320010,
+          "MarketValue": 578601,
+          "GlobalSectorId": "103",
+          "NumberOfShare": 93383,
+          "ShareChange": 93383,
+          "MaturityDate": None,
+          "LocalCurrencyCode": "EUR",
+          "SecondarySectorId": None,
+          "GICSIndustryId": "40101010"
+        },
+        {
+          "Id": "E0NLD018RS",
+          "ExternalId": "NL0010273215",
+          "DetailHoldingTypeId": "E",
+          "ExternalName": "ASML HOLDING NV",
+          "PerformanceId": "0P0000ALDL",
+          "ISIN": "NL0010273215",
+          "CurrencyId": "EUR",
+          "CUSIP": None,
+          "CountryId": "NLD",
+          "SecurityName": "ASML Holding NV",
+          "Weighting": 2.11941,
+          "IndustryId": 31130010,
+          "MarketValue": 572064,
+          "GlobalSectorId": "311",
+          "NumberOfShare": 944,
+          "ShareChange": 604,
+          "MaturityDate": None,
+          "LocalCurrencyCode": "EUR",
+          "SecondarySectorId": None,
+          "GICSIndustryId": "45301010"
+        },
+        {
+          "Id": "B10001D0PE",
+          "ExternalId": "ES0000012J15",
+          "DetailHoldingTypeId": "BT",
+          "ExternalName": "SPGB 0 Gov",
+          "PerformanceId": None,
+          "ISIN": "ES0000012J15",
+          "CurrencyId": "EUR",
+          "CUSIP": "E8922ALP3",
+          "CountryId": "ESP",
+          "SecurityName": "Spain (Kingdom of)",
+          "Weighting": 1.92722,
+          "IndustryId": None,
+          "MarketValue": 520188,
+          "GlobalSectorId": None,
+          "NumberOfShare": 541000,
+          "ShareChange": 541000,
+          "MaturityDate": "2027-01-31",
+          "LocalCurrencyCode": "EUR",
+          "SecondarySectorId": "101010",
+          "GICSIndustryId": None
+        },
+        {
+          "Id": "E0CHE00UB7",
+          "ExternalId": "CH0012005267",
+          "DetailHoldingTypeId": "E",
+          "ExternalName": "NOVARTIS AG-REG",
+          "PerformanceId": "0P0000A5FH",
+          "ISIN": "CH0012005267",
+          "CurrencyId": "CHF",
+          "CUSIP": None,
+          "CountryId": "CHE",
+          "SecurityName": "Novartis AG Registered Shares",
+          "Weighting": 1.92363,
+          "IndustryId": 20620010,
+          "MarketValue": 519220,
+          "GlobalSectorId": "206",
+          "NumberOfShare": 5072,
+          "ShareChange": -3340,
+          "MaturityDate": None,
+          "LocalCurrencyCode": "CHF",
+          "SecondarySectorId": None,
+          "GICSIndustryId": "35202010"
+        },
+        {
+          "Id": "B00036O1TH",
+          "ExternalId": "BE0000345547",
+          "DetailHoldingTypeId": "BT",
+          "ExternalName": "BGB 0.9 Gov",
+          "PerformanceId": None,
+          "ISIN": "BE0000345547",
+          "CurrencyId": "EUR",
+          "CUSIP": "B1121KEE1",
+          "CountryId": "BEL",
+          "SecurityName": "Belgium (Kingdom Of)",
+          "Weighting": 1.91153,
+          "IndustryId": None,
+          "MarketValue": 515953,
+          "GlobalSectorId": None,
+          "NumberOfShare": 538000,
+          "ShareChange": 538000,
+          "MaturityDate": "2028-06-22",
+          "LocalCurrencyCode": "EUR",
+          "SecondarySectorId": "101010",
+          "GICSIndustryId": None
+        },
+        {
+          "Id": "E0GBR00BZI",
+          "ExternalId": "GB00B2B0DG97",
+          "DetailHoldingTypeId": "E",
+          "ExternalName": "RELX PLC",
+          "PerformanceId": "0P00007OT5",
+          "ISIN": "GB00B2B0DG97",
+          "CurrencyId": "GBP",
+          "CUSIP": None,
+          "CountryId": "GBR",
+          "SecurityName": "RELX PLC",
+          "Weighting": 1.85709,
+          "IndustryId": 31020010,
+          "MarketValue": 501259,
+          "GlobalSectorId": "310",
+          "NumberOfShare": 10831,
+          "ShareChange": 2269,
+          "MaturityDate": None,
+          "LocalCurrencyCode": "EUR",
+          "SecondarySectorId": None,
+          "GICSIndustryId": "20202020"
+        }
+      ],
+      "HoldingAggregates": [
+        {
+          "NumberOfHolding": 138,
+          "SalePosition": "N",
+          "HoldingsType": None
+        },
+        {
+          "NumberOfHolding": 133,
+          "SalePosition": "L",
+          "HoldingsType": None
+        },
+        {
+          "NumberOfHolding": 5,
+          "SalePosition": "S",
+          "HoldingsType": None
+        },
+        {
+          "NumberOfHolding": 138,
+          "SalePosition": "N",
+          "HoldingsType": None
+        },
+        {
+          "NumberOfHolding": 93,
+          "SalePosition": "N",
+          "HoldingsType": "Stock"
+        },
+        {
+          "NumberOfHolding": 93,
+          "SalePosition": "L",
+          "HoldingsType": "Stock"
+        },
+        {
+          "NumberOfHolding": None,
+          "SalePosition": "S",
+          "HoldingsType": "Stock"
+        },
+        {
+          "NumberOfHolding": 93,
+          "SalePosition": "N",
+          "HoldingsType": "Stock"
+        },
+        {
+          "NumberOfHolding": 16,
+          "SalePosition": "N",
+          "HoldingsType": "Bond"
+        },
+        {
+          "NumberOfHolding": 16,
+          "SalePosition": "L",
+          "HoldingsType": "Bond"
+        },
+        {
+          "NumberOfHolding": None,
+          "SalePosition": "S",
+          "HoldingsType": "Bond"
+        },
+        {
+          "NumberOfHolding": 16,
+          "SalePosition": "N",
+          "HoldingsType": "Bond"
+        }
+      ]
+    }
+  ],
+  "KID": {
+    "SRI": 3
+  },
+  "Research": {
+    "MedalistRating": {
+      "OverallRating": {
+        "Date": "2026-10-31",
+        "AnalystDrivenPercentage": 0,
+        "RatingNumber": 4,
+        "RatingText": "Neutral"
+      }
+    }
+  }
+}
+
+sector = 	{
+  "FIXEDINCOME": {
+    "fundPortfolio": {
+      "portfolioDate": "2026-11-30T06:00:00",
+      "government": 0.35127,
+      "municipal": 0,
+      "corporate": 0.20544,
+      "securitized": 0,
+      "cashAndEquivalents": 78.48957,
+      "derivative": 20.95373
+    },
+    "categoryPortfolio": {
+      "portfolioDate": "2026-11-30T06:00:00",
+      "government": 1.56272,
+      "municipal": 0,
+      "corporate": 0.73217,
+      "securitized": 0,
+      "cashAndEquivalents": 50.17934,
+      "derivative": 47.52578
+    },
+    "indexPortfolio": {
+      "portfolioDate": None,
+      "government": None,
+      "municipal": None,
+      "corporate": None,
+      "securitized": None,
+      "cashAndEquivalents": None,
+      "derivative": None
+    },
+    "categoryName": "Thematic Equity Ecology",
+    "indexName": "Morningstar Global TME NR USD",
+    "fundName": "Capital Planète",
+    "assetType": "FIXEDINCOME"
+  },
+  "EQUITY": {
+    "fundPortfolio": {
+      "portfolioDate": "2026-11-30T06:00:00",
+      "basicMaterials": 3.63307,
+      "consumerCyclical": 9.38753,
+      "financialServices": 18.77844,
+      "realEstate": 1.53911,
+      "communicationServices": 5.24224,
+      "energy": 2.17619,
+      "industrials": 13.59162,
+      "technology": 29.76583,
+      "consumerDefensive": 5.17133,
+      "healthcare": 8.69083,
+      "utilities": 2.0238
+    },
+    "categoryPortfolio": {
+      "portfolioDate": "2026-11-30T06:00:00",
+      "basicMaterials": 6.67132,
+      "consumerCyclical": 4.64126,
+      "financialServices": 6.6459,
+      "realEstate": 1.38712,
+      "communicationServices": 1.5832,
+      "energy": 0.27162,
+      "industrials": 36.91212,
+      "technology": 25.39256,
+      "consumerDefensive": 2.66035,
+      "healthcare": 4.9625,
+      "utilities": 8.87204
+    },
+    "indexPortfolio": {
+      "portfolioDate": "2026-11-30T06:00:00",
+      "basicMaterials": 3.25191,
+      "consumerCyclical": 9.05901,
+      "financialServices": 17.11073,
+      "realEstate": 1.57106,
+      "communicationServices": 7.57012,
+      "energy": 4.16237,
+      "industrials": 10.24965,
+      "technology": 29.89017,
+      "consumerDefensive": 5.22243,
+      "healthcare": 9.43898,
+      "utilities": 2.47357
+    },
+    "categoryName": "Thematic Equity Ecology",
+    "indexName": "Morningstar Global TME NR USD",
+    "fundName": "Capital Planète",
+    "assetType": "EQUITY"
+  },
+  "assetType": "EQUITY"
+}
