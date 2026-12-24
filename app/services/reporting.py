@@ -3,6 +3,7 @@ import base64
 import datetime
 import io
 from html import escape
+import mstarpy as ms
 from pathlib import Path
 
 import matplotlib.dates as mdates
@@ -13,11 +14,8 @@ from matplotlib.figure import Figure
 from matplotlib.patches import Circle, FancyBboxPatch
 from matplotlib.ticker import MaxNLocator, PercentFormatter
 from weasyprint import CSS, HTML
-
-from app.services.sample import (
-    carbon, esg, fee_level, historical_data, holding, investment_fee,
-    mifid, performance_table, sector, trailing_return,
-)
+from app.services.fund import FundService
+from app.core.dependencies import MstarSession
 
 GREEN, GREY, DARK = "#88bd40", "#666666", "#111111"
 DARK_LIGHT_BLUE = "#162e5a"
@@ -33,13 +31,7 @@ SERIES = [("fund", "Fund", MAIN_COLOR),
           ("index", "Index", MAIN_COLOR_PINK),
           ("category", "Category", DARK_LIGHT_BLUE)]
 
-DEFAULT_NAME = "IVO EM CORPORATE DEBT - PART R CAP EUR - UCITS"
-DEFAULT_ISIN = "LU1165644672"
-DEFAULT_OBJECTIVE = (
-    "The investment objective of the Sub-fund is to outperform the following "
-    "benchmark index over the recommended investment period of three years: "
-    "the EURIBOR 3-month rate."
-)
+
 DISCLAIMER = (
     "The data presented in this report is sourced from publicly available "
     "information on Morningstar.com. The data is collected through web scraping, "
@@ -66,7 +58,8 @@ CHART_STYLE = {
 
 
 # ---------------------------------------------------------------- helpers
-
+def _escape(value):
+    return escape(str(value)) if value is not None else ""
 def _number(value):
     try:
         return float(value)
@@ -90,9 +83,9 @@ def _img(src, css_class):
 
 
 def _table(header, rows, css_class=""):
-    head = "".join(f"<th>{escape(str(c))}</th>" for c in header)
+    head = "".join(f"<th>{_escape(str(c))}</th>" for c in header)
     body = "".join(
-        "<tr>" + "".join(f"<td>{escape(str(c))}</td>" for c in row) + "</tr>"
+        "<tr>" + "".join(f"<td>{_escape(str(c))}</td>" for c in row) + "</tr>"
         for row in rows
     )
     return f'<table class="{css_class}"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>'
@@ -113,16 +106,27 @@ def _legend(fig, ax):
 
 
 class FactSheet:
-    def __init__(self, name=DEFAULT_NAME, isin=DEFAULT_ISIN, objective=DEFAULT_OBJECTIVE):
-        self.name = name
-        self.isin = isin
-        self.objective = objective
+    def __init__(self, code:str, session: MstarSession):
+        fundService = FundService(session)
+        self.code = code
+        self.fund_name = fundService.get_fund_name(code)
+        self.carbon = fundService.get_fund_carbon_metrics(code)
+        self.fee_level = fundService.get_fund_fee_level(code)
+        self.historical_data = fundService.get_fund_historical_data(code)
+        self.holding = fundService.get_fund_position(code)
+        self.investment_fee = fundService.get_fund_investment_fee(code)
+        self.mifid = fundService.get_fund_fee_mifid(code)
+        self.performance_table = fundService.get_fund_performance_table(code)
+        self.sector = fundService.get_fund_sector(code)
+        self.trailing_return = fundService.get_fund_trailing_return(code)
+        self.investment_strategy = fundService.get_fund_investment_strategy(code)
+        self.esg = fundService.get_fund_esg_data(code)
 
     # ------------------------------------------------------------ charts
 
     def calendar_chart(self):
-        columns = performance_table["table"]["columnDefs"]
-        rows = {r["label"]: r["datum"] for r in performance_table["table"]["growth10KReturnData"]}
+        columns = self.performance_table["table"]["columnDefs"]
+        rows = {r["label"]: r["datum"] for r in self.performance_table["table"]["growth10KReturnData"]}
         x = np.arange(len(columns))
         fig = Figure(figsize=(7.0, 2.05), layout="constrained")
         ax = fig.subplots()
@@ -144,7 +148,7 @@ class FactSheet:
         fig = Figure(figsize=(7.0, 2.05), layout="constrained")
         ax = fig.subplots()
         for key, label, color in SERIES:
-            points = [p for p in historical_data["graphData"].get(key, [])
+            points = [p for p in self.historical_data["graphData"].get(key, [])
                       if p.get("value") is not None]
             if not points:
                 continue
@@ -172,7 +176,7 @@ class FactSheet:
 
     def chart_breakdown(self, asset_type):
         """Horizontal bars of the sector (equity) or category (bond) weights."""
-        data = sector[asset_type]
+        data = self.sector[asset_type]
         portfolios = [data.get(f"{key}Portfolio", {}) for key, _, _ in SERIES]
         names = [k for k, v in portfolios[0].items()
                  if k != "portfolioDate" and any(_number(p.get(k)) for p in portfolios)]
@@ -255,7 +259,7 @@ class FactSheet:
 
     def table_holding(self, page="equityHoldingPage", max_rows=5):
         """Top holdings of one page, or None if there are none."""
-        items = (holding.get(page) or {}).get("holdingList") or []
+        items = (self.holding.get(page) or {}).get("holdingList") or []
         items = [h for h in items if h.get("superSectorName") != "cashAndEquivalents"]
         if not items:
             return None
@@ -272,11 +276,11 @@ class FactSheet:
         rows = []
         for (_, label, _), key in zip(SERIES, ("netReturn", "totalReturnIndexNew",
                                                "totalReturnCategoryNew")):
-            rows.append([label] + [_fmt(v) for v in trailing_return.get(key, [])])
-        return _table(["%"] + list(trailing_return["columnDefs"]), rows, "numbers")
+            rows.append([label] + [_fmt(v) for v in self.trailing_return.get(key, [])])
+        return _table(["%"] + list(self.trailing_return["columnDefs"]), rows, "numbers")
 
     def _calendar_table(self):
-        table = performance_table["table"]
+        table = self.performance_table["table"]
         labels = {"fund": "Fund", "index": "Index (1)", "category": "Category (2)",
                   "percentileRank": "Percentile rank"}
         by_label = {r["label"]: r["datum"] for r in table["growth10KReturnData"]}
@@ -288,10 +292,10 @@ class FactSheet:
         return _table(["%"] + list(table["columnDefs"]), rows, "numbers")
 
     def _fees(self):
-        fees = investment_fee.get("actualInvestmentFees") or {}
-        costs = mifid.get("Mifid") or {}
-        median = _number(fee_level.get("median"))
-        rank = _number(fee_level.get("morningstarFeeLevelPercentileRank"))
+        fees = self.investment_fee.get("actualInvestmentFees") or {}
+        costs = self.mifid.get("Mifid") or {}
+        median = _number(self.fee_level.get("median"))
+        rank = _number(self.fee_level.get("morningstarFeeLevelPercentileRank"))
         conclusion = "-"
         if median is not None and rank is not None:
             conclusion = "Above median" if rank > 50 else "Below median"
@@ -323,9 +327,9 @@ class FactSheet:
     # ------------------------------------------------------------ document
 
     def _build_html(self, holding_rows):
-        asset_type = sector.get("assetType")
-        fees = investment_fee.get("actualInvestmentFees") or {}
-        sri = (mifid.get("Mifid") or {}).get("SummaryRiskIndicator")
+        asset_type = self.sector.get("assetType")
+        fees = self.investment_fee.get("actualInvestmentFees") or {}
+        sri = (self.mifid.get("Mifid") or {}).get("SummaryRiskIndicator")
 
         allocations = []
         for kind, title in (("EQUITY", "Sector allocation"),
@@ -345,7 +349,7 @@ class FactSheet:
             if table:
                 holdings_html += f"<h2>{title}</h2>{table}"
 
-        trailing = dict(zip(trailing_return["columnDefs"], trailing_return.get("netReturn", [])))
+        trailing = dict(zip(self.trailing_return["columnDefs"], self.trailing_return.get("netReturn", [])))
         # longest period that actually has a value
         last_period = next((k for k in reversed(list(trailing))
                             if _number(trailing[k]) is not None), "-")
@@ -354,12 +358,12 @@ class FactSheet:
         <header>
           <img src="{self._logo()}">
           <div class="date">Fund factsheet · {datetime.date.today():%d/%m/%Y}</div>
-          <h1>{escape(self.name)}</h1>
-          <div class="muted">ISIN {escape(self.isin)}</div>
+          <h1>{_escape(self.fund_name.get("fund_name"))}</h1>
+          <div class="muted">ISIN {escape(self.fund_name.get("fund_isin"))}</div>
         </header>
 
         <div class="row">
-          <div class="cell card"><h3>Trailing return ({escape(str(last_period))})</h3>
+          <div class="cell card"><h3>Trailing return ({_escape(str(last_period))})</h3>
             <div class="big">{_fmt(trailing.get(last_period), " %")}</div></div>
           <div class="cell card"><h3>Ongoing fee</h3>
             <div class="big">{_fmt(fees.get("ongoingCost"), " %")}</div></div>
@@ -368,7 +372,7 @@ class FactSheet:
         </div>
 
         <h2>Management objective</h2>
-        <p class="objective">{escape(self.objective)}</p>
+        <p class="objective">{_escape(self.investment_strategy.get("investmentStrategy"))}</p>
         <h2>Growth over time</h2>
         {_img(self.historical_chart(), "wide")}
         <h2>Calendar performance</h2>
@@ -385,20 +389,20 @@ class FactSheet:
           <h2>Sustainability</h2>
           <div class="row">
             {self._gauge_card("Corporate ESG risk",
-                esg["esgData"].get("fundSustainabilityScore"),
-                esg["esgData"].get("currentSustainabilityScoreGlobalCategoryAverage"))}
+                self.esg["esgData"].get("fundSustainabilityScore"),
+                self.esg["esgData"].get("currentSustainabilityScoreGlobalCategoryAverage"))}
             {self._gauge_card("Sovereign ESG risk",
-                esg["esgData"].get("portfolioSovereignsustainabilityscore"),
-                esg["esgData"].get("historicalSovereignSustainabilityCategoryAverage"))}
+                self.esg["esgData"].get("portfolioSovereignsustainabilityscore"),
+                self.esg["esgData"].get("historicalSovereignSustainabilityCategoryAverage"))}
             {self._gauge_card("Carbon risk",
-                carbon.get("portfolioCarbonRiskScore"),
-                carbon.get("carbonRiskScoreCategoryAverage"),
+                self.carbon.get("portfolioCarbonRiskScore"),
+                self.carbon.get("carbonRiskScoreCategoryAverage"),
                 colors=CARBON_COLORS, marker_color=CARBON_COLOR)}
           </div>
           <div class="notes">
-            (1) {escape(str(performance_table.get("indexName", "-")))} ·
-            (2) {escape(str(performance_table.get("categoryName", "-")))} ·
-            (3) {escape(str(fee_level.get("name", "-")))}
+            (1) {_escape(str(self.performance_table.get("indexName", "-")))} ·
+            (2) {_escape(str(self.performance_table.get("categoryName", "-")))} ·
+            (3) {_escape(str(self.fee_level.get("name", "-")))}
           </div>
           <div class="disclaimer">{DISCLAIMER}</div>
         </div>
