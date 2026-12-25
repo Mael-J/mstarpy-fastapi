@@ -5,6 +5,7 @@ from app.routers import fund
 
 from fastapi.openapi.utils import get_openapi
 from app.core.utils import convert_nullable_schemas
+from fastapi.middleware.cors import CORSMiddleware
 
 def custom_openapi():
     if app.openapi_schema:
@@ -45,6 +46,17 @@ app = FastAPI(
 
 app.openapi = custom_openapi
 
-
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "https://albertine.mael-jourdain.workers.dev",
+        "https://www.albertine.io",
+        "https://albertine.io",
+        "http://localhost:5173",
+    ],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 app.include_router(fund.router)
