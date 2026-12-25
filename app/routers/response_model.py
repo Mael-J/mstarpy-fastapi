@@ -677,8 +677,14 @@ class FundFeeMifidResponse(ResponseBase):
     dbgtime: str | None = None
     Id: str | None = None
     Name: str | None = None
-    Mifid: Mifid
-    CollectedSRRI: CollectedSRRI | None = None
+    mifid: Mifid | None = Field(
+        default=None,
+        alias="Mifid"
+    )
+    collected_srri: CollectedSRRI | None = Field(
+        default=None,
+        alias="CollectedSRRI"
+    )
     Kid: KID | None = Field(alias="KID", default=None)
 
 
