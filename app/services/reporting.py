@@ -28,7 +28,12 @@ CARBON_COLORS = ["#2b033d", "#010b7a", "#89137f", "#f47e62"]
 
 SERIES = [("fund", "Fund", MAIN_COLOR),
           ("index", "Index", MAIN_COLOR_PINK),
-          ("category", "Category", DARK_LIGHT_BLUE)]
+          ("category", "Category", DARK_LIGHT_BLUE),
+          ("fundNav", "Fund", MAIN_COLOR),
+          ("categoryNav", "Category", DARK_LIGHT_BLUE),
+          ]
+
+
 
 
 DISCLAIMER = (
@@ -129,7 +134,17 @@ class FactSheet:
         x = np.arange(len(columns))
         fig = Figure(figsize=(7.0, 2.05), layout="constrained")
         ax = fig.subplots()
+        find_fund = False
+        find_category = False
+        if rows.get("fund"):
+            find_fund = True
+        if rows.get("categoryNav"):
+            find_category = True
         for i, (key, label, color) in enumerate(SERIES):
+            if find_fund and key == "fundNav":
+                continue
+            if find_category and key == "category":
+                continue
             values = [_number(v) for v in rows.get(key, [])]
             values += [None] * (len(columns) - len(values))
             heights = [np.nan if v is None else v for v in values[:len(columns)]]
@@ -146,8 +161,19 @@ class FactSheet:
     def historical_chart(self):
         fig = Figure(figsize=(7.0, 2.05), layout="constrained")
         ax = fig.subplots()
+        rows = self.historical_data["graphData"]
+        find_fund = False
+        find_category = False
+        if rows.get("fund"):
+            find_fund = True
+        if rows.get("category"):
+            find_category = True
         for key, label, color in SERIES:
-            points = [p for p in self.historical_data["graphData"].get(key, [])
+            if find_fund and key == "fundNav":
+                continue
+            if find_category and key == "categoryNav":
+                continue
+            points = [p for p in rows.get(key, [])
                       if p.get("value") is not None]
             if not points:
                 continue
@@ -176,7 +202,7 @@ class FactSheet:
     def chart_breakdown(self, asset_type):
         """Horizontal bars of the sector (equity) or category (bond) weights."""
         data = self.sector[asset_type]
-        portfolios = [data.get(f"{key}Portfolio", {}) for key, _, _ in SERIES]
+        portfolios = [data.get(f"{key}Portfolio", {}) for key, _, _ in SERIES if key not in ("fundNav", "categoryNav")]
         names = [k for k, v in portfolios[0].items()
                  if k != "portfolioDate" and any(_number(p.get(k)) for p in portfolios)]
         names.sort(key=lambda k: _number(portfolios[0].get(k)) or 0, reverse=True)
@@ -186,7 +212,9 @@ class FactSheet:
         y = np.arange(len(names))
         fig = Figure(figsize=(3.45, 2.5), layout="constrained")
         ax = fig.subplots()
-        for i, ((_, label, color), portfolio) in enumerate(zip(SERIES, portfolios)):
+        for i, ((key, label, color), portfolio) in enumerate(zip(SERIES, portfolios)):
+            if key in ("fundNav", "categoryNav"):
+                continue
             values = [_number(portfolio.get(n)) or 0 for n in names]
             ax.barh(y + (i - 1) * 0.26, values, height=0.24, color=color, label=label)
         ax.set_yticks(y, [_humanize(n) for n in names])
@@ -280,7 +308,9 @@ class FactSheet:
 
     def _calendar_table(self):
         table = self.performance_table["table"]
-        labels = {"fund": "Fund", "index": "Index (1)", "category": "Category (2)",
+        labels = {"fund": "Fund", "index": "Index (1)", 
+                  "category": "Category (2)",
+                  "categoryNav" : "Category (2)",
                   "percentileRank": "Percentile rank"}
         by_label = {r["label"]: r["datum"] for r in table["growth10KReturnData"]}
         rows = []
