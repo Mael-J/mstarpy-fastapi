@@ -899,8 +899,8 @@ class FundHistoricalRatingResponse(BaseModel):
 
 
 class ActualInvestmentFee(ResponseBase):
-    kiidOngoingCharge: float
-    kiidOngoingChargeDate: datetime
+    kiidOngoingCharge: float | None = None
+    kiidOngoingChargeDate: datetime | None = None
     ongoingCost: float | None = None
     performanceFee: float | None = None
     managementFee: float | None = None
@@ -908,7 +908,7 @@ class ActualInvestmentFee(ResponseBase):
     distributionFee: float | None = None
 
 class EstimatedInvestmentFee(ResponseBase):
-    ongoingCost: float
+    ongoingCost: float | None = None
     performanceFee: float | None = None
     managementFee: float | None = None
     transactionFee: float | None = None
