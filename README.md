@@ -1,8 +1,5 @@
-# Albertine Fund API
+# MStrapy FastAPI
 
-<p align="center">
-  <img src="app/asset/logo_albertine.png" alt="Albertine logo" width="320">
-</p>
 
 A FastAPI service that exposes Morningstar fund data and generates downloadable PDF fund factsheets.
 
