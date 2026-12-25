@@ -1,3 +1,4 @@
+
 from fastapi import APIRouter
 
 from app.core.dependencies import MstarSession
@@ -396,7 +397,7 @@ async def get_fund_distribution(
                             "content": {
                                 "application/json": {
                                     "example": {
-                                        "detail": r"The document type PRIIP KID does not exist for the fund."
+                                        "detail": r"The selected type of document does not exist for the fund."
                                     }
                                 }
                             }
@@ -1506,7 +1507,16 @@ async def get_fund_trailing_return(
                 }
             }
         },
-        **response_405
+        400: {
+                "description": "Bad Request - Document not created",
+                "content": {
+                    "application/json": {
+                        "example": {
+                            "detail": r"Unable to create document."
+                        }
+                    }
+                }
+            }
     }
 )
 async def get_fund_fact_sheet(
@@ -1516,14 +1526,20 @@ async def get_fund_fact_sheet(
 
     try:
         fact_sheet = FactSheet(code, session)
-        pdf = fact_sheet.generate_pdf()
-
+        result = fact_sheet.generate_pdf()
+    except:
+        raise HTTPException(status_code=400, detail="File could not be created")
+    if result["status"] == 200:
+        content = result["content"]
+        filename = result["filename"]
         return Response(
-            content=pdf,
+            content=content,
             media_type="application/pdf",
-            headers={
-                "Content-Disposition": 'inline; filename="fact_sheet.pdf"'
-            }
+            headers={"Content-Disposition": f"attachment; filename={filename}"}
         )
-    except Exception as e:
-        raise HTTPException(status_code=405, detail=str(e))
+    
+    raise HTTPException(
+        status_code=result["status"],
+        detail=result.get("message", "Unable to create document")
+    )
+
