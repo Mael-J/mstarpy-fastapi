@@ -3,7 +3,6 @@ import base64
 import datetime
 import io
 from html import escape
-import mstarpy as ms
 from pathlib import Path
 
 import matplotlib.dates as mdates
@@ -416,8 +415,15 @@ class FactSheet:
             for holding_rows in (5, 4, 3):
                 document = HTML(string=self._build_html(holding_rows)).render(stylesheets=[css])
                 if len(document.pages) <= 2:
-                    return document.write_pdf()
-        raise ValueError(f"Factsheet needs {len(document.pages)} pages, maximum is 2")
+                    
+                    return {"status" : 200, 
+                            "mesage" : "File created", 
+                            "filename" : f"{self.fund_name.get('fund_name', self.code)}_fact_sheet.pdf",
+                            "content" : document.write_pdf()}
+        return {"status" : 400,
+                "mesage" : "File could not be created",
+        }
+        
 
 
 def _humanize(name):
