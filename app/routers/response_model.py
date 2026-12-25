@@ -1,4 +1,4 @@
-from pydantic import BaseModel, Field, ConfigDict
+from pydantic import AliasChoices, BaseModel, Field, ConfigDict
 from datetime import date, datetime, time
 from typing import Literal
 from typing import Any
@@ -782,12 +782,16 @@ class DataPoint(ResponseBase):
 
 
 class GraphData(ResponseBase):
-    fund: list[DataPoint] | None = None
+    fundNav: list[DataPoint] | None = Field(
+        default=None,
+        validation_alias=AliasChoices("fundNav", "fund"),
+    )
     index: list[DataPoint] | None = None
-    category: list[DataPoint] | None = None
-    fundNav: list[DataPoint] | None = None
-    categoryNav: list[DataPoint] | None = None
-    fundPrice : list[DataPoint] | None = None
+    categoryNav: list[DataPoint] | None = Field(
+        default=None,
+        validation_alias=AliasChoices("categoryNav", "category"),
+    )
+    fundPrice: list[DataPoint] | None = None
 
 
 
@@ -805,40 +809,40 @@ class Growth10KReturnData(ResponseBase):
 
 
 class PerformanceTable(ResponseBase):
-    columnDefs: list[str]
-    growth10KReturnData: list[Growth10KReturnData]
+    columnDefs: list[str] | None = None
+    growth10KReturnData: list[Growth10KReturnData] | None = None
 
 
 class CurrentValue(ResponseBase):
-    type: Literal["fund", "index", "category"]
+    type: str | None = None
     name: str | None = None
-    baseCurrency: str
-    currentValue: float
-    currentSymbol: str
+    baseCurrency: str | None = None
+    currentValue: float | None = None
+    currentSymbol: str | None = None
 
 
 class FundHistoricalDataResponse(ResponseBase):
-    userType: str
-    baseCurrency: str
-    asOfDate: datetime
-    startDate: datetime
+    userType: str | None = None
+    baseCurrency: str | None = None
+    asOfDate: datetime | None = None
+    startDate: datetime | None = None
 
-    categoryName: str
-    indexName: str
+    categoryName: str | None = None
+    indexName: str | None = None
 
-    graphData: GraphData
-    fundFlowData: list[DataPoint]
-    managerChange: list[ManagerChange]
+    graphData: GraphData | None = None
+    fundFlowData: list[DataPoint] | None = None
+    managerChange: list[ManagerChange] | None = None
 
-    table: PerformanceTable
-    currentValues: list[CurrentValue]
+    table: PerformanceTable | None = None
+    currentValues: list[CurrentValue] | None = None
 
     instrumentId: str | None = None
-    fundFlowQuarterlyData: list[DataPoint]
+    fundFlowQuarterlyData: list[DataPoint] | None = None
 
-    isLimitAgeData: bool
-    cur: str
-    isUKCefAvailable: bool
+    isLimitAgeData: bool | None = None
+    cur: str | None = None
+    isUKCefAvailable: bool | None = None
     template: str | None = None
 
 
