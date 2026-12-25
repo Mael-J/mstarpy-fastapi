@@ -678,8 +678,8 @@ class FundFeeMifidResponse(ResponseBase):
     Id: str | None = None
     Name: str | None = None
     Mifid: Mifid
-    CollectedSRRI: CollectedSRRI
-    Kid: KID = Field(alias="KID")
+    CollectedSRRI: CollectedSRRI | None = None
+    Kid: KID | None = Field(alias="KID", default=None)
 
 
 class FinancialMetric(ResponseBase):
