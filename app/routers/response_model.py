@@ -771,26 +771,31 @@ class FundGraphDataResponse(ResponseBase):
 
 
 class DataPoint(ResponseBase):
-    date: datetime
+    date: datetime | str | None = None
     value: float | None = None
 
 
 class GraphData(ResponseBase):
-    fund: list[DataPoint]
-    index: list[DataPoint]
-    category: list[DataPoint]
+    fund: list[DataPoint] | None = None
+    index: list[DataPoint] | None = None
+    category: list[DataPoint] | None = None
+    fundNav: list[DataPoint] | None = None
+    categoryNav: list[DataPoint] | None = None
+    fundPrice : list[DataPoint] | None = None
+
+
 
 
 class ManagerChange(ResponseBase):
-    date: datetime
-    value: str
+    date: datetime | None = None
+    value: str | None = None
 
 
 class Growth10KReturnData(ResponseBase):
-    label: str
-    endDate: datetime
-    datum: list[str | None]
-    epFlag: list[bool]
+    label: str | None = None
+    endDate: datetime | None = None
+    datum: list[str | None] | None = None
+    epFlag: list[bool] | None = None
 
 
 class PerformanceTable(ResponseBase):
@@ -822,13 +827,13 @@ class FundHistoricalDataResponse(ResponseBase):
     table: PerformanceTable
     currentValues: list[CurrentValue]
 
-    instrumentId: str
+    instrumentId: str | None = None
     fundFlowQuarterlyData: list[DataPoint]
 
     isLimitAgeData: bool
     cur: str
     isUKCefAvailable: bool
-    template: str
+    template: str | None = None
 
 
 class FundExpenseHistoryList(ResponseBase):
