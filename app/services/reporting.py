@@ -136,14 +136,25 @@ class FactSheet:
         ax = fig.subplots()
         find_fund = False
         find_category = False
+        reworked_SERIES = []
         if rows.get("fund"):
-            find_fund = True
+            reworked_SERIES.append(("fund", "Fund", MAIN_COLOR))
+        else:
+            reworked_SERIES.append(("fundNav", "Fund", MAIN_COLOR))
+        reworked_SERIES.append(("index", "Index", MAIN_COLOR_PINK))
         if rows.get("categoryNav"):
             find_category = True
-        for i, (key, label, color) in enumerate(SERIES):
+            reworked_SERIES.append(("categoryNav", "Category", DARK_LIGHT_BLUE))
+        if rows.get("category"):
+            find_category = True
+            reworked_SERIES.append(("category", "Category", DARK_LIGHT_BLUE))
+
+        for i, (key, label, color) in enumerate(reworked_SERIES):
             if find_fund and key == "fundNav":
                 continue
             if find_category and key == "category":
+                continue
+            if find_category == False and key == "categoryNav":
                 continue
             values = [_number(v) for v in rows.get(key, [])]
             values += [None] * (len(columns) - len(values))
