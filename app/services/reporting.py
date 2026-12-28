@@ -312,7 +312,7 @@ class FactSheet:
 
     def _trailing_table(self):
         rows = []
-        for (_, label, _), key in zip(SERIES, ("netReturn", "totalReturnIndexNew",
+        for (_, label, _), key in zip(SERIES, ("totalReturnNAV", "totalReturnIndexNew",
                                                "totalReturnCategoryNew")):
             rows.append([label] + [_fmt(v) for v in self.trailing_return.get(key, [])])
         return _table(["%"] + list(self.trailing_return["columnDefs"]), rows, "numbers")
@@ -389,7 +389,7 @@ class FactSheet:
             if table:
                 holdings_html += f"<h2>{title}</h2>{table}"
 
-        trailing = dict(zip(self.trailing_return["columnDefs"], self.trailing_return.get("netReturn", [])))
+        trailing = dict(zip(self.trailing_return["columnDefs"], self.trailing_return.get("totalReturnNAV", [])))
         # longest period that actually has a value
         last_period = next((k for k in reversed(list(trailing))
                             if _number(trailing[k]) is not None), "-")
